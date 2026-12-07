@@ -27,7 +27,7 @@ jobs:
       - name: Install
         run: |
           python -m pip install -r requirements-test.txt
-          python -m pip install --no-deps --no-build-isolation -e .
+          python -m pip install --no-deps -e .
       - name: ruff format
         run: ruff format --check .
       - name: ruff check
@@ -79,7 +79,7 @@ jobs:
         run: |
           python -m venv /tmp/try
           /tmp/try/bin/pip install dist/*.whl
-          /tmp/try/bin/python -c "import pdigger_outdoors_sdk as sdk; print(sdk.USER_AGENT)"
+          /tmp/try/bin/python -c "import pdigger_outdoors_sdk as sdk; print(sdk.__version__)"
       - uses: actions/upload-artifact@v7
         with:
           name: dist
