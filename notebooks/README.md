@@ -24,3 +24,17 @@ matplotlib and pandas.
   made from a unit private.
 
 [Open in Colab](https://colab.research.google.com/github/eprojac/pdigger-outdoors-sdk-python/blob/main/notebooks/pDigger_Outdoors_Yard_Reports.ipynb) · [View the notebook](pDigger_Outdoors_Yard_Reports.ipynb)
+
+## 3-D splat world
+
+[![Four views of the weighbridge as splats: wide, close-up, vans and workers, from above](demo/splats_world_beauty4.jpg)](pDigger_Outdoors_3D_Splat_World.ipynb)
+
+A second notebook turns a moment of the yard into metric 3-D boxes (`pdigger_outdoors_sdk.scene3d`, in Python only),
+then into 3-D Gaussian splats in each vehicle's and person's shape, draws them from two viewpoints and exports the
+world for splat viewers.
+
+The splats and their pictures need a CUDA GPU with `torch` and `gsplat` (in Colab, a GPU runtime). Without one the
+notebook still builds the boxes and the export, and shows [two pictures rendered earlier](demo/splats_world_hero.jpg);
+the camera frames in the corner of the first are blurred.
+
+[Open in Colab](https://colab.research.google.com/github/eprojac/pdigger-outdoors-sdk-python/blob/main/notebooks/pDigger_Outdoors_3D_Splat_World.ipynb) · [View the notebook](pDigger_Outdoors_3D_Splat_World.ipynb)

@@ -28,7 +28,7 @@ Words used here:
 | Import | `pdigger_outdoors_sdk` | `"pdigger-outdoors-sdk"` | package `pdiggeroutdoors` | `pdigger_outdoors_sdk` |
 | Test helpers | `pdigger_outdoors_sdk.testing` | `"pdigger-outdoors-sdk/testing"` | package `outdoorstest` | `pdigger_outdoors_sdk::testing` |
 | Runs on | Python 3.10+, `httpx` | Node 18+, browsers; no dependency | Go 1.23+, standard library | stable Rust, tokio, reqwest, serde_json |
-| User agent | `pdigger-outdoors-sdk-python/0.1.0` | `pdigger-outdoors-sdk-ts/0.1.0` | `pdigger-outdoors-sdk-go/0.1.0` | `pdigger-outdoors-sdk-rust/0.1.0` |
+| User agent | `pdigger-outdoors-sdk-python/0.1.1` | `pdigger-outdoors-sdk-ts/0.1.0` | `pdigger-outdoors-sdk-go/0.1.0` | `pdigger-outdoors-sdk-rust/0.1.0` |
 
 Names in this document are Python's. The other languages write them in their own case (`stream_timeout` is
 `streamTimeout` in TypeScript and `StreamTimeout` in Go). Where a language reserves a word, it adds what is usual there.

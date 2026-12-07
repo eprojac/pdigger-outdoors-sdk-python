@@ -27,7 +27,7 @@ BLOCK = re.compile(
     r"(?:<!-- (?P<marks>[^>]*) -->\n)?```(?P<kind>\w+)\n(?P<code>.*?)```\n(?:\n```text\n(?P<said>.*?)```\n)?", re.S
 )
 COMMANDS = {
-    'python -m pip install "pdigger-outdoors-sdk @ git+https://github.com/eprojac/pdigger-outdoors-sdk-python@v0.1.0"',
+    'python -m pip install "pdigger-outdoors-sdk @ git+https://github.com/eprojac/pdigger-outdoors-sdk-python@v0.1.1"',
     "export PDIGGER_OUTDOORS_URL=http://outdoors-orin.local:8130",
 }
 

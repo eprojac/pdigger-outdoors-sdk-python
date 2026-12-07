@@ -19,6 +19,7 @@ from pdigger_outdoors_sdk import (
     models,
     recording,
     report,
+    scene3d,
     testing,
     text,
 )
@@ -56,7 +57,7 @@ def test_httpx_is_the_only_dependency() -> None:
 
 
 def test_every_public_name_is_there() -> None:
-    for module in (pdigger_outdoors_sdk, messages, models, recording, report, testing, text):
+    for module in (pdigger_outdoors_sdk, messages, models, recording, report, scene3d, testing, text):
         assert len(set(module.__all__)) == len(module.__all__), module.__name__
         assert [n for n in module.__all__ if not hasattr(module, n)] == []
     for module in (messages, models):

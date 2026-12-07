@@ -1,5 +1,27 @@
 # Changelog
 
+## 0.1.1 - 2026-12-07
+
+3-D boxes and Gaussian-splat worlds, in Python only. The Go, Rust and TypeScript parts of the SDK do not have them, and
+they are not part of the shared design in `spec/SDK-DESIGN.md`: everything that design covers is as in 0.1.0.
+
+- `pdigger_outdoors_sdk.scene3d`, standard library only:
+  - `boxes_3d()` turns each placed vehicle and person of a `Now` or a `Frame` into a `Box3D`: centre, size and heading
+    in the place's metres, with its type, speed, zones and the 2-D boxes the cameras saw it in.
+  - `Scene3D` builds a point cloud from a calibrated camera's depth, normal and albedo maps (`CameraCalibration`,
+    `Point3D`) and holds the boxes.
+  - `MovingSplatTracker` and `estimate_moving_splats()` estimate Gaussian splats (`GaussianSplat`,
+    `MovingObjectSplat`) of each moving track from one or more calibrated camera pictures (`CameraObservation`).
+  - `export_splat_world()` writes `points3d.ply`, `transforms.json`, `dynamic_parts.json`, `annotations_3d.json` and
+    masks of what moves (`moving_object_mask()`, `SplatFrame`), for splat viewers and training.
+- `examples/scene3d_splats.py` uses them.
+- `notebooks/pDigger_Outdoors_3D_Splat_World.ipynb` draws a moment of the yard as 3-D splats. Without a CUDA GPU it
+  shows the 3-D boxes, two pictures rendered earlier and the export.
+- Tools beside the package, not in the wheel: `tools/live_splat_4090.py` (splat shapes of semi-trailers, cars, vans and
+  people, and a solver that colours them from live camera pictures), `tools/render_splat_world.py` (the renderer) and a
+  76 KB appearance model, `tools/weights/splat_assist_v1.npz`. They need a CUDA GPU with `torch` and `gsplat`, so the
+  SDK's tests do not run them.
+
 ## 0.1.0 - 2026-12-07
 
 The first version: simple mode (`Yard`, `Replay`), advanced mode (`OutdoorsClient`), and a fake unit for tests.

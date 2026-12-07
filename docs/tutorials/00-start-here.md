@@ -19,11 +19,11 @@ Six words are enough:
 ## Install
 
 ```sh
-python -m pip install "pdigger-outdoors-sdk @ git+https://github.com/eprojac/pdigger-outdoors-sdk-python@v0.1.0"
+python -m pip install "pdigger-outdoors-sdk @ git+https://github.com/eprojac/pdigger-outdoors-sdk-python@v0.1.1"
 ```
 
-It is not on PyPI: this installs version 0.1.0 from GitHub. The wheel is also attached to
-[the release](https://github.com/eprojac/pdigger-outdoors-sdk-python/releases/tag/v0.1.0).
+It is not on PyPI: this installs version 0.1.1 from GitHub. The wheel is also attached to
+[the release](https://github.com/eprojac/pdigger-outdoors-sdk-python/releases/tag/v0.1.1).
 
 ## Say where the unit is
 

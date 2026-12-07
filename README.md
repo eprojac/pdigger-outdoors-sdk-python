@@ -8,11 +8,11 @@ It is a record of what the unit saw: a vehicle that it lost and found again can 
 This SDK reads that record. It needs Python 3.10 or newer and one package, `httpx`.
 
 ```sh
-python -m pip install "pdigger-outdoors-sdk @ git+https://github.com/eprojac/pdigger-outdoors-sdk-python@v0.1.0"
+python -m pip install "pdigger-outdoors-sdk @ git+https://github.com/eprojac/pdigger-outdoors-sdk-python@v0.1.1"
 ```
 
-It is not on PyPI: this installs version 0.1.0 from GitHub. The wheel is also attached to
-[the release](https://github.com/eprojac/pdigger-outdoors-sdk-python/releases/tag/v0.1.0).
+It is not on PyPI: this installs version 0.1.1 from GitHub. The wheel is also attached to
+[the release](https://github.com/eprojac/pdigger-outdoors-sdk-python/releases/tag/v0.1.1).
 
 ## First steps
 
@@ -145,7 +145,7 @@ assert yard.visits()[0].type == "car"
 | [Live and history](docs/tutorials/03-live-and-history.md) | none missing and none twice; files |
 | [Several cameras](docs/tutorials/04-several-cameras.md) | one record from several views |
 | [examples/](examples) | small programs to start from |
-| [notebooks/](notebooks/README.md) | a notebook that draws a yard: maps, 3-D, counts, a visit's picture |
+| [notebooks/](notebooks/README.md) | notebooks: a yard's maps, 3-D, counts and a visit's picture; the yard as 3-D splats |
 | [spec/SDK-DESIGN.md](spec/SDK-DESIGN.md) | the contract of all four languages |
 | [TESTING.md](TESTING.md) | how it is tested |
 

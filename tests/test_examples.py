@@ -36,6 +36,7 @@ SAID = {
     "wait_for.py": ("weighbridge, 2026-12-03 06:57:00Z, live: 2 vehicles, 1 person", "on Scale"),
     "frames.py": ("06:57:00 v12 Semi + trailer(s)", "06:57:04 v12 Semi + trailer(s), p3 Person"),
     "errors.py": ("several places: weighbridge, loading-yard, north-gate", ""),
+    "scene3d_splats.py": ("8 points, 2 3-D boxes,", "live splats -> annotations_3d.json"),
 }
 ARGUMENTS = {
     "watch.py": ("weighbridge",),
