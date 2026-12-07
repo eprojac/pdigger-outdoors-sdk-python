@@ -363,7 +363,7 @@
    "message": "token: a line end or a character no header takes"
   },
   {
-   "token": "сecret",
+   "token": "secrεt",
    "headers": null,
    "code": "invalid_param",
    "field": "token",

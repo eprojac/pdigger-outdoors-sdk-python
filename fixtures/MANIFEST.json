@@ -723,7 +723,7 @@
   },
   "vectors/inputs.json": {
    "bytes": 10520,
-   "sha256": "29322d32acd35eca6cd4ddca7b6285a707db57e69d875e451d21abecde67bd12"
+   "sha256": "117356c6a9b35b908c5b71c43eeea23e578fed966732a3bde86f406f4e680ff0"
   },
   "vectors/numbers.json": {
    "bytes": 14017,
