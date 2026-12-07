@@ -1,0 +1,4 @@
+2026-12-03 06:20:29Z stream cam-c stopped (no picture for 10 s)
+2026-12-03 06:22:00Z weighbridge-V000022 lost from view after 12 min
+2026-12-03 06:28:00Z weighbridge: cameras only roughly aligned
+2026-12-03 06:29:00Z north-gate: cameras not aligned

@@ -1,0 +1,88 @@
+locomotive loading-yard-V000002, 2026-10-27 08:16:00Z to 09:38:20Z (1 h 22 min), not complete
+  seen by 1 camera: yard-a
+  not complete because: it was last seen inside, not at an edge of the view
+  times are nominal: the clock of yard-a is not verified
+rail wagon loading-yard-V000001, 2026-10-27 08:15:00Z to 09:45:00Z (1 h 30 min), complete
+  load: covered (80 % sure)
+  seen by 1 camera: yard-a
+  times are nominal: the clock of yard-a is not verified
+tractor loading-yard-V000003, 2026-10-27 10:15:00Z to 10:16:30Z (1 min 30 s), complete
+  stopped 30 s
+  seen by 1 camera: yard-a
+  times are nominal: the clock of yard-a is not verified
+skid-steer loading-yard-V000004, 2026-10-27 16:35:00Z to 16:35:03Z (3 s), complete
+  load: 10 % full (66 % sure)
+  seen by 1 camera: yard-a
+  times are nominal: the clock of yard-a is not verified
+UTV north-gate-V000001, 2026-12-03 05:05:00Z to 05:05:33Z (33 s), complete
+  crossed Way in at 05:05:04Z (left to right)
+  seen by 1 camera: gate-a
+semi-trailer weighbridge-V000017, 2026-12-03 05:31:20Z to 05:34:02Z (2 min 42 s), complete
+  looks: white cab, silver body, 2 trailers
+  load: 50-75 % full when it came, empty when it left (unloaded here, 81 % sure)
+  stopped 1 min 58 s on Scale, whole vehicle on it
+  on Queue for 7 s, no stop there
+  crossed Barrier at 05:33:50Z (left to right)
+  seen by 2 cameras: cam-a, cam-b
+person weighbridge-P000003, 2026-12-03 05:33:00Z to 05:34:04Z (1 min 4 s), complete
+  looks: hi-vis vest, hard hat, walking
+  stopped 11 s on Scale
+  seen by 2 cameras: cam-a, cam-b
+semi-trailer weighbridge-V000018, 2026-12-03 05:40:10Z to 05:46:55Z (6 min 45 s), complete
+  looks: red cab, 1 trailer
+  load: 75-100 % full (no change, 90 % sure)
+  stopped 5 min 29 s on Scale, not the whole vehicle on it
+  crossed Barrier at 05:46:33Z (left to right)
+  seen by 3 cameras: cam-a, cam-b, cam-c
+straight truck weighbridge-V000019, 2026-12-03 05:50:00Z to 06:00:40Z (10 min 40 s), complete
+  looks: blue cab, dark grey body, no trailer
+  load: empty when it came, loaded when it left (loaded here, 90 % sure)
+  cargo: 14 block trays
+  stopped 9 min
+  seen by 1 camera: cam-b
+  note: only one camera saw it where two should
+pickup truck weighbridge-V000020, 2026-12-03 06:02:30Z to 06:03:12Z (42 s), complete
+  on Scale for 6 s, no stop there
+  seen by 1 camera: cam-a
+person weighbridge-P000004, 2026-12-03 06:12:00Z to 06:12:09Z (9 s), not complete
+  looks: no hi-vis vest, standing
+  seen by 1 camera: cam-c
+  not complete because: it was last seen inside, not at an edge of the view
+machine north-gate-V000002, 2026-12-03 05:15:00Z to 06:15:00Z (1 h), not complete
+  on Apron for 58 min 10 s, no stop there
+  seen by 1 camera: gate-a
+  not complete because: a camera that saw it did not fit the others
+  note: only one camera saw it where two should
+wheel loader weighbridge-V000022, 2026-12-03 06:10:00Z to 06:22:00Z (12 min), not complete
+  load: not visible (70 % sure)
+  stopped 1 min 1 s on Queue, whole vehicle on it
+  stopped 1 min 1 s on Scale, whole vehicle on it
+  stopped 45 s on Queue
+  and 2 more stops, 43 s in all
+  on Scale for 8 s, no stop there
+  on Queue for 13 s, no stop there
+  on Scale for 4 s, no stop there
+  and 1 more pass, 1 s in all
+  crossed Barrier at 06:20:00Z (left to right)
+  crossed Barrier at 06:20:10Z (right to left)
+  crossed a camera's line at 06:20:20Z (left to right)
+  and 2 more crossings
+  seen by 2 cameras: cam-c, cam-b
+  not complete because: a camera that saw it did not fit the others; it was last seen inside, not at an edge of the view
+vehicle weighbridge-V000023, 2026-12-03 06:25:00Z to 06:25:15Z (15 s), not complete
+  seen by 1 camera: cam-b
+  not complete because: its type is not sure; the stream ended while it was there
+semi-trailer weighbridge-V000025, 2026-12-03 06:29:56Z to 06:35:00Z (5 min 4 s), not complete
+  load: not known
+  stopped 3 min 30 s on Scale
+  seen by 2 cameras: cam-a, cam-b
+  not complete because: its load could not be read
+  note: two objects turned out to be one
+forklift weighbridge-V000026, 2026-12-03 06:40:00Z to 06:40:59Z (1 min), complete
+  load: covered when it came, not known when it left
+  cargo: other cargo
+  seen by 1 camera: cam-b
+car weighbridge-V000021, 2026-12-03 06:05:00Z to 06:59:05Z (54 min 5 s), not complete
+  seen by 2 cameras: cam-a, cam-c
+  not complete because: it was already inside when it was first seen; its type is not sure; it was out of sight for over 10 s
+  note: two stretches were joined by place and look

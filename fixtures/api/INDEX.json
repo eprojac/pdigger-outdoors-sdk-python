@@ -1,0 +1,910 @@
+{
+ "schema": "pdigger-outdoors-replies-1",
+ "replies": [
+  {
+   "name": "root",
+   "operation": "getRoot",
+   "path": "/api/v3/",
+   "query": {},
+   "headers": {},
+   "status": 200,
+   "reply_headers": {
+    "Content-Type": "application/json"
+   },
+   "file": "root.json"
+  },
+  {
+   "name": "openapi",
+   "operation": "getOpenApi",
+   "path": "/api/v3/openapi.json",
+   "query": {},
+   "headers": {},
+   "status": 200,
+   "reply_headers": {
+    "Content-Type": "application/json"
+   },
+   "file": "openapi.json"
+  },
+  {
+   "name": "health",
+   "operation": "getHealth",
+   "path": "/api/v3/health",
+   "query": {},
+   "headers": {},
+   "status": 200,
+   "reply_headers": {
+    "Content-Type": "application/json"
+   },
+   "file": "health.json"
+  },
+  {
+   "name": "metrics",
+   "operation": "getMetrics",
+   "path": "/api/v3/metrics",
+   "query": {},
+   "headers": {},
+   "status": 200,
+   "reply_headers": {
+    "Content-Type": "text/plain"
+   },
+   "file": "metrics.txt"
+  },
+  {
+   "name": "streams",
+   "operation": "listStreams",
+   "path": "/api/v3/streams",
+   "query": {},
+   "headers": {},
+   "status": 200,
+   "reply_headers": {
+    "Content-Type": "application/json"
+   },
+   "file": "streams.json"
+  },
+  {
+   "name": "streams-cameras",
+   "operation": "listStreams",
+   "path": "/api/v3/streams",
+   "query": {
+    "place": "weighbridge",
+    "kind": "camera"
+   },
+   "headers": {},
+   "status": 200,
+   "reply_headers": {
+    "Content-Type": "application/json"
+   },
+   "file": "streams-cameras.json"
+  },
+  {
+   "name": "stream",
+   "operation": "getStream",
+   "path": "/api/v3/streams/cam-a",
+   "query": {},
+   "headers": {},
+   "status": 200,
+   "reply_headers": {
+    "Content-Type": "application/json"
+   },
+   "file": "stream.json"
+  },
+  {
+   "name": "frames",
+   "operation": "listStreamFrames",
+   "path": "/api/v3/streams/cam-a/frames",
+   "query": {
+    "from": "+00:00:00",
+    "limit": "10",
+    "layers": "clean,raw"
+   },
+   "headers": {},
+   "status": 200,
+   "reply_headers": {
+    "Content-Type": "application/json"
+   },
+   "file": "frames.json"
+  },
+  {
+   "name": "frames-thinned",
+   "operation": "listStreamFrames",
+   "path": "/api/v3/streams/cam-a/frames",
+   "query": {
+    "every": "1",
+    "limit": "200"
+   },
+   "headers": {},
+   "status": 200,
+   "reply_headers": {
+    "Content-Type": "application/json"
+   },
+   "file": "frames-thinned.json"
+  },
+  {
+   "name": "frame-latest",
+   "operation": "getFrame",
+   "path": "/api/v3/streams/cam-a/frames/latest",
+   "query": {},
+   "headers": {},
+   "status": 200,
+   "reply_headers": {
+    "Content-Type": "application/json"
+   },
+   "file": "frame-latest.json"
+  },
+  {
+   "name": "frame-raw",
+   "operation": "getFrame",
+   "path": "/api/v3/streams/cam-a/frames/26350",
+   "query": {
+    "layers": "clean,raw"
+   },
+   "headers": {},
+   "status": 200,
+   "reply_headers": {
+    "Content-Type": "application/json"
+   },
+   "file": "frame-raw.json"
+  },
+  {
+   "name": "stream-live",
+   "operation": "streamFrames",
+   "path": "/api/v3/streams/cam-a/live",
+   "query": {
+    "max_s": "5"
+   },
+   "headers": {},
+   "status": 200,
+   "reply_headers": {
+    "Content-Type": "text/event-stream"
+   },
+   "file": "stream-live.sse"
+  },
+  {
+   "name": "stream-picture",
+   "operation": "getStreamPicture",
+   "path": "/api/v3/streams/cam-a/picture",
+   "query": {},
+   "headers": {},
+   "status": 200,
+   "reply_headers": {
+    "Content-Type": "image/jpeg",
+    "X-OM3-Time": "2026-12-03T07:00:00.000Z"
+   },
+   "file": "stream-picture.jpg"
+  },
+  {
+   "name": "stream-picture-at",
+   "operation": "getStreamPicture",
+   "path": "/api/v3/streams/cam-a/picture",
+   "query": {
+    "at": "2026-12-03T05:33:00Z"
+   },
+   "headers": {},
+   "status": 200,
+   "reply_headers": {
+    "Content-Type": "image/jpeg",
+    "X-OM3-Time": "2026-12-03T05:33:00.000Z"
+   },
+   "file": "stream-picture-at.jpg"
+  },
+  {
+   "name": "places",
+   "operation": "listPlaces",
+   "path": "/api/v3/places",
+   "query": {},
+   "headers": {},
+   "status": 200,
+   "reply_headers": {
+    "Content-Type": "application/json"
+   },
+   "file": "places.json"
+  },
+  {
+   "name": "place",
+   "operation": "getPlace",
+   "path": "/api/v3/places/weighbridge",
+   "query": {},
+   "headers": {},
+   "status": 200,
+   "reply_headers": {
+    "Content-Type": "application/json"
+   },
+   "file": "place.json"
+  },
+  {
+   "name": "now",
+   "operation": "getNow",
+   "path": "/api/v3/places/weighbridge/now",
+   "query": {},
+   "headers": {},
+   "status": 200,
+   "reply_headers": {
+    "Content-Type": "application/json"
+   },
+   "file": "now.json"
+  },
+  {
+   "name": "now-at",
+   "operation": "getNow",
+   "path": "/api/v3/places/weighbridge/now",
+   "query": {
+    "at": "2026-12-03T05:33:00Z"
+   },
+   "headers": {},
+   "status": 200,
+   "reply_headers": {
+    "Content-Type": "application/json"
+   },
+   "file": "now-at.json"
+  },
+  {
+   "name": "now-people",
+   "operation": "getNow",
+   "path": "/api/v3/places/weighbridge/now",
+   "query": {
+    "at": "2026-12-03T05:33:20.000Z",
+    "kind": "person"
+   },
+   "headers": {},
+   "status": 200,
+   "reply_headers": {
+    "Content-Type": "application/json"
+   },
+   "file": "now-people.json"
+  },
+  {
+   "name": "alignment",
+   "operation": "getAlignment",
+   "path": "/api/v3/places/weighbridge/alignment",
+   "query": {},
+   "headers": {},
+   "status": 200,
+   "reply_headers": {
+    "Content-Type": "application/json"
+   },
+   "file": "alignment.json"
+  },
+  {
+   "name": "alignment-single",
+   "operation": "getAlignment",
+   "path": "/api/v3/places/loading-yard/alignment",
+   "query": {},
+   "headers": {},
+   "status": 200,
+   "reply_headers": {
+    "Content-Type": "application/json"
+   },
+   "file": "alignment-single.json"
+  },
+  {
+   "name": "visits",
+   "operation": "listVisits",
+   "path": "/api/v3/visits",
+   "query": {
+    "place": "weighbridge",
+    "kind": "vehicle",
+    "limit": "5"
+   },
+   "headers": {},
+   "status": 200,
+   "reply_headers": {
+    "Content-Type": "application/json"
+   },
+   "file": "visits.json"
+  },
+  {
+   "name": "visits-filtered",
+   "operation": "listVisits",
+   "path": "/api/v3/visits",
+   "query": {
+    "type": "semi_trailer",
+    "zone": "scale",
+    "complete": "true",
+    "min_s": "60.5",
+    "order": "desc"
+   },
+   "headers": {},
+   "status": 200,
+   "reply_headers": {
+    "Content-Type": "application/json"
+   },
+   "file": "visits-filtered.json"
+  },
+  {
+   "name": "visits-none",
+   "operation": "listVisits",
+   "path": "/api/v3/visits",
+   "query": {
+    "from": "2026-11-01",
+    "to": "2026-11-01"
+   },
+   "headers": {},
+   "status": 200,
+   "reply_headers": {
+    "Content-Type": "application/json"
+   },
+   "file": "visits-none.json"
+  },
+  {
+   "name": "visit",
+   "operation": "getVisit",
+   "path": "/api/v3/visits/weighbridge-V000017",
+   "query": {},
+   "headers": {},
+   "status": 200,
+   "reply_headers": {
+    "Content-Type": "application/json"
+   },
+   "file": "visit.json"
+  },
+  {
+   "name": "visit-open",
+   "operation": "getVisit",
+   "path": "/api/v3/visits/weighbridge-V000027",
+   "query": {},
+   "headers": {},
+   "status": 200,
+   "reply_headers": {
+    "Content-Type": "application/json"
+   },
+   "file": "visit-open.json"
+  },
+  {
+   "name": "visit-merged",
+   "operation": "getVisit",
+   "path": "/api/v3/visits/weighbridge-V000024",
+   "query": {},
+   "headers": {},
+   "status": 200,
+   "reply_headers": {
+    "Content-Type": "application/json"
+   },
+   "file": "visit-merged.json"
+  },
+  {
+   "name": "visit-path",
+   "operation": "getVisitPath",
+   "path": "/api/v3/visits/weighbridge-V000017/path",
+   "query": {
+    "step": "2"
+   },
+   "headers": {},
+   "status": 200,
+   "reply_headers": {
+    "Content-Type": "application/json"
+   },
+   "file": "visit-path.json"
+  },
+  {
+   "name": "visit-picture",
+   "operation": "getVisitPicture",
+   "path": "/api/v3/visits/weighbridge-V000017/picture",
+   "query": {
+    "when": "arrived"
+   },
+   "headers": {},
+   "status": 200,
+   "reply_headers": {
+    "Content-Type": "image/jpeg"
+   },
+   "file": "visit-picture.jpg"
+  },
+  {
+   "name": "events",
+   "operation": "listEvents",
+   "path": "/api/v3/events",
+   "query": {
+    "visit": "weighbridge-V000017",
+    "limit": "4"
+   },
+   "headers": {},
+   "status": 200,
+   "reply_headers": {
+    "Content-Type": "application/json"
+   },
+   "file": "events.json"
+  },
+  {
+   "name": "events-crossed",
+   "operation": "listEvents",
+   "path": "/api/v3/events",
+   "query": {
+    "kind": "crossed"
+   },
+   "headers": {},
+   "status": 200,
+   "reply_headers": {
+    "Content-Type": "application/json"
+   },
+   "file": "events-crossed.json"
+  },
+  {
+   "name": "counts",
+   "operation": "getCounts",
+   "path": "/api/v3/counts",
+   "query": {
+    "place": "weighbridge",
+    "kind": "vehicle",
+    "from": "2026-12-03T05:00:00Z",
+    "to": "2026-12-03T07:00:00Z"
+   },
+   "headers": {},
+   "status": 200,
+   "reply_headers": {
+    "Content-Type": "application/json"
+   },
+   "file": "counts.json"
+  },
+  {
+   "name": "counts-days",
+   "operation": "getCounts",
+   "path": "/api/v3/counts",
+   "query": {
+    "bucket": "day"
+   },
+   "headers": {},
+   "status": 200,
+   "reply_headers": {
+    "Content-Type": "application/json"
+   },
+   "file": "counts-days.json"
+  },
+  {
+   "name": "live",
+   "operation": "live",
+   "path": "/api/v3/live",
+   "query": {
+    "place": "weighbridge",
+    "since": "-8m"
+   },
+   "headers": {},
+   "status": 200,
+   "reply_headers": {
+    "Content-Type": "text/event-stream"
+   },
+   "file": "live.sse"
+  },
+  {
+   "name": "live-resumed",
+   "operation": "live",
+   "path": "/api/v3/live",
+   "query": {
+    "kinds": "visit,event"
+   },
+   "headers": {
+    "Last-Event-ID": "60"
+   },
+   "status": 200,
+   "reply_headers": {
+    "Content-Type": "text/event-stream"
+   },
+   "file": "live-resumed.sse"
+  },
+  {
+   "name": "live-gap",
+   "operation": "live",
+   "path": "/api/v3/live",
+   "query": {
+    "kinds": "event"
+   },
+   "headers": {
+    "Last-Event-ID": "3"
+   },
+   "status": 200,
+   "reply_headers": {
+    "Content-Type": "text/event-stream"
+   },
+   "file": "live-gap.sse"
+  },
+  {
+   "name": "export",
+   "operation": "exportLog",
+   "path": "/api/v3/export",
+   "query": {
+    "place": "weighbridge",
+    "from": "2026-12-03T06:20:00Z",
+    "to": "2026-12-03T06:30:00Z",
+    "kinds": "event,stream"
+   },
+   "headers": {},
+   "status": 200,
+   "reply_headers": {
+    "Content-Type": "application/x-ndjson"
+   },
+   "file": "export.ndjson"
+  },
+  {
+   "name": "error-unknown-parameter",
+   "operation": "listVisits",
+   "path": "/api/v3/visits",
+   "query": {
+    "color": "red"
+   },
+   "headers": {},
+   "status": 400,
+   "reply_headers": {
+    "Content-Type": "application/json"
+   },
+   "file": "error-unknown-parameter.json"
+  },
+  {
+   "name": "error-kind",
+   "operation": "listVisits",
+   "path": "/api/v3/visits",
+   "query": {
+    "kind": "boat"
+   },
+   "headers": {},
+   "status": 400,
+   "reply_headers": {
+    "Content-Type": "application/json"
+   },
+   "file": "error-kind.json"
+  },
+  {
+   "name": "error-time",
+   "operation": "listEvents",
+   "path": "/api/v3/events",
+   "query": {
+    "from": "soon"
+   },
+   "headers": {},
+   "status": 400,
+   "reply_headers": {
+    "Content-Type": "application/json"
+   },
+   "file": "error-time.json"
+  },
+  {
+   "name": "error-interval",
+   "operation": "getCounts",
+   "path": "/api/v3/counts",
+   "query": {
+    "from": "2026-12-03T07:00:00Z",
+    "to": "2026-12-03T05:00:00Z"
+   },
+   "headers": {},
+   "status": 400,
+   "reply_headers": {
+    "Content-Type": "application/json"
+   },
+   "file": "error-interval.json"
+  },
+  {
+   "name": "error-limit",
+   "operation": "listVisits",
+   "path": "/api/v3/visits",
+   "query": {
+    "limit": "500"
+   },
+   "headers": {},
+   "status": 400,
+   "reply_headers": {
+    "Content-Type": "application/json"
+   },
+   "file": "error-limit.json"
+  },
+  {
+   "name": "error-cursor",
+   "operation": "listVisits",
+   "path": "/api/v3/visits",
+   "query": {
+    "cursor": "abc"
+   },
+   "headers": {},
+   "status": 400,
+   "reply_headers": {
+    "Content-Type": "application/json"
+   },
+   "file": "error-cursor.json"
+  },
+  {
+   "name": "error-no-visit",
+   "operation": "getVisit",
+   "path": "/api/v3/visits/weighbridge-V999999",
+   "query": {},
+   "headers": {},
+   "status": 404,
+   "reply_headers": {
+    "Content-Type": "application/json"
+   },
+   "file": "error-no-visit.json"
+  },
+  {
+   "name": "error-no-stream",
+   "operation": "getStream",
+   "path": "/api/v3/streams/cam-x",
+   "query": {},
+   "headers": {},
+   "status": 404,
+   "reply_headers": {
+    "Content-Type": "application/json"
+   },
+   "file": "error-no-stream.json"
+  },
+  {
+   "name": "error-no-place",
+   "operation": "getNow",
+   "path": "/api/v3/places/nowhere/now",
+   "query": {},
+   "headers": {},
+   "status": 404,
+   "reply_headers": {
+    "Content-Type": "application/json"
+   },
+   "file": "error-no-place.json"
+  },
+  {
+   "name": "error-no-data",
+   "operation": "getNow",
+   "path": "/api/v3/places/weighbridge/now",
+   "query": {
+    "at": "2020-01-01"
+   },
+   "headers": {},
+   "status": 404,
+   "reply_headers": {
+    "Content-Type": "application/json"
+   },
+   "file": "error-no-data.json"
+  },
+  {
+   "name": "error-no-frame",
+   "operation": "getFrame",
+   "path": "/api/v3/streams/cam-a/frames/7",
+   "query": {},
+   "headers": {},
+   "status": 404,
+   "reply_headers": {
+    "Content-Type": "application/json"
+   },
+   "file": "error-no-frame.json"
+  },
+  {
+   "name": "error-no-picture",
+   "operation": "getVisitPicture",
+   "path": "/api/v3/visits/weighbridge-V000018/picture",
+   "query": {
+    "when": "worst"
+   },
+   "headers": {},
+   "status": 400,
+   "reply_headers": {
+    "Content-Type": "application/json"
+   },
+   "file": "error-no-picture.json"
+  },
+  {
+   "name": "error-last-event-id",
+   "operation": "live",
+   "path": "/api/v3/live",
+   "query": {},
+   "headers": {
+    "Last-Event-ID": "abc"
+   },
+   "status": 400,
+   "reply_headers": {
+    "Content-Type": "application/json"
+   },
+   "file": "error-last-event-id.json"
+  },
+  {
+   "name": "error-busy",
+   "operation": "listStreamFrames",
+   "path": "/api/v3/streams/cam-a/frames",
+   "query": {},
+   "headers": {},
+   "status": 429,
+   "reply_headers": {
+    "Content-Type": "application/json",
+    "Retry-After": "2"
+   },
+   "file": "error-busy.json"
+  },
+  {
+   "name": "error-starting",
+   "operation": "getRoot",
+   "path": "/api/v3/",
+   "query": {},
+   "headers": {},
+   "status": 503,
+   "reply_headers": {
+    "Content-Type": "application/json",
+    "Retry-After": "3"
+   },
+   "file": "error-starting.json"
+  },
+  {
+   "name": "error-internal",
+   "operation": "getRoot",
+   "path": "/api/v3/",
+   "query": {},
+   "headers": {},
+   "status": 500,
+   "reply_headers": {
+    "Content-Type": "application/json"
+   },
+   "file": "error-internal.json"
+  },
+  {
+   "name": "error-forbidden",
+   "operation": "getRoot",
+   "path": "/api/v3/",
+   "query": {},
+   "headers": {},
+   "status": 403,
+   "reply_headers": {
+    "Content-Type": "application/json"
+   },
+   "file": "error-forbidden.json"
+  },
+  {
+   "name": "error-login",
+   "operation": "getRoot",
+   "path": "/api/v3/",
+   "query": {},
+   "headers": {},
+   "status": 401,
+   "reply_headers": {
+    "Content-Type": "text/plain"
+   },
+   "file": "error-login.txt"
+  },
+  {
+   "name": "error-method",
+   "operation": "getRoot",
+   "path": "/api/v3/",
+   "query": {},
+   "headers": {},
+   "status": 405,
+   "reply_headers": {
+    "Content-Type": "application/json"
+   },
+   "file": "error-method.json"
+  },
+  {
+   "name": "error-proxy",
+   "operation": "getRoot",
+   "path": "/api/v3/",
+   "query": {},
+   "headers": {},
+   "status": 502,
+   "reply_headers": {
+    "Content-Type": "text/html"
+   },
+   "file": "error-proxy.txt"
+  },
+  {
+   "name": "error-gateway-timeout",
+   "operation": "getRoot",
+   "path": "/api/v3/",
+   "query": {},
+   "headers": {},
+   "status": 504,
+   "reply_headers": {
+    "Content-Type": "text/plain"
+   },
+   "file": "error-gateway-timeout.txt"
+  },
+  {
+   "name": "error-own-code",
+   "operation": "getRoot",
+   "path": "/api/v3/",
+   "query": {},
+   "headers": {},
+   "status": 418,
+   "reply_headers": {
+    "Content-Type": "application/json"
+   },
+   "file": "error-own-code.json"
+  },
+  {
+   "name": "error-odd-status",
+   "operation": "getRoot",
+   "path": "/api/v3/",
+   "query": {},
+   "headers": {},
+   "status": 410,
+   "reply_headers": {
+    "Content-Type": "text/plain"
+   },
+   "file": "error-odd-status.txt"
+  },
+  {
+   "name": "error-not-json",
+   "operation": "listVisits",
+   "path": "/api/v3/visits",
+   "query": {},
+   "headers": {},
+   "status": 200,
+   "reply_headers": {
+    "Content-Type": "text/plain"
+   },
+   "file": "error-not-json.txt"
+  },
+  {
+   "name": "error-no-items",
+   "operation": "listVisits",
+   "path": "/api/v3/visits",
+   "query": {},
+   "headers": {},
+   "status": 200,
+   "reply_headers": {
+    "Content-Type": "application/json"
+   },
+   "file": "error-no-items.json"
+  },
+  {
+   "name": "error-wrong-shape",
+   "operation": "getVisit",
+   "path": "/api/v3/visits/weighbridge-V000017",
+   "query": {},
+   "headers": {},
+   "status": 200,
+   "reply_headers": {
+    "Content-Type": "application/json"
+   },
+   "file": "error-wrong-shape.json"
+  },
+  {
+   "name": "error-nan",
+   "operation": "getRoot",
+   "path": "/api/v3/",
+   "query": {},
+   "headers": {},
+   "status": 200,
+   "reply_headers": {
+    "Content-Type": "application/json"
+   },
+   "file": "error-nan.json"
+  },
+  {
+   "name": "error-empty-picture",
+   "operation": "getStreamPicture",
+   "path": "/api/v3/streams/cam-a/picture",
+   "query": {},
+   "headers": {},
+   "status": 200,
+   "reply_headers": {
+    "Content-Type": "image/jpeg"
+   },
+   "file": "error-empty-picture.jpg"
+  },
+  {
+   "name": "visits-pieces",
+   "operation": "listVisits",
+   "path": "/api/v3/visits",
+   "query": {},
+   "headers": {},
+   "status": 200,
+   "reply_headers": {
+    "Content-Type": "application/json"
+   },
+   "file": "visits-pieces.json"
+  },
+  {
+   "name": "visits-odd",
+   "operation": "listVisits",
+   "path": "/api/v3/visits",
+   "query": {},
+   "headers": {},
+   "status": 200,
+   "reply_headers": {
+    "Content-Type": "application/json"
+   },
+   "file": "visits-odd.json"
+  },
+  {
+   "name": "metrics-odd",
+   "operation": "getMetrics",
+   "path": "/api/v3/metrics",
+   "query": {},
+   "headers": {},
+   "status": 200,
+   "reply_headers": {
+    "Content-Type": "text/plain"
+   },
+   "file": "metrics-odd.txt"
+  }
+ ]
+}

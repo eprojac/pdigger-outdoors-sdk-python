@@ -1,0 +1,164 @@
+{
+ "vehicle": {
+  "visits": 111,
+  "vehicles": 111,
+  "people": 0,
+  "open": 0,
+  "closed": 111,
+  "complete": 80,
+  "not_complete": 31,
+  "first": "2026-12-01T22:29:50.379Z",
+  "last": "2026-12-03T05:02:08.808Z",
+  "types": {
+   "straight_truck": 20,
+   "semi_trailer": 41,
+   "car": 15,
+   "wheel_loader": 10,
+   "unknown": 12,
+   "pickup": 10,
+   "forklift": 3
+  },
+  "loads": {
+   "loaded": 17,
+   "unknown": 15,
+   "empty": 12,
+   "covered": 17
+  },
+  "load_changes": {
+   "unknown": 16,
+   "none": 10,
+   "loaded_here": 20,
+   "unloaded_here": 15
+  },
+  "mean_s": 2435.956,
+  "longest_s": 8987.107,
+  "longest_id": "north-gate-V000049",
+  "stops": 81,
+  "stopped_s": 67031.999,
+  "stop_zones": {
+   "Scale": 44,
+   "Apron": 18
+  },
+  "cameras": {
+   "cam-b": 42,
+   "cam-a": 36,
+   "cam-c": 42,
+   "gate-a": 19,
+   "gate-b": 18,
+   "yard-a": 27
+  },
+  "places": {
+   "weighbridge": 60,
+   "north-gate": 24,
+   "loading-yard": 27
+  },
+  "doubts": {
+   "gap": 11,
+   "lost_inside": 9,
+   "first_seen_inside": 10,
+   "type_not_sure": 10
+  }
+ },
+ "person": {
+  "visits": 39,
+  "vehicles": 0,
+  "people": 39,
+  "open": 0,
+  "closed": 39,
+  "complete": 25,
+  "not_complete": 14,
+  "first": "2026-12-01T22:14:43.296Z",
+  "last": "2026-12-03T03:30:51.448Z",
+  "types": {},
+  "loads": {},
+  "load_changes": {},
+  "mean_s": 1856.461,
+  "longest_s": 7523.701,
+  "longest_id": "north-gate-P000130",
+  "stops": 24,
+  "stopped_s": 12946.141,
+  "stop_zones": {
+   "Scale": 17,
+   "Apron": 6
+  },
+  "cameras": {
+   "gate-a": 8,
+   "yard-a": 6,
+   "cam-a": 14,
+   "cam-b": 14,
+   "cam-c": 16,
+   "gate-b": 5
+  },
+  "places": {
+   "north-gate": 8,
+   "loading-yard": 6,
+   "weighbridge": 25
+  },
+  "doubts": {
+   "type_not_sure": 6,
+   "first_seen_inside": 6,
+   "lost_inside": 1,
+   "gap": 5
+  }
+ },
+ "all": {
+  "visits": 150,
+  "vehicles": 111,
+  "people": 39,
+  "open": 0,
+  "closed": 150,
+  "complete": 105,
+  "not_complete": 45,
+  "first": "2026-12-01T22:14:43.296Z",
+  "last": "2026-12-03T05:02:08.808Z",
+  "types": {
+   "straight_truck": 20,
+   "semi_trailer": 41,
+   "car": 15,
+   "wheel_loader": 10,
+   "unknown": 12,
+   "pickup": 10,
+   "forklift": 3
+  },
+  "loads": {
+   "loaded": 17,
+   "unknown": 15,
+   "empty": 12,
+   "covered": 17
+  },
+  "load_changes": {
+   "unknown": 16,
+   "none": 10,
+   "loaded_here": 20,
+   "unloaded_here": 15
+  },
+  "mean_s": 2285.287,
+  "longest_s": 8987.107,
+  "longest_id": "north-gate-V000049",
+  "stops": 105,
+  "stopped_s": 79978.14,
+  "stop_zones": {
+   "Scale": 61,
+   "Apron": 24
+  },
+  "cameras": {
+   "gate-a": 27,
+   "cam-b": 56,
+   "cam-a": 50,
+   "cam-c": 58,
+   "gate-b": 23,
+   "yard-a": 33
+  },
+  "places": {
+   "north-gate": 32,
+   "weighbridge": 85,
+   "loading-yard": 33
+  },
+  "doubts": {
+   "type_not_sure": 16,
+   "first_seen_inside": 16,
+   "gap": 16,
+   "lost_inside": 10
+  }
+ }
+}

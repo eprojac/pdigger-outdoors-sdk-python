@@ -1,0 +1,3 @@
+weighbridge: aligned
+loading-yard: one camera, nothing to align
+north-gate: still learning how they fit together

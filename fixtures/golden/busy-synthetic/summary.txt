@@ -1,0 +1,30 @@
+vehicle
+111 visits (111 vehicles), 2026-12-01 22:29:50Z to 2026-12-03 05:02:08Z
+111 finished (80 complete, 31 not complete)
+types: 41 semi-trailers, 20 straight trucks, 15 cars, 10 pickup trucks, 10 wheel loaders, 3 forklifts, 12 not known
+loads: 17 covered, 17 loaded, 12 empty, 15 not known
+load changes: 20 loaded here, 15 unloaded here, 10 no change, 16 not known
+stay: 40 min 36 s on average, 2 h 29 min at most (north-gate-V000049)
+stops: 81, 18 h 37 min in all (44 on Scale, 18 on Apron)
+cameras: cam-b 42, cam-c 42, cam-a 36, yard-a 27, gate-a 19, gate-b 18
+places: weighbridge 60, loading-yard 27, north-gate 24
+not complete: 11 because it was out of sight for over 10 s; 10 because it was already inside when it was first seen; 10 because its type is not sure; 9 because it was last seen inside, not at an edge of the view
+person
+39 visits (39 people), 2026-12-01 22:14:43Z to 2026-12-03 03:30:51Z
+39 finished (25 complete, 14 not complete)
+stay: 30 min 56 s on average, 2 h 5 min at most (north-gate-P000130)
+stops: 24, 3 h 35 min in all (17 on Scale, 6 on Apron)
+cameras: cam-c 16, cam-a 14, cam-b 14, gate-a 8, yard-a 6, gate-b 5
+places: weighbridge 25, north-gate 8, loading-yard 6
+not complete: 6 because it was already inside when it was first seen; 6 because its type is not sure; 5 because it was out of sight for over 10 s; 1 because it was last seen inside, not at an edge of the view
+all
+150 visits (111 vehicles and 39 people), 2026-12-01 22:14:43Z to 2026-12-03 05:02:08Z
+150 finished (105 complete, 45 not complete)
+types: 41 semi-trailers, 20 straight trucks, 15 cars, 10 pickup trucks, 10 wheel loaders, 3 forklifts, 12 not known
+loads: 17 covered, 17 loaded, 12 empty, 15 not known
+load changes: 20 loaded here, 15 unloaded here, 10 no change, 16 not known
+stay: 38 min 5 s on average, 2 h 29 min at most (north-gate-V000049)
+stops: 105, 22 h 12 min in all (61 on Scale, 24 on Apron)
+cameras: cam-c 58, cam-b 56, cam-a 50, yard-a 33, gate-a 27, gate-b 23
+places: weighbridge 85, loading-yard 33, north-gate 32
+not complete: 16 because it was already inside when it was first seen; 16 because it was out of sight for over 10 s; 16 because its type is not sure; 10 because it was last seen inside, not at an edge of the view

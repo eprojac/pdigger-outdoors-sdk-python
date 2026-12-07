@@ -1,0 +1,12 @@
+weighbridge: 3 cameras, aligned, measured against cam-a
+  cam-b: aligned, typically 0.60 m apart (1.30 m before), 9 in 10 under 1.40 m, clock -0.14 s, 9 shared objects in 5 min 10 s
+  cam-c: still learning, typically 2.35 m apart, clock difference not measurable, 1 shared object in 8 s
+loading-yard: one camera, nothing to align
+north-gate: 2 cameras, still learning how they fit together, measured against gate-a
+  gate-b: still learning (all that two cameras see goes along one line), clock difference not measurable, 4 shared objects in 41 s
+weighbridge: 3 cameras, only roughly aligned, measured against cam-a
+  cam-b: aligned, typically 0.60 m apart (1.30 m before), 9 in 10 under 1.40 m, clock -0.14 s, 9 shared objects in 5 min 10 s
+  cam-c: still learning, typically 2.35 m apart, clock difference not measurable, 1 shared object in 8 s
+weighbridge: 3 cameras, aligned, measured against cam-a
+  cam-b: aligned, typically 0.60 m apart (1.30 m before), 9 in 10 under 1.40 m, clock -0.14 s, 9 shared objects in 5 min 10 s
+  cam-c: still learning, typically 2.35 m apart, clock difference not measurable, 1 shared object in 8 s

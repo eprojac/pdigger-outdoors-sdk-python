@@ -1,0 +1,461 @@
+semi-trailer e-V000, since 2026-11-30 23:59:58Z (1 s so far), still here
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+car e-V001, since 2026-11-30 23:59:58Z (1 s so far), still here
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+concrete mixer e-V002, since 2026-11-30 23:59:58Z (1 s so far), still here
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+excavator e-V003, since 2026-11-30 23:59:58Z (1 s so far), still here
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+UTV e-V004, since 2026-11-30 23:59:58Z (1 s so far), still here
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+vehicle e-V005, since 2026-11-30 23:59:58Z (1 s so far), still here
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+vehicle e-V006, since 2026-11-30 23:59:58Z (1 s so far), still here
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+semi-trailer e-V007, since 2026-11-30 23:59:58Z (1 s so far), still here
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+car e-V008, since 2026-11-30 23:59:58Z (1 s so far), still here
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+concrete mixer e-V009, since 2026-11-30 23:59:58Z (1 s so far), still here
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+excavator e-V010, since 2026-11-30 23:59:58Z (1 s so far), still here
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+UTV e-V011, since 2026-11-30 23:59:58Z (1 s so far), still here
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+vehicle e-V012, since 2026-11-30 23:59:58Z (1 s so far), still here
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+vehicle e-V013, since 2026-11-30 23:59:58Z (1 s so far), still here
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+semi-trailer e-V000, 2026-11-30 23:59:58Z to 23:59:58Z (0 s), complete
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+car e-V001, 2026-11-30 23:59:58Z to 23:59:58Z (0 s), complete
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+concrete mixer e-V002, 2026-11-30 23:59:58Z to 23:59:59Z (1 s), complete
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+excavator e-V003, 2026-11-30 23:59:58Z to 2026-12-01 00:00:57Z (59 s), complete
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+UTV e-V004, 2026-11-30 23:59:58Z to 2026-12-01 00:00:58Z (1 min), complete
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+vehicle e-V005, 2026-11-30 23:59:58Z to 2026-12-01 00:00:58Z (1 min), complete
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+vehicle e-V006, 2026-11-30 23:59:58Z to 2026-12-01 00:01:00Z (1 min 2 s), complete
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+semi-trailer e-V007, 2026-11-30 23:59:58Z to 2026-12-01 00:59:58Z (1 h), complete
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+car e-V008, 2026-11-30 23:59:58Z to 2026-12-01 00:59:58Z (1 h), complete
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+concrete mixer e-V009, 2026-11-30 23:59:58Z to 2026-12-01 01:00:58Z (1 h 1 min), complete
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+excavator e-V010, 2026-11-30 23:59:58Z to 2026-12-01 01:59:57Z (1 h 59 min), complete
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+semi-trailer e-L000, since 2026-12-01 10:00:00Z (1 s so far), still here
+  load: 50-75 % full when it came (1 % sure)
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+semi-trailer e-L001, since 2026-12-01 10:00:01Z (1 s so far), still here
+  load: 10 % full when it came (1 % sure)
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+semi-trailer e-L002, since 2026-12-01 10:00:02Z (1 s so far), still here
+  load: 0-100 % full when it came (2 % sure)
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+semi-trailer e-L003, since 2026-12-01 10:00:03Z (1 s so far), still here
+  load: 50-51 % full when it came (2 % sure)
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+semi-trailer e-L004, since 2026-12-01 10:00:04Z (1 s so far), still here
+  load: 75-50 % full when it came (3 % sure)
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+semi-trailer e-L005, since 2026-12-01 10:00:05Z (1 s so far), still here
+  load: -5-10 % full when it came (3 % sure)
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+semi-trailer e-L006, since 2026-12-01 10:00:06Z (1 s so far), still here
+  load: loaded when it came (4 % sure)
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+semi-trailer e-L007, since 2026-12-01 10:00:07Z (1 s so far), still here
+  load: loaded when it came (4 % sure)
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+semi-trailer e-L008, since 2026-12-01 10:00:08Z (1 s so far), still here
+  load: loaded when it came (5 % sure)
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+semi-trailer e-L009, since 2026-12-01 10:00:09Z (1 s so far), still here
+  load: 0-1 % full when it came (5 % sure)
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+semi-trailer e-L000, 2026-12-01 10:00:00Z to 10:00:30Z (30 s), complete
+  load: 50-75 % full when it came, loaded when it left (loaded here)
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+semi-trailer e-L001, 2026-12-01 10:00:01Z to 10:00:31Z (30 s), complete
+  load: 10 % full when it came, empty when it left (unloaded here, 1 % sure)
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+semi-trailer e-L002, 2026-12-01 10:00:02Z to 10:00:32Z (30 s), complete
+  load: 0-100 % full when it came, covered when it left (no change, 2 % sure)
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+semi-trailer e-L003, 2026-12-01 10:00:03Z to 10:00:33Z (30 s), complete
+  load: 50-51 % full when it came, not visible when it left (change not known, 2 % sure)
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+semi-trailer e-L004, 2026-12-01 10:00:04Z to 10:00:34Z (30 s), complete
+  load: 75-50 % full when it came, not known when it left (odd change, 3 % sure)
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+semi-trailer e-L005, 2026-12-01 10:00:05Z to 10:00:35Z (30 s), complete
+  load: -5-10 % full when it came, odd state when it left (loaded here, 3 % sure)
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+semi-trailer e-L006, 2026-12-01 10:00:06Z to 10:00:36Z (30 s), complete
+  load: loaded when it came, loaded when it left (unloaded here, 4 % sure)
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+semi-trailer e-L007, 2026-12-01 10:00:07Z to 10:00:37Z (30 s), complete
+  load: loaded when it came, empty when it left (no change, 4 % sure)
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+semi-trailer e-L008, 2026-12-01 10:00:08Z to 10:00:38Z (30 s), complete
+  load: loaded when it came, covered when it left (change not known)
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+semi-trailer e-L009, 2026-12-01 10:00:09Z to 10:00:39Z (30 s), complete
+  load: 0-1 % full when it came, not visible when it left (odd change, 5 % sure)
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+straight truck e-C000, since 2026-12-01 11:00:00Z (1 s so far), still here
+  looks: white cab
+  cargo: 0 block trays
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+straight truck e-C001, since 2026-12-01 11:00:01Z (1 s so far), still here
+  looks: light grey body, no trailer
+  cargo: 1 block tray
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+straight truck e-C002, since 2026-12-01 11:00:02Z (1 s so far), still here
+  looks: 1 trailer
+  cargo: about 1 block tray
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+straight truck e-C003, since 2026-12-01 11:00:03Z (1 s so far), still here
+  looks: 2 trailers
+  cargo: about 14 block trays
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+straight truck e-C004, since 2026-12-01 11:00:04Z (1 s so far), still here
+  looks: 1 trailer
+  cargo: block trays, number not known
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+straight truck e-C005, since 2026-12-01 11:00:05Z (1 s so far), still here
+  looks: white cab
+  cargo: bulk load
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+straight truck e-C006, since 2026-12-01 11:00:06Z (1 s so far), still here
+  looks: light grey body
+  cargo: bulk load, 3
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+straight truck e-C007, since 2026-12-01 11:00:07Z (1 s so far), still here
+  cargo: empty bed
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+straight truck e-C008, since 2026-12-01 11:00:08Z (1 s so far), still here
+  looks: no trailer
+  cargo: closed body
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+straight truck e-C009, since 2026-12-01 11:00:09Z (1 s so far), still here
+  looks: 1 trailer
+  cargo: covered load
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+straight truck e-C010, since 2026-12-01 11:00:10Z (1 s so far), still here
+  looks: white cab, 2 trailers
+  cargo: other cargo, 0
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+straight truck e-C011, since 2026-12-01 11:00:11Z (1 s so far), still here
+  looks: light grey body, 1 trailer
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+straight truck e-C012, since 2026-12-01 11:00:12Z (1 s so far), still here
+  cargo: odd kind, 2
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+straight truck e-C013, since 2026-12-01 11:00:13Z (1 s so far), still here
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+straight truck e-C014, since 2026-12-01 11:00:14Z (1 s so far), still here
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+straight truck e-C015, since 2026-12-01 11:00:15Z (1 s so far), still here
+  looks: white cab, no trailer
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+straight truck e-C016, since 2026-12-01 11:00:16Z (1 s so far), still here
+  looks: light grey body, 1 trailer
+  cargo: 12 block trays
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+straight truck e-C017, since 2026-12-01 11:00:17Z (1 s so far), still here
+  looks: 2 trailers
+  cargo: block trays, number not known
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+straight truck e-C000, 2026-12-01 11:00:00Z to 11:00:12Z (12 s), complete
+  looks: white cab
+  cargo: 0 block trays
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+straight truck e-C001, 2026-12-01 11:00:01Z to 11:00:13Z (12 s), complete
+  looks: light grey body, no trailer
+  cargo: 1 block tray
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+straight truck e-C002, 2026-12-01 11:00:02Z to 11:00:14Z (12 s), complete
+  looks: 1 trailer
+  cargo: about 1 block tray
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+straight truck e-C003, 2026-12-01 11:00:03Z to 11:00:15Z (12 s), complete
+  looks: 2 trailers
+  cargo: about 14 block trays
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+straight truck e-C004, 2026-12-01 11:00:04Z to 11:00:16Z (12 s), complete
+  looks: 1 trailer
+  cargo: block trays, number not known
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+straight truck e-C005, 2026-12-01 11:00:05Z to 11:00:17Z (12 s), complete
+  looks: white cab
+  cargo: bulk load
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+straight truck e-C006, 2026-12-01 11:00:06Z to 11:00:18Z (12 s), complete
+  looks: light grey body
+  cargo: bulk load, 3
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+straight truck e-C007, 2026-12-01 11:00:07Z to 11:00:19Z (12 s), complete
+  cargo: empty bed
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+straight truck e-C008, 2026-12-01 11:00:08Z to 11:00:20Z (12 s), complete
+  looks: no trailer
+  cargo: closed body
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+straight truck e-C009, 2026-12-01 11:00:09Z to 11:00:21Z (12 s), complete
+  looks: 1 trailer
+  cargo: covered load
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+straight truck e-C010, 2026-12-01 11:00:10Z to 11:00:22Z (12 s), complete
+  looks: white cab, 2 trailers
+  cargo: other cargo, 0
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+straight truck e-C011, 2026-12-01 11:00:11Z to 11:00:23Z (12 s), complete
+  looks: light grey body, 1 trailer
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+straight truck e-C012, 2026-12-01 11:00:12Z to 11:00:24Z (12 s), complete
+  cargo: odd kind, 2
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+straight truck e-C013, 2026-12-01 11:00:13Z to 11:00:25Z (12 s), complete
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+straight truck e-C014, 2026-12-01 11:00:14Z to 11:00:26Z (12 s), complete
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+straight truck e-C015, 2026-12-01 11:00:15Z to 11:00:27Z (12 s), complete
+  looks: white cab, no trailer
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+straight truck e-C016, 2026-12-01 11:00:16Z to 11:00:28Z (12 s), complete
+  looks: light grey body, 1 trailer
+  cargo: 12 block trays
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+straight truck e-C017, 2026-12-01 11:00:17Z to 11:00:29Z (12 s), complete
+  looks: 2 trailers
+  cargo: block trays, number not known
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+object e-bare, since 2026-12-01 12:00:00Z, still here
+odd kind e-odd, since 2026-12-01 12:00:00Z, odd state
+object e-end-only, 2026-12-01 12:00:00Z to 12:01:30Z (1 min 30 s), complete
+object e-backwards, 2026-12-01 12:01:00Z to 12:00:00Z (0 s), complete
+person e-merged, 2026-12-01 12:00:00Z to 12:00:05Z (5 s), part of another visit
+semi-trailer e-times, 2026-12-01 12:00:00Z to 12:30:00Z (30 min), complete
+  seen by 1 camera: cam-z
+semi-trailer e-rev, 2026-12-01 12:00:00Z to 12:01:40Z (1 min 40 s), complete
+semi-trailer e-rev, 2026-12-01 12:00:00Z to 12:01:41Z (1 min 41 s), complete
+semi-trailer e-rev, 2026-12-01 12:00:00Z to 12:01:42Z (1 min 42 s), complete
+semi-trailer e-rev, 2026-12-01 12:00:00Z to 12:01:43Z (1 min 43 s), complete
+semi-trailer e-rev, 2026-12-01 12:00:00Z to 12:01:44Z (1 min 44 s), complete
+machine e-junk, 2026-12-01 12:00:00Z to 12:00:33Z (33 s), not complete
+  stopped 1 s on no-such-zone
+  standing since 12:00:03Z
+  stopped 4 s
+  on nameless since 12:00:00Z, no stop there
+  on z for 3 s, no stop there
+  crossed g at 12:00:04Z
+  crossed a camera's line at 12:00:05Z (odd way)
+  seen by 1 camera: cam-z
+  not complete because: it was out of sight for over 10 s; odd code; words of the unit; it was out of sight for over 10 s
+semi-trailer e-doubts, 2026-12-01 12:00:00Z to 12:01:10Z (1 min 10 s), not complete
+  seen by 2 cameras: cam "x", cam/y
+  not complete because: it was already inside when it was first seen; it has not left yet; it was last seen inside, not at an edge of the view; the stream ended while it was there; its type is not sure; its load could not be read; it was out of sight for over 10 s; the observed positions leave the object's identity uncertain; it and another one were told as one for a while; another visit was in the same spot at the same time: the two may be one; a camera that saw it did not fit the others
+  note: two stretches were joined by place and look; only one camera saw it where two should; two objects turned out to be one; near the camera it was boxed in pieces, and the pieces were joined to it; a camera reused its track ID and the interpreter separated the two vehicle tracks
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+semi-trailer e-notes-0, 2026-12-01 12:00:00Z to 12:01:11Z (1 min 11 s), not complete
+  seen by 2 cameras: cam "x", cam/y
+  not complete because: only one camera saw it where two should
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+semi-trailer e-notes-1, 2026-12-01 12:00:00Z to 12:01:12Z (1 min 12 s), complete
+  seen by 2 cameras: cam "x", cam/y
+  note: two stretches were joined by place and look; two objects turned out to be one
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+semi-trailer e-notes-2, 2026-12-01 12:00:00Z to 12:01:13Z (1 min 13 s), not complete
+  seen by 2 cameras: cam "x", cam/y
+  not complete because: it was out of sight for over 10 s
+  note: two objects turned out to be one
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+semi-trailer e-notes-3, 2026-12-01 12:00:00Z to 12:01:14Z (1 min 14 s), complete
+  seen by 2 cameras: cam "x", cam/y
+  note: it was out of sight for over 10 s; two stretches were joined by place and look
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+semi-trailer e-notes-4, 2026-12-01 12:00:00Z to 12:01:15Z (1 min 15 s), complete
+  seen by 2 cameras: cam "x", cam/y
+  note: two objects turned out to be one
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+semi-trailer e-notes-5, 2026-12-01 12:00:00Z to 12:01:16Z (1 min 16 s), complete
+  seen by 2 cameras: cam "x", cam/y
+  note: near the camera it was boxed in pieces, and the pieces were joined to it
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+semi-trailer e-notes-6, 2026-12-01 12:00:00Z to 12:01:17Z (1 min 17 s), not complete
+  seen by 2 cameras: cam "x", cam/y
+  not complete because: it was last seen inside, not at an edge of the view
+  note: near the camera it was boxed in pieces, and the pieces were joined to it
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+semi-trailer e-told-0, 2026-12-01 12:00:00Z to 12:01:21Z (1 min 21 s), complete
+  seen by 2 cameras: cam "x", cam/y
+  note: only one camera saw it where two should
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+semi-trailer e-told-1, 2026-12-01 12:00:00Z to 12:01:22Z (1 min 22 s), not complete
+  seen by 2 cameras: cam "x", cam/y
+  not complete because: it was out of sight for over 10 s
+  note: two stretches were joined by place and look; two objects turned out to be one
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+semi-trailer e-told-2, 2026-12-01 12:00:00Z to 12:01:23Z (1 min 23 s), complete
+  seen by 2 cameras: cam "x", cam/y
+  note: only one camera saw it where two should; its own words
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+semi-trailer e-told-3, 2026-12-01 12:00:00Z to 12:01:24Z (1 min 24 s), complete
+  seen by 2 cameras: cam "x", cam/y
+  note: two objects turned out to be one
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+semi-trailer e-told-4, 2026-12-01 12:00:00Z to 12:01:25Z (1 min 25 s), not complete
+  seen by 2 cameras: cam "x", cam/y
+  not complete because: its type is not sure
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+semi-trailer e-open-notes, since 2026-12-01 12:00:00Z (2 s so far), still here
+  seen by 2 cameras: cam "x", cam/y
+  note: two stretches were joined by place and look
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+semi-trailer e-open-told, since 2026-12-01 12:00:00Z (2 s so far), still here
+  seen by 2 cameras: cam "x", cam/y
+  note: only one camera saw it where two should
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+semi-trailer e-open, since 2026-12-01 12:00:00Z (3 s so far), still here
+  load: empty when it came (100 % sure)
+  standing since 12:00:01Z on Größe <1> & more, not the whole vehicle on it
+  on nameless since 12:00:00Z, no stop there
+  seen by 2 cameras: cam "x", cam/y
+  so far in doubt: it was already inside when it was first seen; it was out of sight for over 10 s
+  note: only one camera saw it where two should
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+semi-trailer e-open-odd, since 2026-12-01 12:00:00Z (5 s so far), still here
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+person e-P0, 2026-12-01 12:00:00Z to 12:00:10Z (10 s), complete
+  looks: hi-vis vest, no hard hat
+  stopped 2 s on Größe <1> & more
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+person e-P1, 2026-12-01 12:00:01Z to 12:00:11Z (10 s), complete
+  looks: hi-vis vest, no hard hat, bent over
+  stopped 2 s on Größe <1> & more
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+person e-P2, 2026-12-01 12:00:02Z to 12:00:12Z (10 s), complete
+  looks: hard hat
+  stopped 2 s on Größe <1> & more
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+person e-P3, 2026-12-01 12:00:03Z to 12:00:13Z (10 s), complete
+  stopped 2 s on Größe <1> & more
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+person e-P4, 2026-12-01 12:00:04Z to 12:00:14Z (10 s), complete
+  looks: no hi-vis vest, hard hat, working
+  stopped 2 s on Größe <1> & more
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+semi-trailer e-overlap, 2026-12-01 12:00:00Z to 12:01:00Z (1 min), complete
+  stopped 11 s on Größe <1> & more, not the whole vehicle on it
+  stopped 10 s on Größe <1> & more, not the whole vehicle on it
+  stopped 3 s on Größe <1> & more
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+wheel loader e-midnight, since 2026-12-02 00:00:00Z (1 s so far), still here
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+UTV e-V011, 2026-11-30 23:59:58Z to 2026-12-01 23:59:58Z (1 d), complete
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+wheel loader e-midnight, 2026-12-02 00:00:00Z to 00:00:30Z (30 s), complete
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+vehicle e-V012, 2026-11-30 23:59:58Z to 2026-12-02 00:59:58Z (1 d 1 h), complete
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified
+vehicle e-V013, 2026-11-30 23:59:58Z to 2026-12-03 07:33:18Z (2 d 7 h), complete
+  seen by 2 cameras: cam "x", cam/y
+  times are nominal: the clocks of cam "x" and cam/y are not verified

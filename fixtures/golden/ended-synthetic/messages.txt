@@ -1,0 +1,14 @@
+2026-11-12 05:10:00Z quarry-V000001 arrived
+visit opened: dump truck quarry-V000001, since 2026-11-12 05:10:00Z (1 s so far), still here
+2026-11-12 05:20:00Z quarry-V000001 left
+visit closed: dump truck quarry-V000001, 2026-11-12 05:10:00Z to 05:20:00Z (10 min), complete
+2026-11-12 05:25:00Z quarry-V000002 arrived
+visit opened: dump truck quarry-V000002, since 2026-11-12 05:25:00Z (1 s so far), still here
+2026-11-12 05:29:00Z quarry-V000003 arrived
+visit opened: car quarry-V000003, since 2026-11-12 05:29:00Z (1 s so far), still here
+2026-11-12 05:29:58Z quarry-P000001 arrived
+visit opened: person quarry-P000001, since 2026-11-12 05:29:58Z (1 s so far), still here
+2026-11-12 05:29:59Z quarry-V000003 left
+visit closed: dump truck quarry-V000002, 2026-11-12 05:25:00Z to 05:30:00Z (5 min 1 s), not complete
+visit closed: person quarry-P000001, 2026-11-12 05:29:58Z to 05:30:00Z (3 s), not complete
+visit closed: car quarry-V000003, 2026-11-12 05:29:00Z to 05:29:59Z (1 min), complete

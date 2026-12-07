@@ -1,0 +1,277 @@
+[
+ {
+  "name": "one event",
+  "chunks": [
+   "event: visit\nid: 5\ndata: {\"a\":1}\n\n"
+  ],
+  "events": [
+   [
+    "visit",
+    "{\"a\":1}",
+    "5"
+   ]
+  ],
+  "comments": 0
+ },
+ {
+  "name": "no event name",
+  "chunks": [
+   "data: x\n\n"
+  ],
+  "events": [
+   [
+    "message",
+    "x",
+    null
+   ]
+  ],
+  "comments": 0
+ },
+ {
+  "name": "several data lines",
+  "chunks": [
+   "data: a\ndata:b\ndata\ndata:  c\n\n"
+  ],
+  "events": [
+   [
+    "message",
+    "a\nb\n\n c",
+    null
+   ]
+  ],
+  "comments": 0
+ },
+ {
+  "name": "comments",
+  "chunks": [
+   ": hb\n\n:\n\ndata: x\n: between\n\n"
+  ],
+  "events": [
+   [
+    "message",
+    "x",
+    null
+   ]
+  ],
+  "comments": 3
+ },
+ {
+  "name": "carriage returns",
+  "chunks": [
+   "event: a\r\ndata: 1\r\n\r\nevent: b\rdata: 2\r\r"
+  ],
+  "events": [
+   [
+    "a",
+    "1",
+    null
+   ],
+   [
+    "b",
+    "2",
+    null
+   ]
+  ],
+  "comments": 0
+ },
+ {
+  "name": "a line end in two pieces",
+  "chunks": [
+   "data: 1\r",
+   "\n\r",
+   "\ndata: 2\n",
+   "\n"
+  ],
+  "events": [
+   [
+    "message",
+    "1",
+    null
+   ],
+   [
+    "message",
+    "2",
+    null
+   ]
+  ],
+  "comments": 0
+ },
+ {
+  "name": "pieces",
+  "chunks": [
+   "eve",
+   "nt: x\nda",
+   "ta: ",
+   "{}\n",
+   "\n"
+  ],
+  "events": [
+   [
+    "x",
+    "{}",
+    null
+   ]
+  ],
+  "comments": 0
+ },
+ {
+  "name": "byte order mark",
+  "chunks": [
+   "﻿data: x\n\n﻿data: y\n\n"
+  ],
+  "events": [
+   [
+    "message",
+    "x",
+    null
+   ]
+  ],
+  "comments": 0
+ },
+ {
+  "name": "unfinished",
+  "chunks": [
+   "data: whole\n\ndata: not whole\n"
+  ],
+  "events": [
+   [
+    "message",
+    "whole",
+    null
+   ]
+  ],
+  "comments": 0
+ },
+ {
+  "name": "no data",
+  "chunks": [
+   "event: x\nid: 7\n\ndata: y\n\n"
+  ],
+  "events": [
+   [
+    "message",
+    "y",
+    null
+   ]
+  ],
+  "comments": 0
+ },
+ {
+  "name": "id does not stick",
+  "chunks": [
+   "id: 1\ndata: a\n\ndata: b\n\nid\ndata: c\n\n"
+  ],
+  "events": [
+   [
+    "message",
+    "a",
+    "1"
+   ],
+   [
+    "message",
+    "b",
+    null
+   ],
+   [
+    "message",
+    "c",
+    ""
+   ]
+  ],
+  "comments": 0
+ },
+ {
+  "name": "id with a zero byte",
+  "chunks": [
+   "id: 1\u0000\ndata: a\n\n"
+  ],
+  "events": [
+   [
+    "message",
+    "a",
+    null
+   ]
+  ],
+  "comments": 0
+ },
+ {
+  "name": "unknown fields",
+  "chunks": [
+   "retry: 3000\nfoo: bar\ndata: x\nretry\n\n"
+  ],
+  "events": [
+   [
+    "message",
+    "x",
+    null
+   ]
+  ],
+  "comments": 0
+ },
+ {
+  "name": "colon in the value",
+  "chunks": [
+   "data: a: b\ndata::c\n\n"
+  ],
+  "events": [
+   [
+    "message",
+    "a: b\n:c",
+    null
+   ]
+  ],
+  "comments": 0
+ },
+ {
+  "name": "letters of two, three and four bytes",
+  "chunks": [
+   "data: ü € 😀\n\n"
+  ],
+  "events": [
+   [
+    "message",
+    "ü € 😀",
+    null
+   ]
+  ],
+  "comments": 0
+ },
+ {
+  "name": "empty data",
+  "chunks": [
+   "data\n\ndata:\n\n"
+  ],
+  "events": [
+   [
+    "message",
+    "",
+    null
+   ],
+   [
+    "message",
+    "",
+    null
+   ]
+  ],
+  "comments": 0
+ },
+ {
+  "name": "event name twice",
+  "chunks": [
+   "event: a\nevent: b\ndata: x\n\nevent\ndata: y\n\n"
+  ],
+  "events": [
+   [
+    "b",
+    "x",
+    null
+   ],
+   [
+    "message",
+    "y",
+    null
+   ]
+  ],
+  "comments": 0
+ }
+]

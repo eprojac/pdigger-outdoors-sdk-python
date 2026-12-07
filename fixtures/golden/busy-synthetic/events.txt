@@ -1,0 +1,300 @@
+2026-12-01 22:14:43Z north-gate-P000001 arrived
+2026-12-01 22:22:11Z north-gate-P000001 left after 7 min 28 s
+2026-12-01 22:29:50Z weighbridge-V000002 arrived
+2026-12-01 22:37:18Z weighbridge-V000002 left after 7 min 29 s
+2026-12-01 22:40:35Z north-gate-V000003 arrived
+2026-12-01 22:46:32Z weighbridge-V000004 arrived
+2026-12-01 22:47:00Z loading-yard-P000005 arrived
+2026-12-01 22:53:11Z weighbridge-V000006 arrived
+2026-12-01 22:53:24Z weighbridge-V000006 left after 13 s
+2026-12-01 22:57:58Z loading-yard-V000007 arrived
+2026-12-01 23:01:48Z north-gate-V000003 left after 21 min 13 s
+2026-12-01 23:06:53Z loading-yard-V000007 left after 8 min 56 s
+2026-12-01 23:08:43Z loading-yard-P000005 left after 21 min 43 s
+2026-12-01 23:19:34Z weighbridge-V000008 arrived
+2026-12-01 23:30:30Z weighbridge-P000009 arrived
+2026-12-01 23:46:26Z weighbridge-P000009 left after 15 min 56 s
+2026-12-01 23:50:00Z weighbridge-P000010 arrived
+2026-12-02 00:01:33Z weighbridge-V000011 arrived
+2026-12-02 00:12:09Z loading-yard-V000012 arrived
+2026-12-02 00:13:35Z weighbridge-V000011 left after 12 min 3 s
+2026-12-02 00:25:31Z north-gate-V000013 arrived
+2026-12-02 00:28:10Z weighbridge-V000014 arrived
+2026-12-02 00:40:58Z weighbridge-V000015 arrived
+2026-12-02 00:41:17Z weighbridge-V000015 left after 20 s
+2026-12-02 00:51:12Z north-gate-V000013 left after 25 min 42 s
+2026-12-02 00:56:40Z weighbridge-V000004 left after 2 h 10 min
+2026-12-02 00:58:19Z loading-yard-P000016 arrived
+2026-12-02 00:59:25Z loading-yard-P000016 left after 1 min 6 s
+2026-12-02 01:19:00Z weighbridge-V000017 arrived
+2026-12-02 01:23:21Z weighbridge-P000010 left after 1 h 33 min
+2026-12-02 01:24:36Z weighbridge-V000008 left after 2 h 5 min
+2026-12-02 01:36:39Z north-gate-V000018 arrived
+2026-12-02 01:37:25Z north-gate-V000018 left after 45 s
+2026-12-02 01:55:48Z north-gate-V000019 arrived
+2026-12-02 02:02:27Z north-gate-V000019 left after 6 min 39 s
+2026-12-02 02:14:56Z loading-yard-V000012 left after 2 h 2 min
+2026-12-02 02:16:00Z loading-yard-V000020 arrived
+2026-12-02 02:17:14Z weighbridge-V000017 left after 58 min 14 s
+2026-12-02 02:28:54Z loading-yard-V000020 left after 12 min 53 s
+2026-12-02 02:33:19Z weighbridge-V000021 arrived
+2026-12-02 02:34:22Z weighbridge-V000021 left after 1 min 3 s
+2026-12-02 02:40:14Z weighbridge-V000014 left after 2 h 12 min
+2026-12-02 02:49:02Z north-gate-V000022 arrived
+2026-12-02 03:09:40Z weighbridge-P000023 arrived
+2026-12-02 03:10:22Z weighbridge-P000023 left after 42 s
+2026-12-02 03:25:13Z weighbridge-V000024 arrived
+2026-12-02 03:33:07Z weighbridge-V000025 arrived
+2026-12-02 03:33:36Z weighbridge-V000025 left after 29 s
+2026-12-02 03:49:10Z north-gate-V000026 arrived
+2026-12-02 04:08:26Z weighbridge-V000024 left after 43 min 13 s
+2026-12-02 04:08:54Z weighbridge-V000027 arrived
+2026-12-02 04:11:05Z weighbridge-V000028 arrived
+2026-12-02 04:15:51Z north-gate-V000026 left after 26 min 41 s
+2026-12-02 04:29:44Z loading-yard-V000029 arrived
+2026-12-02 04:34:13Z weighbridge-P000030 arrived
+2026-12-02 04:36:43Z loading-yard-V000031 arrived
+2026-12-02 04:40:35Z loading-yard-V000032 arrived
+2026-12-02 04:41:01Z loading-yard-V000032 left after 27 s
+2026-12-02 04:42:11Z weighbridge-V000028 left after 31 min 7 s
+2026-12-02 04:45:52Z north-gate-V000022 left after 1 h 56 min
+2026-12-02 04:46:45Z weighbridge-V000027 left after 37 min 51 s
+2026-12-02 05:01:23Z north-gate-V000033 arrived
+2026-12-02 05:02:48Z north-gate-V000033 left after 1 min 25 s
+2026-12-02 05:08:45Z weighbridge-V000034 arrived
+2026-12-02 05:10:05Z weighbridge-V000034 left after 1 min 19 s
+2026-12-02 05:10:22Z weighbridge-V000035 arrived
+2026-12-02 05:11:42Z weighbridge-V000035 left after 1 min 21 s
+2026-12-02 05:16:47Z weighbridge-V000036 arrived
+2026-12-02 05:18:06Z weighbridge-V000036 left after 1 min 20 s
+2026-12-02 05:26:08Z north-gate-V000037 arrived
+2026-12-02 05:26:49Z north-gate-V000037 left after 41 s
+2026-12-02 05:33:54Z loading-yard-V000029 left after 1 h 4 min
+2026-12-02 05:38:17Z loading-yard-V000038 arrived
+2026-12-02 05:44:21Z loading-yard-V000038 left after 6 min 4 s
+2026-12-02 05:55:52Z weighbridge-P000039 arrived
+2026-12-02 05:58:30Z weighbridge-V000040 arrived
+2026-12-02 06:18:00Z north-gate-V000041 arrived
+2026-12-02 06:19:29Z north-gate-V000041 left after 1 min 28 s
+2026-12-02 06:20:39Z weighbridge-P000030 left after 1 h 46 min
+2026-12-02 06:32:15Z loading-yard-V000031 left after 1 h 55 min
+2026-12-02 06:39:13Z loading-yard-V000042 arrived
+2026-12-02 06:43:49Z north-gate-V000043 arrived
+2026-12-02 06:48:14Z weighbridge-P000044 arrived
+2026-12-02 06:55:17Z weighbridge-P000044 left after 7 min 3 s
+2026-12-02 07:08:41Z weighbridge-V000045 arrived
+2026-12-02 07:11:14Z weighbridge-V000045 left after 2 min 33 s
+2026-12-02 07:25:38Z weighbridge-P000039 left after 1 h 29 min
+2026-12-02 07:25:47Z weighbridge-V000046 arrived
+2026-12-02 07:27:05Z weighbridge-V000046 left after 1 min 18 s
+2026-12-02 07:33:07Z loading-yard-V000042 left after 53 min 53 s
+2026-12-02 07:36:44Z north-gate-V000047 arrived
+2026-12-02 07:38:00Z north-gate-V000047 left after 1 min 15 s
+2026-12-02 07:39:14Z weighbridge-V000048 arrived
+2026-12-02 07:49:14Z north-gate-V000049 arrived
+2026-12-02 07:58:34Z loading-yard-V000050 arrived
+2026-12-02 08:00:14Z loading-yard-V000050 left after 1 min 40 s
+2026-12-02 08:00:17Z weighbridge-V000048 left after 21 min 3 s
+2026-12-02 08:03:00Z weighbridge-V000040 left after 2 h 4 min
+2026-12-02 08:13:38Z loading-yard-V000051 arrived
+2026-12-02 08:18:15Z loading-yard-P000052 arrived
+2026-12-02 08:30:44Z weighbridge-P000053 arrived
+2026-12-02 08:31:44Z weighbridge-P000053 left after 1 min 1 s
+2026-12-02 08:33:39Z loading-yard-V000051 left after 20 min
+2026-12-02 08:34:34Z loading-yard-P000052 left after 16 min 19 s
+2026-12-02 08:47:17Z weighbridge-P000054 arrived
+2026-12-02 08:59:40Z north-gate-V000043 left after 2 h 15 min
+2026-12-02 09:05:21Z loading-yard-V000055 arrived
+2026-12-02 09:06:07Z loading-yard-V000055 left after 46 s
+2026-12-02 09:07:01Z weighbridge-P000054 left after 19 min 44 s
+2026-12-02 09:22:48Z weighbridge-V000056 arrived
+2026-12-02 09:42:32Z loading-yard-P000057 arrived
+2026-12-02 09:50:42Z north-gate-P000058 arrived
+2026-12-02 09:50:59Z north-gate-P000058 left after 17 s
+2026-12-02 09:51:33Z north-gate-P000059 arrived
+2026-12-02 10:06:23Z north-gate-V000060 arrived
+2026-12-02 10:06:55Z north-gate-V000060 left after 32 s
+2026-12-02 10:06:58Z weighbridge-V000061 arrived
+2026-12-02 10:07:53Z weighbridge-V000061 left after 56 s
+2026-12-02 10:19:01Z north-gate-V000049 left after 2 h 29 min
+2026-12-02 10:23:51Z weighbridge-V000062 arrived
+2026-12-02 10:24:48Z loading-yard-V000063 arrived
+2026-12-02 10:25:41Z loading-yard-V000063 left after 53 s
+2026-12-02 10:39:04Z north-gate-P000059 left after 47 min 31 s
+2026-12-02 10:39:31Z loading-yard-P000064 arrived
+2026-12-02 10:50:30Z weighbridge-V000065 arrived
+2026-12-02 10:56:35Z loading-yard-P000057 left after 1 h 14 min
+2026-12-02 10:57:34Z loading-yard-P000064 left after 18 min 3 s
+2026-12-02 11:07:52Z weighbridge-P000066 arrived
+2026-12-02 11:08:41Z weighbridge-P000066 left after 49 s
+2026-12-02 11:14:47Z weighbridge-V000067 arrived
+2026-12-02 11:17:45Z weighbridge-V000068 arrived
+2026-12-02 11:37:35Z north-gate-V000069 arrived
+2026-12-02 11:43:18Z weighbridge-V000056 left after 2 h 20 min
+2026-12-02 11:45:45Z weighbridge-P000070 arrived
+2026-12-02 11:49:33Z weighbridge-P000070 left after 3 min 49 s
+2026-12-02 11:57:49Z weighbridge-V000071 arrived
+2026-12-02 12:11:59Z weighbridge-V000072 arrived
+2026-12-02 12:14:54Z weighbridge-V000071 left after 17 min 5 s
+2026-12-02 12:28:22Z north-gate-P000073 arrived
+2026-12-02 12:29:16Z north-gate-P000073 left after 54 s
+2026-12-02 12:29:56Z weighbridge-V000062 left after 2 h 6 min
+2026-12-02 12:30:49Z weighbridge-V000067 left after 1 h 16 min
+2026-12-02 12:41:48Z weighbridge-V000074 arrived
+2026-12-02 12:56:50Z weighbridge-P000075 arrived
+2026-12-02 12:57:10Z weighbridge-V000068 left after 1 h 39 min
+2026-12-02 13:00:06Z weighbridge-P000076 arrived
+2026-12-02 13:05:35Z weighbridge-V000072 left after 53 min 36 s
+2026-12-02 13:06:56Z weighbridge-V000065 left after 2 h 16 min
+2026-12-02 13:09:06Z weighbridge-P000077 arrived
+2026-12-02 13:10:10Z weighbridge-P000077 left after 1 min 4 s
+2026-12-02 13:28:44Z weighbridge-V000078 arrived
+2026-12-02 13:33:49Z north-gate-V000069 left after 1 h 56 min
+2026-12-02 13:37:03Z weighbridge-V000078 left after 8 min 19 s
+2026-12-02 13:39:10Z weighbridge-P000079 arrived
+2026-12-02 13:40:34Z weighbridge-P000079 left after 1 min 24 s
+2026-12-02 13:53:16Z weighbridge-V000074 left after 1 h 11 min
+2026-12-02 13:59:33Z weighbridge-P000080 arrived
+2026-12-02 14:00:16Z weighbridge-P000080 left after 43 s
+2026-12-02 14:09:12Z weighbridge-V000081 arrived
+2026-12-02 14:10:07Z weighbridge-P000076 left after 1 h 10 min
+2026-12-02 14:23:01Z north-gate-V000082 arrived
+2026-12-02 14:23:56Z weighbridge-V000083 arrived
+2026-12-02 14:24:17Z weighbridge-P000075 left after 1 h 27 min
+2026-12-02 14:25:07Z weighbridge-V000083 left after 1 min 12 s
+2026-12-02 14:41:53Z weighbridge-V000084 arrived
+2026-12-02 15:03:11Z loading-yard-V000085 arrived
+2026-12-02 15:15:54Z weighbridge-V000086 arrived
+2026-12-02 15:32:54Z north-gate-V000087 arrived
+2026-12-02 15:33:22Z north-gate-V000087 left after 28 s
+2026-12-02 15:47:31Z weighbridge-V000084 left after 1 h 5 min
+2026-12-02 15:49:03Z weighbridge-V000088 arrived
+2026-12-02 15:50:14Z weighbridge-V000088 left after 1 min 11 s
+2026-12-02 15:56:30Z weighbridge-V000089 arrived
+2026-12-02 15:58:21Z north-gate-V000082 left after 1 h 35 min
+2026-12-02 16:03:16Z weighbridge-V000089 left after 6 min 45 s
+2026-12-02 16:14:52Z weighbridge-V000090 arrived
+2026-12-02 16:17:17Z weighbridge-V000081 left after 2 h 8 min
+2026-12-02 16:19:02Z weighbridge-P000091 arrived
+2026-12-02 16:23:29Z loading-yard-V000092 arrived
+2026-12-02 16:33:55Z loading-yard-V000085 left after 1 h 30 min
+2026-12-02 16:35:33Z weighbridge-V000093 arrived
+2026-12-02 16:39:27Z loading-yard-V000092 left after 15 min 58 s
+2026-12-02 16:44:35Z weighbridge-P000094 arrived
+2026-12-02 16:45:38Z north-gate-V000095 arrived
+2026-12-02 16:46:04Z north-gate-V000095 left after 26 s
+2026-12-02 16:52:37Z weighbridge-V000093 left after 17 min 4 s
+2026-12-02 16:57:55Z weighbridge-V000096 arrived
+2026-12-02 16:59:02Z weighbridge-V000096 left after 1 min 7 s
+2026-12-02 17:03:54Z weighbridge-P000097 arrived
+2026-12-02 17:04:29Z weighbridge-P000097 left after 35 s
+2026-12-02 17:04:43Z weighbridge-P000091 left after 45 min 41 s
+2026-12-02 17:09:44Z loading-yard-V000098 arrived
+2026-12-02 17:10:20Z loading-yard-V000098 left after 36 s
+2026-12-02 17:17:17Z weighbridge-V000099 arrived
+2026-12-02 17:22:00Z weighbridge-V000099 left after 4 min 43 s
+2026-12-02 17:22:21Z weighbridge-V000086 left after 2 h 6 min
+2026-12-02 17:31:09Z weighbridge-P000100 arrived
+2026-12-02 17:44:40Z weighbridge-V000101 arrived
+2026-12-02 17:45:21Z weighbridge-V000101 left after 41 s
+2026-12-02 17:47:29Z weighbridge-P000100 left after 16 min 20 s
+2026-12-02 18:00:52Z north-gate-V000102 arrived
+2026-12-02 18:01:30Z weighbridge-V000090 left after 1 h 46 min
+2026-12-02 18:03:45Z weighbridge-P000094 left after 1 h 19 min
+2026-12-02 18:04:24Z north-gate-V000102 left after 3 min 32 s
+2026-12-02 18:16:28Z weighbridge-V000103 arrived
+2026-12-02 18:17:16Z weighbridge-V000103 left after 49 s
+2026-12-02 18:34:58Z north-gate-V000104 arrived
+2026-12-02 18:44:28Z north-gate-V000104 left after 9 min 30 s
+2026-12-02 18:55:07Z weighbridge-V000105 arrived
+2026-12-02 19:11:30Z weighbridge-V000105 left after 16 min 23 s
+2026-12-02 19:13:57Z loading-yard-V000106 arrived
+2026-12-02 19:30:35Z weighbridge-P000107 arrived
+2026-12-02 19:39:24Z north-gate-V000108 arrived
+2026-12-02 19:41:20Z weighbridge-V000109 arrived
+2026-12-02 19:42:32Z north-gate-V000108 left after 3 min 8 s
+2026-12-02 20:00:59Z weighbridge-P000110 arrived
+2026-12-02 20:02:04Z weighbridge-P000110 left after 1 min 6 s
+2026-12-02 20:09:40Z loading-yard-V000106 left after 55 min 43 s
+2026-12-02 20:18:16Z weighbridge-P000111 arrived
+2026-12-02 20:26:34Z loading-yard-V000112 arrived
+2026-12-02 20:39:40Z weighbridge-P000111 left after 21 min 23 s
+2026-12-02 20:44:23Z loading-yard-V000113 arrived
+2026-12-02 20:48:50Z loading-yard-V000114 arrived
+2026-12-02 20:52:54Z loading-yard-V000114 left after 4 min 4 s
+2026-12-02 21:03:34Z weighbridge-P000115 arrived
+2026-12-02 21:03:43Z weighbridge-P000115 left after 10 s
+2026-12-02 21:12:30Z weighbridge-V000116 arrived
+2026-12-02 21:15:30Z weighbridge-P000107 left after 1 h 44 min
+2026-12-02 21:30:22Z loading-yard-V000117 arrived
+2026-12-02 21:33:29Z weighbridge-V000116 left after 20 min 59 s
+2026-12-02 21:33:33Z loading-yard-V000113 left after 49 min 10 s
+2026-12-02 21:42:18Z weighbridge-V000109 left after 2 h
+2026-12-02 21:49:03Z north-gate-V000118 arrived
+2026-12-02 21:54:43Z north-gate-V000119 arrived
+2026-12-02 21:55:01Z north-gate-V000119 left after 18 s
+2026-12-02 22:00:05Z north-gate-V000118 left after 11 min 2 s
+2026-12-02 22:12:35Z weighbridge-V000120 arrived
+2026-12-02 22:13:17Z weighbridge-V000120 left after 42 s
+2026-12-02 22:15:57Z loading-yard-V000121 arrived
+2026-12-02 22:23:32Z loading-yard-V000121 left after 7 min 35 s
+2026-12-02 22:23:46Z loading-yard-V000112 left after 1 h 57 min
+2026-12-02 22:31:47Z weighbridge-V000122 arrived
+2026-12-02 22:33:58Z weighbridge-V000123 arrived
+2026-12-02 22:34:38Z weighbridge-V000123 left after 40 s
+2026-12-02 22:35:56Z loading-yard-V000117 left after 1 h 5 min
+2026-12-02 22:48:18Z weighbridge-P000124 arrived
+2026-12-02 22:58:43Z weighbridge-P000124 left after 10 min 25 s
+2026-12-02 23:08:07Z loading-yard-V000125 arrived
+2026-12-02 23:09:20Z loading-yard-V000126 arrived
+2026-12-02 23:09:45Z loading-yard-V000126 left after 25 s
+2026-12-02 23:17:58Z weighbridge-V000127 arrived
+2026-12-02 23:18:32Z weighbridge-V000122 left after 46 min 45 s
+2026-12-02 23:31:46Z weighbridge-V000127 left after 13 min 48 s
+2026-12-02 23:32:10Z loading-yard-V000125 left after 24 min 3 s
+2026-12-02 23:39:26Z weighbridge-V000128 arrived
+2026-12-02 23:50:02Z weighbridge-V000129 arrived
+2026-12-02 23:51:19Z weighbridge-V000129 left after 1 min 17 s
+2026-12-03 00:04:12Z north-gate-P000130 arrived
+2026-12-03 00:08:21Z weighbridge-V000131 arrived
+2026-12-03 00:15:07Z north-gate-P000132 arrived
+2026-12-03 00:16:03Z north-gate-P000132 left after 56 s
+2026-12-03 00:18:34Z north-gate-P000133 arrived
+2026-12-03 00:33:30Z north-gate-P000133 left after 14 min 55 s
+2026-12-03 00:33:55Z weighbridge-V000134 arrived
+2026-12-03 00:40:31Z weighbridge-V000135 arrived
+2026-12-03 00:41:22Z weighbridge-V000135 left after 51 s
+2026-12-03 00:49:47Z weighbridge-V000136 arrived
+2026-12-03 00:50:08Z weighbridge-V000136 left after 22 s
+2026-12-03 00:56:04Z weighbridge-V000137 arrived
+2026-12-03 00:56:54Z weighbridge-V000137 left after 50 s
+2026-12-03 01:16:11Z weighbridge-V000138 arrived
+2026-12-03 01:36:39Z weighbridge-V000139 arrived
+2026-12-03 01:39:09Z weighbridge-V000138 left after 22 min 59 s
+2026-12-03 01:52:45Z north-gate-V000140 arrived
+2026-12-03 01:53:48Z north-gate-V000140 left after 1 min 3 s
+2026-12-03 02:01:09Z weighbridge-V000141 arrived
+2026-12-03 02:02:06Z weighbridge-V000141 left after 57 s
+2026-12-03 02:03:58Z weighbridge-V000128 left after 2 h 24 min
+2026-12-03 02:09:36Z north-gate-P000130 left after 2 h 5 min
+2026-12-03 02:12:18Z weighbridge-P000142 arrived
+2026-12-03 02:13:45Z loading-yard-V000143 arrived
+2026-12-03 02:31:12Z loading-yard-V000144 arrived
+2026-12-03 02:33:38Z loading-yard-V000145 arrived
+2026-12-03 02:34:32Z weighbridge-V000131 left after 2 h 26 min
+2026-12-03 02:38:54Z loading-yard-P000146 arrived
+2026-12-03 02:45:10Z loading-yard-V000145 left after 11 min 32 s
+2026-12-03 02:52:13Z weighbridge-V000134 left after 2 h 18 min
+2026-12-03 02:55:41Z weighbridge-V000147 arrived
+2026-12-03 02:55:46Z weighbridge-V000139 left after 1 h 19 min
+2026-12-03 02:57:56Z weighbridge-P000142 left after 45 min 37 s
+2026-12-03 03:01:54Z loading-yard-V000143 left after 48 min 8 s
+2026-12-03 03:11:35Z north-gate-P000148 arrived
+2026-12-03 03:13:03Z north-gate-P000148 left after 1 min 28 s
+2026-12-03 03:22:43Z north-gate-V000149 arrived
+2026-12-03 03:23:55Z north-gate-V000149 left after 1 min 13 s
+2026-12-03 03:30:51Z loading-yard-P000146 left after 51 min 57 s
+2026-12-03 03:31:02Z loading-yard-V000150 arrived
+2026-12-03 03:31:29Z loading-yard-V000150 left after 28 s
+2026-12-03 03:42:36Z loading-yard-V000144 left after 1 h 11 min
+2026-12-03 05:02:08Z weighbridge-V000147 left after 2 h 6 min

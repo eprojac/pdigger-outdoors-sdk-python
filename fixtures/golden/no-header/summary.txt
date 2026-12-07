@@ -1,0 +1,29 @@
+vehicle
+10 visits (10 vehicles), 2026-10-27 08:15:00Z to 2026-12-03 06:02:30Z
+8 finished (7 complete, 1 not complete), 2 still here
+types: 2 semi-trailers, 1 rail wagon, 1 locomotive, 1 machine, 1 pickup truck, 1 skid-steer, 1 straight truck, 1 tractor, 1 UTV
+loads: 4 loaded, 1 covered
+load changes: 1 loaded here, 1 unloaded here, 1 no change, 2 not known
+stay: 24 min 19 s on average, 1 h 30 min at most (loading-yard-V000001)
+stops: 4, 16 min 58 s in all (2 on scale)
+cameras: yard-a 4, cam-a 3, cam-b 3, gate-a 2, cam-c 1
+places: loading-yard 4, weighbridge 4, north-gate 2
+not complete: 1 because it was last seen inside, not at an edge of the view
+person
+1 visit (1 person), 2026-12-03 05:33:00Z to 05:34:04Z
+1 finished (1 complete, 0 not complete)
+stay: 1 min 4 s on average, 1 min 4 s at most (weighbridge-P000003)
+stops: 1, 11 s in all (1 on scale)
+cameras: cam-a 1, cam-b 1
+places: weighbridge 1
+all
+11 visits (10 vehicles and 1 person), 2026-10-27 08:15:00Z to 2026-12-03 06:02:30Z
+9 finished (8 complete, 1 not complete), 2 still here
+types: 2 semi-trailers, 1 rail wagon, 1 locomotive, 1 machine, 1 pickup truck, 1 skid-steer, 1 straight truck, 1 tractor, 1 UTV
+loads: 4 loaded, 1 covered
+load changes: 1 loaded here, 1 unloaded here, 1 no change, 2 not known
+stay: 21 min 44 s on average, 1 h 30 min at most (loading-yard-V000001)
+stops: 5, 17 min 9 s in all (3 on scale)
+cameras: cam-a 4, cam-b 4, yard-a 4, gate-a 2, cam-c 1
+places: weighbridge 5, loading-yard 4, north-gate 2
+not complete: 1 because it was last seen inside, not at an edge of the view

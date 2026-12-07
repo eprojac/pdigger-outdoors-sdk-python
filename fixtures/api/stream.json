@@ -1,0 +1,1 @@
+{"id":"cam-a","name":"Gatehouse","place":"weighbridge","kind":"camera","state":"live","state_since":"2026-12-03T05:00:00.000Z","fps":4.96,"width":1280,"height":720,"from":"2026-12-03T05:00:00.120Z","to":"2026-12-03T07:00:00.000Z","duration_s":7199.88,"clock":{"source":"received","verified":true},"calibrated":true,"picture":true,"visits":12,"model":"outdoor-model-1"}

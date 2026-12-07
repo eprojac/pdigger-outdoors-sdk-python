@@ -1,0 +1,6 @@
+pDigger Outdoors SDK for Python
+Copyright 2026 eprojac
+
+Licensed under the Apache License, Version 2.0 (see the LICENSE file).
+
+This package depends on httpx (BSD-3-Clause), which is installed separately and is not included here.

@@ -1,0 +1,7 @@
+recording of edge-unit: 2 places, 3 streams, 170 messages, 73 visits, 2026-11-30 23:59:58Z to 2026-12-03 07:33:18Z
+ünï-yard (Ünï yard – „Süd“ №1 ✓): 2 streams (cam "x", cam/y), odd state, zones Größe <1> & more and nameless, gate g
+bare: 0 streams
+cam "x": stream at ünï-yard, times are nominal
+cam/y: stream at ünï-yard, being replayed, 12.3 pictures a second
+cam-z: stream, 2 visits
+skipped lines: 8

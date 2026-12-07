@@ -1,0 +1,81 @@
+weighbridge, 2026-12-01 22:29:50Z, from history: 1 vehicle
+  straight truck weighbridge-V000002, loaded, seen by cam-b, cam-a and cam-c
+weighbridge, 2026-12-02 01:33:04Z, from history: 2 vehicles
+  semi-trailer weighbridge-V000014, load covered, seen by cam-b
+  semi-trailer weighbridge-V000017, empty, seen by cam-b
+weighbridge, 2026-12-02 04:36:18Z, from history: 2 vehicles, 1 person
+  person weighbridge-P000030, standing for 2 min 1 s, seen by cam-a
+  semi-trailer weighbridge-V000027, empty, seen by cam-c and cam-a
+  vehicle weighbridge-V000028, seen by cam-c and cam-b
+weighbridge, 2026-12-02 07:39:31Z, from history: 2 vehicles
+  vehicle weighbridge-V000040, seen by cam-c and cam-b
+  car weighbridge-V000048, standing for 14 s, seen by cam-b
+weighbridge, 2026-12-02 10:42:45Z, from history: 2 vehicles
+  semi-trailer weighbridge-V000056, seen by cam-c, cam-a and cam-b
+  straight truck weighbridge-V000062, standing for 18 min 51 s, loaded, seen by cam-b, cam-a and cam-c
+weighbridge, 2026-12-02 13:45:59Z, from history: 1 vehicle, 2 people
+  person weighbridge-P000075, seen by cam-b, cam-c and cam-a
+  person weighbridge-P000076, seen by cam-b and cam-c
+  semi-trailer weighbridge-V000074, seen by cam-b, cam-c and cam-a
+weighbridge, 2026-12-02 16:49:13Z, from history: 3 vehicles, 2 people
+  person weighbridge-P000091, seen by cam-c
+  person weighbridge-P000094, standing for 4 min 35 s, seen by cam-b and cam-a
+  semi-trailer weighbridge-V000086, loaded, seen by cam-c and cam-a
+  semi-trailer weighbridge-V000090, standing for 34 min 18 s, load covered, seen by cam-b
+  car weighbridge-V000093, seen by cam-a, cam-c and cam-b
+weighbridge, 2026-12-02 19:52:27Z, from history: 1 vehicle, 1 person
+  person weighbridge-P000107, seen by cam-c
+  car weighbridge-V000109, seen by cam-c
+weighbridge, 2026-12-02 22:55:41Z, from history: 1 vehicle, 1 person
+  person weighbridge-P000124, seen by cam-a, cam-b and cam-c
+  semi-trailer weighbridge-V000122, loaded, seen by cam-a
+weighbridge, 2026-12-03 01:58:54Z, from history: 4 vehicles
+  semi-trailer weighbridge-V000128, loaded, seen by cam-a
+  semi-trailer weighbridge-V000131, loaded, seen by cam-c and cam-b
+  pickup truck weighbridge-V000134, seen by cam-c
+  straight truck weighbridge-V000139, empty, seen by cam-a and cam-c
+weighbridge, 2026-12-03 05:02:08Z, from history: 1 vehicle
+  semi-trailer weighbridge-V000147, empty, seen by cam-b
+loading-yard, 2026-12-01 22:47:00Z, from history: 1 person
+  person loading-yard-P000005, seen by yard-a
+loading-yard, 2026-12-02 01:40:33Z, from history: 1 vehicle
+  semi-trailer loading-yard-V000012, empty, seen by yard-a
+loading-yard, 2026-12-02 04:34:07Z, from history: 1 vehicle
+  vehicle loading-yard-V000029, seen by yard-a
+loading-yard, 2026-12-02 07:27:41Z, from history: 1 vehicle
+  wheel loader loading-yard-V000042, seen by yard-a
+loading-yard, 2026-12-02 10:21:14Z, from history: 1 person
+  person loading-yard-P000057, seen by yard-a
+loading-yard, 2026-12-02 13:14:48Z, from history: nothing there
+loading-yard, 2026-12-02 16:08:21Z, from history: 1 vehicle
+  semi-trailer loading-yard-V000085, load covered, seen by yard-a
+loading-yard, 2026-12-02 19:01:55Z, from history: nothing there
+loading-yard, 2026-12-02 21:55:29Z, from history: 2 vehicles
+  semi-trailer loading-yard-V000112, loaded, seen by yard-a
+  car loading-yard-V000117, seen by yard-a
+loading-yard, 2026-12-03 00:49:02Z, from history: nothing there
+loading-yard, 2026-12-03 03:42:36Z, from history: 1 vehicle
+  pickup truck loading-yard-V000144, seen by yard-a
+north-gate, 2026-12-01 22:14:43Z, from history: 1 person
+  person north-gate-P000001, seen by gate-a
+north-gate, 2026-12-02 01:09:38Z, from history: nothing there
+north-gate, 2026-12-02 04:04:33Z, from history: 2 vehicles
+  forklift north-gate-V000022, seen by gate-a
+  semi-trailer north-gate-V000026, empty, seen by gate-a and gate-b
+north-gate, 2026-12-02 06:59:29Z, from history: 1 vehicle
+  semi-trailer north-gate-V000043, seen by gate-b
+north-gate, 2026-12-02 09:54:24Z, from history: 1 vehicle, 1 person
+  person north-gate-P000059, standing for 2 min 48 s, seen by gate-a
+  straight truck north-gate-V000049, loaded, seen by gate-a and gate-b
+north-gate, 2026-12-02 12:49:19Z, from history: 1 vehicle
+  car north-gate-V000069, seen by gate-a and gate-b
+north-gate, 2026-12-02 15:44:14Z, from history: 1 vehicle
+  vehicle north-gate-V000082, seen by gate-a and gate-b
+north-gate, 2026-12-02 18:39:10Z, from history: 1 vehicle
+  pickup truck north-gate-V000104, seen by gate-a and gate-b
+north-gate, 2026-12-02 21:34:05Z, from history: nothing there
+north-gate, 2026-12-03 00:29:00Z, from history: 2 people
+  person north-gate-P000130, seen by gate-a and gate-b
+  person north-gate-P000133, seen by gate-a and gate-b
+north-gate, 2026-12-03 03:23:55Z, from history: 1 vehicle
+  vehicle north-gate-V000149, seen by gate-b and gate-a

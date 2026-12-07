@@ -1,0 +1,1122 @@
+[
+ {
+  "place": null,
+  "kind": "vehicle",
+  "from": "2026-10-27T08:15:00.000Z",
+  "to": "2026-12-03T06:02:31.900Z",
+  "bucket": "hour",
+  "buckets": [
+   {
+    "start": "2026-10-27T08:15:00.000Z",
+    "end": "2026-10-27T09:00:00.000Z",
+    "arrived": 2,
+    "left": 0,
+    "by_type": {
+     "freight_rail_wagon": 1,
+     "locomotive": 1
+    },
+    "by_load": {
+     "covered": 1
+    },
+    "longest_s": null,
+    "mean_s": null
+   },
+   {
+    "start": "2026-10-27T09:00:00.000Z",
+    "end": "2026-10-27T10:00:00.000Z",
+    "arrived": 0,
+    "left": 2,
+    "by_type": {},
+    "by_load": {},
+    "longest_s": 5400.0,
+    "mean_s": 5170.0
+   },
+   {
+    "start": "2026-10-27T10:00:00.000Z",
+    "end": "2026-10-27T11:00:00.000Z",
+    "arrived": 1,
+    "left": 1,
+    "by_type": {
+     "tractor": 1
+    },
+    "by_load": {},
+    "longest_s": 90.0,
+    "mean_s": 90.0
+   },
+   {
+    "start": "2026-10-27T16:00:00.000Z",
+    "end": "2026-10-27T17:00:00.000Z",
+    "arrived": 1,
+    "left": 1,
+    "by_type": {
+     "skid_steer": 1
+    },
+    "by_load": {
+     "loaded": 1
+    },
+    "longest_s": 3.2,
+    "mean_s": 3.2
+   },
+   {
+    "start": "2026-12-03T05:00:00.000Z",
+    "end": "2026-12-03T06:00:00.000Z",
+    "arrived": 5,
+    "left": 3,
+    "by_type": {
+     "other_machinery": 1,
+     "semi_trailer": 2,
+     "straight_truck": 1,
+     "utv": 1
+    },
+    "by_load": {
+     "loaded": 3
+    },
+    "longest_s": 405.2,
+    "mean_s": 200.0
+   },
+   {
+    "start": "2026-12-03T06:00:00.000Z",
+    "end": "2026-12-03T06:02:31.900Z",
+    "arrived": 1,
+    "left": 1,
+    "by_type": {
+     "pickup": 1
+    },
+    "by_load": {},
+    "longest_s": 640.0,
+    "mean_s": 640.0
+   }
+  ],
+  "total": {
+   "arrived": 10,
+   "left": 8,
+   "by_type": {
+    "freight_rail_wagon": 1,
+    "locomotive": 1,
+    "other_machinery": 1,
+    "pickup": 1,
+    "semi_trailer": 2,
+    "skid_steer": 1,
+    "straight_truck": 1,
+    "tractor": 1,
+    "utv": 1
+   },
+   "by_load": {
+    "covered": 1,
+    "loaded": 4
+   },
+   "longest_s": 5400.0,
+   "mean_s": 1459.15
+  },
+  "bucket_count": 887
+ },
+ {
+  "place": null,
+  "kind": "vehicle",
+  "from": "2026-10-27T08:15:00.000Z",
+  "to": "2026-12-03T06:02:31.900Z",
+  "bucket": "day",
+  "buckets": [
+   {
+    "start": "2026-10-27T08:15:00.000Z",
+    "end": "2026-10-28T00:00:00.000Z",
+    "arrived": 4,
+    "left": 4,
+    "by_type": {
+     "freight_rail_wagon": 1,
+     "locomotive": 1,
+     "skid_steer": 1,
+     "tractor": 1
+    },
+    "by_load": {
+     "covered": 1,
+     "loaded": 1
+    },
+    "longest_s": 5400.0,
+    "mean_s": 2608.3
+   },
+   {
+    "start": "2026-12-03T00:00:00.000Z",
+    "end": "2026-12-03T06:02:31.900Z",
+    "arrived": 6,
+    "left": 4,
+    "by_type": {
+     "other_machinery": 1,
+     "pickup": 1,
+     "semi_trailer": 2,
+     "straight_truck": 1,
+     "utv": 1
+    },
+    "by_load": {
+     "loaded": 3
+    },
+    "longest_s": 640.0,
+    "mean_s": 310.0
+   }
+  ],
+  "total": {
+   "arrived": 10,
+   "left": 8,
+   "by_type": {
+    "freight_rail_wagon": 1,
+    "locomotive": 1,
+    "other_machinery": 1,
+    "pickup": 1,
+    "semi_trailer": 2,
+    "skid_steer": 1,
+    "straight_truck": 1,
+    "tractor": 1,
+    "utv": 1
+   },
+   "by_load": {
+    "covered": 1,
+    "loaded": 4
+   },
+   "longest_s": 5400.0,
+   "mean_s": 1459.15
+  },
+  "bucket_count": 38
+ },
+ {
+  "place": null,
+  "kind": "person",
+  "from": "2026-10-27T08:15:00.000Z",
+  "to": "2026-12-03T06:02:31.900Z",
+  "bucket": "hour",
+  "buckets": [
+   {
+    "start": "2026-12-03T05:00:00.000Z",
+    "end": "2026-12-03T06:00:00.000Z",
+    "arrived": 1,
+    "left": 1,
+    "by_type": {
+     "human": 1
+    },
+    "by_load": {},
+    "longest_s": 64.4,
+    "mean_s": 64.4
+   }
+  ],
+  "total": {
+   "arrived": 1,
+   "left": 1,
+   "by_type": {
+    "human": 1
+   },
+   "by_load": {},
+   "longest_s": 64.4,
+   "mean_s": 64.4
+  },
+  "bucket_count": 887
+ },
+ {
+  "place": null,
+  "kind": "person",
+  "from": "2026-10-27T08:15:00.000Z",
+  "to": "2026-12-03T06:02:31.900Z",
+  "bucket": "day",
+  "buckets": [
+   {
+    "start": "2026-12-03T00:00:00.000Z",
+    "end": "2026-12-03T06:02:31.900Z",
+    "arrived": 1,
+    "left": 1,
+    "by_type": {
+     "human": 1
+    },
+    "by_load": {},
+    "longest_s": 64.4,
+    "mean_s": 64.4
+   }
+  ],
+  "total": {
+   "arrived": 1,
+   "left": 1,
+   "by_type": {
+    "human": 1
+   },
+   "by_load": {},
+   "longest_s": 64.4,
+   "mean_s": 64.4
+  },
+  "bucket_count": 38
+ },
+ {
+  "place": null,
+  "kind": null,
+  "from": "2026-10-27T08:15:00.000Z",
+  "to": "2026-12-03T06:02:31.900Z",
+  "bucket": "hour",
+  "buckets": [
+   {
+    "start": "2026-10-27T08:15:00.000Z",
+    "end": "2026-10-27T09:00:00.000Z",
+    "arrived": 2,
+    "left": 0,
+    "by_type": {
+     "freight_rail_wagon": 1,
+     "locomotive": 1
+    },
+    "by_load": {
+     "covered": 1
+    },
+    "longest_s": null,
+    "mean_s": null
+   },
+   {
+    "start": "2026-10-27T09:00:00.000Z",
+    "end": "2026-10-27T10:00:00.000Z",
+    "arrived": 0,
+    "left": 2,
+    "by_type": {},
+    "by_load": {},
+    "longest_s": 5400.0,
+    "mean_s": 5170.0
+   },
+   {
+    "start": "2026-10-27T10:00:00.000Z",
+    "end": "2026-10-27T11:00:00.000Z",
+    "arrived": 1,
+    "left": 1,
+    "by_type": {
+     "tractor": 1
+    },
+    "by_load": {},
+    "longest_s": 90.0,
+    "mean_s": 90.0
+   },
+   {
+    "start": "2026-10-27T16:00:00.000Z",
+    "end": "2026-10-27T17:00:00.000Z",
+    "arrived": 1,
+    "left": 1,
+    "by_type": {
+     "skid_steer": 1
+    },
+    "by_load": {
+     "loaded": 1
+    },
+    "longest_s": 3.2,
+    "mean_s": 3.2
+   },
+   {
+    "start": "2026-12-03T05:00:00.000Z",
+    "end": "2026-12-03T06:00:00.000Z",
+    "arrived": 6,
+    "left": 4,
+    "by_type": {
+     "human": 1,
+     "other_machinery": 1,
+     "semi_trailer": 2,
+     "straight_truck": 1,
+     "utv": 1
+    },
+    "by_load": {
+     "loaded": 3
+    },
+    "longest_s": 405.2,
+    "mean_s": 166.1
+   },
+   {
+    "start": "2026-12-03T06:00:00.000Z",
+    "end": "2026-12-03T06:02:31.900Z",
+    "arrived": 1,
+    "left": 1,
+    "by_type": {
+     "pickup": 1
+    },
+    "by_load": {},
+    "longest_s": 640.0,
+    "mean_s": 640.0
+   }
+  ],
+  "total": {
+   "arrived": 11,
+   "left": 9,
+   "by_type": {
+    "freight_rail_wagon": 1,
+    "human": 1,
+    "locomotive": 1,
+    "other_machinery": 1,
+    "pickup": 1,
+    "semi_trailer": 2,
+    "skid_steer": 1,
+    "straight_truck": 1,
+    "tractor": 1,
+    "utv": 1
+   },
+   "by_load": {
+    "covered": 1,
+    "loaded": 4
+   },
+   "longest_s": 5400.0,
+   "mean_s": 1304.178
+  },
+  "bucket_count": 887
+ },
+ {
+  "place": null,
+  "kind": null,
+  "from": "2026-10-27T08:15:00.000Z",
+  "to": "2026-12-03T06:02:31.900Z",
+  "bucket": "day",
+  "buckets": [
+   {
+    "start": "2026-10-27T08:15:00.000Z",
+    "end": "2026-10-28T00:00:00.000Z",
+    "arrived": 4,
+    "left": 4,
+    "by_type": {
+     "freight_rail_wagon": 1,
+     "locomotive": 1,
+     "skid_steer": 1,
+     "tractor": 1
+    },
+    "by_load": {
+     "covered": 1,
+     "loaded": 1
+    },
+    "longest_s": 5400.0,
+    "mean_s": 2608.3
+   },
+   {
+    "start": "2026-12-03T00:00:00.000Z",
+    "end": "2026-12-03T06:02:31.900Z",
+    "arrived": 7,
+    "left": 5,
+    "by_type": {
+     "human": 1,
+     "other_machinery": 1,
+     "pickup": 1,
+     "semi_trailer": 2,
+     "straight_truck": 1,
+     "utv": 1
+    },
+    "by_load": {
+     "loaded": 3
+    },
+    "longest_s": 640.0,
+    "mean_s": 260.88
+   }
+  ],
+  "total": {
+   "arrived": 11,
+   "left": 9,
+   "by_type": {
+    "freight_rail_wagon": 1,
+    "human": 1,
+    "locomotive": 1,
+    "other_machinery": 1,
+    "pickup": 1,
+    "semi_trailer": 2,
+    "skid_steer": 1,
+    "straight_truck": 1,
+    "tractor": 1,
+    "utv": 1
+   },
+   "by_load": {
+    "covered": 1,
+    "loaded": 4
+   },
+   "longest_s": 5400.0,
+   "mean_s": 1304.178
+  },
+  "bucket_count": 38
+ },
+ {
+  "place": "loading-yard",
+  "kind": "vehicle",
+  "from": "2026-10-27T08:15:00.000Z",
+  "to": "2026-10-27T16:35:03.200Z",
+  "bucket": "hour",
+  "buckets": [
+   {
+    "start": "2026-10-27T08:15:00.000Z",
+    "end": "2026-10-27T09:00:00.000Z",
+    "arrived": 2,
+    "left": 0,
+    "by_type": {
+     "freight_rail_wagon": 1,
+     "locomotive": 1
+    },
+    "by_load": {
+     "covered": 1
+    },
+    "longest_s": null,
+    "mean_s": null
+   },
+   {
+    "start": "2026-10-27T09:00:00.000Z",
+    "end": "2026-10-27T10:00:00.000Z",
+    "arrived": 0,
+    "left": 2,
+    "by_type": {},
+    "by_load": {},
+    "longest_s": 5400.0,
+    "mean_s": 5170.0
+   },
+   {
+    "start": "2026-10-27T10:00:00.000Z",
+    "end": "2026-10-27T11:00:00.000Z",
+    "arrived": 1,
+    "left": 1,
+    "by_type": {
+     "tractor": 1
+    },
+    "by_load": {},
+    "longest_s": 90.0,
+    "mean_s": 90.0
+   },
+   {
+    "start": "2026-10-27T16:00:00.000Z",
+    "end": "2026-10-27T16:35:03.200Z",
+    "arrived": 1,
+    "left": 1,
+    "by_type": {
+     "skid_steer": 1
+    },
+    "by_load": {
+     "loaded": 1
+    },
+    "longest_s": 3.2,
+    "mean_s": 3.2
+   }
+  ],
+  "total": {
+   "arrived": 4,
+   "left": 4,
+   "by_type": {
+    "freight_rail_wagon": 1,
+    "locomotive": 1,
+    "skid_steer": 1,
+    "tractor": 1
+   },
+   "by_load": {
+    "covered": 1,
+    "loaded": 1
+   },
+   "longest_s": 5400.0,
+   "mean_s": 2608.3
+  },
+  "bucket_count": 9
+ },
+ {
+  "place": "loading-yard",
+  "kind": "vehicle",
+  "from": "2026-10-27T08:15:00.000Z",
+  "to": "2026-10-27T16:35:03.200Z",
+  "bucket": "day",
+  "buckets": [
+   {
+    "start": "2026-10-27T08:15:00.000Z",
+    "end": "2026-10-27T16:35:03.200Z",
+    "arrived": 4,
+    "left": 4,
+    "by_type": {
+     "freight_rail_wagon": 1,
+     "locomotive": 1,
+     "skid_steer": 1,
+     "tractor": 1
+    },
+    "by_load": {
+     "covered": 1,
+     "loaded": 1
+    },
+    "longest_s": 5400.0,
+    "mean_s": 2608.3
+   }
+  ],
+  "total": {
+   "arrived": 4,
+   "left": 4,
+   "by_type": {
+    "freight_rail_wagon": 1,
+    "locomotive": 1,
+    "skid_steer": 1,
+    "tractor": 1
+   },
+   "by_load": {
+    "covered": 1,
+    "loaded": 1
+   },
+   "longest_s": 5400.0,
+   "mean_s": 2608.3
+  },
+  "bucket_count": 1
+ },
+ {
+  "place": "loading-yard",
+  "kind": "person",
+  "from": "2026-10-27T08:15:00.000Z",
+  "to": "2026-10-27T16:35:03.200Z",
+  "bucket": "hour",
+  "buckets": [],
+  "total": {
+   "arrived": 0,
+   "left": 0,
+   "by_type": {},
+   "by_load": {},
+   "longest_s": null,
+   "mean_s": null
+  },
+  "bucket_count": 9
+ },
+ {
+  "place": "loading-yard",
+  "kind": "person",
+  "from": "2026-10-27T08:15:00.000Z",
+  "to": "2026-10-27T16:35:03.200Z",
+  "bucket": "day",
+  "buckets": [],
+  "total": {
+   "arrived": 0,
+   "left": 0,
+   "by_type": {},
+   "by_load": {},
+   "longest_s": null,
+   "mean_s": null
+  },
+  "bucket_count": 1
+ },
+ {
+  "place": "loading-yard",
+  "kind": null,
+  "from": "2026-10-27T08:15:00.000Z",
+  "to": "2026-10-27T16:35:03.200Z",
+  "bucket": "hour",
+  "buckets": [
+   {
+    "start": "2026-10-27T08:15:00.000Z",
+    "end": "2026-10-27T09:00:00.000Z",
+    "arrived": 2,
+    "left": 0,
+    "by_type": {
+     "freight_rail_wagon": 1,
+     "locomotive": 1
+    },
+    "by_load": {
+     "covered": 1
+    },
+    "longest_s": null,
+    "mean_s": null
+   },
+   {
+    "start": "2026-10-27T09:00:00.000Z",
+    "end": "2026-10-27T10:00:00.000Z",
+    "arrived": 0,
+    "left": 2,
+    "by_type": {},
+    "by_load": {},
+    "longest_s": 5400.0,
+    "mean_s": 5170.0
+   },
+   {
+    "start": "2026-10-27T10:00:00.000Z",
+    "end": "2026-10-27T11:00:00.000Z",
+    "arrived": 1,
+    "left": 1,
+    "by_type": {
+     "tractor": 1
+    },
+    "by_load": {},
+    "longest_s": 90.0,
+    "mean_s": 90.0
+   },
+   {
+    "start": "2026-10-27T16:00:00.000Z",
+    "end": "2026-10-27T16:35:03.200Z",
+    "arrived": 1,
+    "left": 1,
+    "by_type": {
+     "skid_steer": 1
+    },
+    "by_load": {
+     "loaded": 1
+    },
+    "longest_s": 3.2,
+    "mean_s": 3.2
+   }
+  ],
+  "total": {
+   "arrived": 4,
+   "left": 4,
+   "by_type": {
+    "freight_rail_wagon": 1,
+    "locomotive": 1,
+    "skid_steer": 1,
+    "tractor": 1
+   },
+   "by_load": {
+    "covered": 1,
+    "loaded": 1
+   },
+   "longest_s": 5400.0,
+   "mean_s": 2608.3
+  },
+  "bucket_count": 9
+ },
+ {
+  "place": "loading-yard",
+  "kind": null,
+  "from": "2026-10-27T08:15:00.000Z",
+  "to": "2026-10-27T16:35:03.200Z",
+  "bucket": "day",
+  "buckets": [
+   {
+    "start": "2026-10-27T08:15:00.000Z",
+    "end": "2026-10-27T16:35:03.200Z",
+    "arrived": 4,
+    "left": 4,
+    "by_type": {
+     "freight_rail_wagon": 1,
+     "locomotive": 1,
+     "skid_steer": 1,
+     "tractor": 1
+    },
+    "by_load": {
+     "covered": 1,
+     "loaded": 1
+    },
+    "longest_s": 5400.0,
+    "mean_s": 2608.3
+   }
+  ],
+  "total": {
+   "arrived": 4,
+   "left": 4,
+   "by_type": {
+    "freight_rail_wagon": 1,
+    "locomotive": 1,
+    "skid_steer": 1,
+    "tractor": 1
+   },
+   "by_load": {
+    "covered": 1,
+    "loaded": 1
+   },
+   "longest_s": 5400.0,
+   "mean_s": 2608.3
+  },
+  "bucket_count": 1
+ },
+ {
+  "place": "north-gate",
+  "kind": "vehicle",
+  "from": "2026-12-03T05:05:00.000Z",
+  "to": "2026-12-03T05:15:01.400Z",
+  "bucket": "hour",
+  "buckets": [
+   {
+    "start": "2026-12-03T05:05:00.000Z",
+    "end": "2026-12-03T05:15:01.400Z",
+    "arrived": 2,
+    "left": 1,
+    "by_type": {
+     "other_machinery": 1,
+     "utv": 1
+    },
+    "by_load": {},
+    "longest_s": 33.0,
+    "mean_s": 33.0
+   }
+  ],
+  "total": {
+   "arrived": 2,
+   "left": 1,
+   "by_type": {
+    "other_machinery": 1,
+    "utv": 1
+   },
+   "by_load": {},
+   "longest_s": 33.0,
+   "mean_s": 33.0
+  },
+  "bucket_count": 1
+ },
+ {
+  "place": "north-gate",
+  "kind": "vehicle",
+  "from": "2026-12-03T05:05:00.000Z",
+  "to": "2026-12-03T05:15:01.400Z",
+  "bucket": "day",
+  "buckets": [
+   {
+    "start": "2026-12-03T05:05:00.000Z",
+    "end": "2026-12-03T05:15:01.400Z",
+    "arrived": 2,
+    "left": 1,
+    "by_type": {
+     "other_machinery": 1,
+     "utv": 1
+    },
+    "by_load": {},
+    "longest_s": 33.0,
+    "mean_s": 33.0
+   }
+  ],
+  "total": {
+   "arrived": 2,
+   "left": 1,
+   "by_type": {
+    "other_machinery": 1,
+    "utv": 1
+   },
+   "by_load": {},
+   "longest_s": 33.0,
+   "mean_s": 33.0
+  },
+  "bucket_count": 1
+ },
+ {
+  "place": "north-gate",
+  "kind": "person",
+  "from": "2026-12-03T05:05:00.000Z",
+  "to": "2026-12-03T05:15:01.400Z",
+  "bucket": "hour",
+  "buckets": [],
+  "total": {
+   "arrived": 0,
+   "left": 0,
+   "by_type": {},
+   "by_load": {},
+   "longest_s": null,
+   "mean_s": null
+  },
+  "bucket_count": 1
+ },
+ {
+  "place": "north-gate",
+  "kind": "person",
+  "from": "2026-12-03T05:05:00.000Z",
+  "to": "2026-12-03T05:15:01.400Z",
+  "bucket": "day",
+  "buckets": [],
+  "total": {
+   "arrived": 0,
+   "left": 0,
+   "by_type": {},
+   "by_load": {},
+   "longest_s": null,
+   "mean_s": null
+  },
+  "bucket_count": 1
+ },
+ {
+  "place": "north-gate",
+  "kind": null,
+  "from": "2026-12-03T05:05:00.000Z",
+  "to": "2026-12-03T05:15:01.400Z",
+  "bucket": "hour",
+  "buckets": [
+   {
+    "start": "2026-12-03T05:05:00.000Z",
+    "end": "2026-12-03T05:15:01.400Z",
+    "arrived": 2,
+    "left": 1,
+    "by_type": {
+     "other_machinery": 1,
+     "utv": 1
+    },
+    "by_load": {},
+    "longest_s": 33.0,
+    "mean_s": 33.0
+   }
+  ],
+  "total": {
+   "arrived": 2,
+   "left": 1,
+   "by_type": {
+    "other_machinery": 1,
+    "utv": 1
+   },
+   "by_load": {},
+   "longest_s": 33.0,
+   "mean_s": 33.0
+  },
+  "bucket_count": 1
+ },
+ {
+  "place": "north-gate",
+  "kind": null,
+  "from": "2026-12-03T05:05:00.000Z",
+  "to": "2026-12-03T05:15:01.400Z",
+  "bucket": "day",
+  "buckets": [
+   {
+    "start": "2026-12-03T05:05:00.000Z",
+    "end": "2026-12-03T05:15:01.400Z",
+    "arrived": 2,
+    "left": 1,
+    "by_type": {
+     "other_machinery": 1,
+     "utv": 1
+    },
+    "by_load": {},
+    "longest_s": 33.0,
+    "mean_s": 33.0
+   }
+  ],
+  "total": {
+   "arrived": 2,
+   "left": 1,
+   "by_type": {
+    "other_machinery": 1,
+    "utv": 1
+   },
+   "by_load": {},
+   "longest_s": 33.0,
+   "mean_s": 33.0
+  },
+  "bucket_count": 1
+ },
+ {
+  "place": "weighbridge",
+  "kind": "vehicle",
+  "from": "2026-12-03T05:00:09.000Z",
+  "to": "2026-12-03T06:02:31.900Z",
+  "bucket": "hour",
+  "buckets": [
+   {
+    "start": "2026-12-03T05:00:09.000Z",
+    "end": "2026-12-03T06:00:00.000Z",
+    "arrived": 3,
+    "left": 2,
+    "by_type": {
+     "semi_trailer": 2,
+     "straight_truck": 1
+    },
+    "by_load": {
+     "loaded": 3
+    },
+    "longest_s": 405.2,
+    "mean_s": 283.5
+   },
+   {
+    "start": "2026-12-03T06:00:00.000Z",
+    "end": "2026-12-03T06:02:31.900Z",
+    "arrived": 1,
+    "left": 1,
+    "by_type": {
+     "pickup": 1
+    },
+    "by_load": {},
+    "longest_s": 640.0,
+    "mean_s": 640.0
+   }
+  ],
+  "total": {
+   "arrived": 4,
+   "left": 3,
+   "by_type": {
+    "pickup": 1,
+    "semi_trailer": 2,
+    "straight_truck": 1
+   },
+   "by_load": {
+    "loaded": 3
+   },
+   "longest_s": 640.0,
+   "mean_s": 402.333
+  },
+  "bucket_count": 2
+ },
+ {
+  "place": "weighbridge",
+  "kind": "vehicle",
+  "from": "2026-12-03T05:00:09.000Z",
+  "to": "2026-12-03T06:02:31.900Z",
+  "bucket": "day",
+  "buckets": [
+   {
+    "start": "2026-12-03T05:00:09.000Z",
+    "end": "2026-12-03T06:02:31.900Z",
+    "arrived": 4,
+    "left": 3,
+    "by_type": {
+     "pickup": 1,
+     "semi_trailer": 2,
+     "straight_truck": 1
+    },
+    "by_load": {
+     "loaded": 3
+    },
+    "longest_s": 640.0,
+    "mean_s": 402.333
+   }
+  ],
+  "total": {
+   "arrived": 4,
+   "left": 3,
+   "by_type": {
+    "pickup": 1,
+    "semi_trailer": 2,
+    "straight_truck": 1
+   },
+   "by_load": {
+    "loaded": 3
+   },
+   "longest_s": 640.0,
+   "mean_s": 402.333
+  },
+  "bucket_count": 1
+ },
+ {
+  "place": "weighbridge",
+  "kind": "person",
+  "from": "2026-12-03T05:00:09.000Z",
+  "to": "2026-12-03T06:02:31.900Z",
+  "bucket": "hour",
+  "buckets": [
+   {
+    "start": "2026-12-03T05:00:09.000Z",
+    "end": "2026-12-03T06:00:00.000Z",
+    "arrived": 1,
+    "left": 1,
+    "by_type": {
+     "human": 1
+    },
+    "by_load": {},
+    "longest_s": 64.4,
+    "mean_s": 64.4
+   }
+  ],
+  "total": {
+   "arrived": 1,
+   "left": 1,
+   "by_type": {
+    "human": 1
+   },
+   "by_load": {},
+   "longest_s": 64.4,
+   "mean_s": 64.4
+  },
+  "bucket_count": 2
+ },
+ {
+  "place": "weighbridge",
+  "kind": "person",
+  "from": "2026-12-03T05:00:09.000Z",
+  "to": "2026-12-03T06:02:31.900Z",
+  "bucket": "day",
+  "buckets": [
+   {
+    "start": "2026-12-03T05:00:09.000Z",
+    "end": "2026-12-03T06:02:31.900Z",
+    "arrived": 1,
+    "left": 1,
+    "by_type": {
+     "human": 1
+    },
+    "by_load": {},
+    "longest_s": 64.4,
+    "mean_s": 64.4
+   }
+  ],
+  "total": {
+   "arrived": 1,
+   "left": 1,
+   "by_type": {
+    "human": 1
+   },
+   "by_load": {},
+   "longest_s": 64.4,
+   "mean_s": 64.4
+  },
+  "bucket_count": 1
+ },
+ {
+  "place": "weighbridge",
+  "kind": null,
+  "from": "2026-12-03T05:00:09.000Z",
+  "to": "2026-12-03T06:02:31.900Z",
+  "bucket": "hour",
+  "buckets": [
+   {
+    "start": "2026-12-03T05:00:09.000Z",
+    "end": "2026-12-03T06:00:00.000Z",
+    "arrived": 4,
+    "left": 3,
+    "by_type": {
+     "human": 1,
+     "semi_trailer": 2,
+     "straight_truck": 1
+    },
+    "by_load": {
+     "loaded": 3
+    },
+    "longest_s": 405.2,
+    "mean_s": 210.467
+   },
+   {
+    "start": "2026-12-03T06:00:00.000Z",
+    "end": "2026-12-03T06:02:31.900Z",
+    "arrived": 1,
+    "left": 1,
+    "by_type": {
+     "pickup": 1
+    },
+    "by_load": {},
+    "longest_s": 640.0,
+    "mean_s": 640.0
+   }
+  ],
+  "total": {
+   "arrived": 5,
+   "left": 4,
+   "by_type": {
+    "human": 1,
+    "pickup": 1,
+    "semi_trailer": 2,
+    "straight_truck": 1
+   },
+   "by_load": {
+    "loaded": 3
+   },
+   "longest_s": 640.0,
+   "mean_s": 317.85
+  },
+  "bucket_count": 2
+ },
+ {
+  "place": "weighbridge",
+  "kind": null,
+  "from": "2026-12-03T05:00:09.000Z",
+  "to": "2026-12-03T06:02:31.900Z",
+  "bucket": "day",
+  "buckets": [
+   {
+    "start": "2026-12-03T05:00:09.000Z",
+    "end": "2026-12-03T06:02:31.900Z",
+    "arrived": 5,
+    "left": 4,
+    "by_type": {
+     "human": 1,
+     "pickup": 1,
+     "semi_trailer": 2,
+     "straight_truck": 1
+    },
+    "by_load": {
+     "loaded": 3
+    },
+    "longest_s": 640.0,
+    "mean_s": 317.85
+   }
+  ],
+  "total": {
+   "arrived": 5,
+   "left": 4,
+   "by_type": {
+    "human": 1,
+    "pickup": 1,
+    "semi_trailer": 2,
+    "straight_truck": 1
+   },
+   "by_load": {
+    "loaded": 3
+   },
+   "longest_s": 640.0,
+   "mean_s": 317.85
+  },
+  "bucket_count": 1
+ }
+]

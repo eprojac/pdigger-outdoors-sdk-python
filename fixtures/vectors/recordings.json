@@ -1,0 +1,797 @@
+{
+ "damaged/array-schema.ndjson": {
+  "error": "decode",
+  "text": "decode: {path}: not an om3-record-1 recording (its schema is an array)"
+ },
+ "damaged/bad-header.ndjson": {
+  "header": {
+   "unit_id": null,
+   "boot": null,
+   "time": null,
+   "kinds": [],
+   "places": [],
+   "streams": [
+    "cam-a"
+   ],
+   "alignments": []
+  },
+  "messages": 1,
+  "skipped": 0,
+  "kinds": [
+   "visit"
+  ],
+  "ids": [
+   101
+  ],
+  "texts": [
+   "visit opened: rail wagon loading-yard-V000001, since 2026-10-27 08:15:00Z (1 s so far), still here"
+  ]
+ },
+ "damaged/bad-lines.ndjson": {
+  "header": {
+   "unit_id": "yard-unit",
+   "boot": "fixture-1",
+   "time": "2026-12-03T07:00:00.250Z",
+   "kinds": [
+    "visit",
+    "event",
+    "alignment",
+    "stream",
+    "now"
+   ],
+   "places": [
+    "weighbridge",
+    "loading-yard",
+    "north-gate"
+   ],
+   "streams": [
+    "cam-a",
+    "cam-b",
+    "cam-c",
+    "yard-a",
+    "gate-a",
+    "gate-b"
+   ],
+   "alignments": []
+  },
+  "messages": 3,
+  "skipped": 8,
+  "kinds": [
+   "visit",
+   "new_kind",
+   "event"
+  ],
+  "ids": [
+   101,
+   9,
+   10
+  ],
+  "texts": [
+   "visit opened: rail wagon loading-yard-V000001, since 2026-10-27 08:15:00Z (1 s so far), still here",
+   "new kind",
+   "2026-12-03 05:00:00Z something: moving�"
+  ]
+ },
+ "damaged/blank.ndjson": {
+  "error": "decode",
+  "text": "decode: {path}: not an om3-record-1 recording (nothing in it is a message)"
+ },
+ "damaged/bom-and-crlf.ndjson": {
+  "header": {
+   "unit_id": "yard-unit",
+   "boot": "fixture-1",
+   "time": "2026-12-03T07:00:00.250Z",
+   "kinds": [
+    "visit",
+    "event",
+    "alignment",
+    "stream",
+    "now"
+   ],
+   "places": [
+    "weighbridge",
+    "loading-yard",
+    "north-gate"
+   ],
+   "streams": [
+    "cam-a",
+    "cam-b",
+    "cam-c",
+    "yard-a",
+    "gate-a",
+    "gate-b"
+   ],
+   "alignments": []
+  },
+  "messages": 5,
+  "skipped": 0,
+  "kinds": [
+   "visit",
+   "visit",
+   "visit",
+   "visit",
+   "visit"
+  ],
+  "ids": [
+   101,
+   102,
+   103,
+   104,
+   105
+  ],
+  "texts": [
+   "visit opened: rail wagon loading-yard-V000001, since 2026-10-27 08:15:00Z (1 s so far), still here",
+   "visit opened: locomotive loading-yard-V000002, since 2026-10-27 08:16:00Z (1 s so far), still here",
+   "visit closed: locomotive loading-yard-V000002, 2026-10-27 08:16:00Z to 09:38:20Z (1 h 22 min), not complete",
+   "visit closed: rail wagon loading-yard-V000001, 2026-10-27 08:15:00Z to 09:45:00Z (1 h 30 min), complete",
+   "visit opened: tractor loading-yard-V000003, since 2026-10-27 10:15:00Z (1 s so far), still here"
+  ]
+ },
+ "damaged/cut-at-the-end.ndjson.gz": {
+  "error": "decode",
+  "text": "decode: {path}: the gzip data ends early (the file is cut off)"
+ },
+ "damaged/cut.ndjson.gz": {
+  "error": "decode",
+  "text": "decode: {path}: the gzip data ends early (the file is cut off)"
+ },
+ "damaged/deep.ndjson": {
+  "header": {
+   "unit_id": "yard-unit",
+   "boot": "fixture-1",
+   "time": "2026-12-03T07:00:00.250Z",
+   "kinds": [
+    "visit",
+    "event",
+    "alignment",
+    "stream",
+    "now"
+   ],
+   "places": [
+    "weighbridge",
+    "loading-yard",
+    "north-gate"
+   ],
+   "streams": [
+    "cam-a",
+    "cam-b",
+    "cam-c",
+    "yard-a",
+    "gate-a",
+    "gate-b"
+   ],
+   "alignments": []
+  },
+  "messages": 2,
+  "skipped": 1,
+  "kinds": [
+   "visit",
+   "visit"
+  ],
+  "ids": [
+   101,
+   101
+  ],
+  "texts": [
+   "visit opened: rail wagon loading-yard-V000001, since 2026-10-27 08:15:00Z (1 s so far), still here",
+   "visit opened: rail wagon loading-yard-V000001, since 2026-10-27 08:15:00Z (1 s so far), still here"
+  ]
+ },
+ "damaged/empty.ndjson": {
+  "error": "decode",
+  "text": "decode: {path}: not an om3-record-1 recording (nothing in it is a message)"
+ },
+ "damaged/half-pairs.ndjson": {
+  "header": {
+   "unit_id": "u�",
+   "boot": null,
+   "time": null,
+   "kinds": [],
+   "places": [
+    "p�"
+   ],
+   "streams": [],
+   "alignments": []
+  },
+  "messages": 4,
+  "skipped": 0,
+  "kinds": [
+   "visit",
+   "visit",
+   "event",
+   "odd�"
+  ],
+  "ids": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "texts": [
+   "visit closed: object v�, since 2026-12-03 05:00:00Z, complete",
+   "visit closed: object v￿, since 2026-12-03 05:00:00Z, complete",
+   "2026-12-03 05:00:01Z a� 😀 b�c�A: �� \\ud800",
+   "odd�"
+  ]
+ },
+ "damaged/header-only.ndjson": {
+  "header": {
+   "unit_id": "yard-unit",
+   "boot": "fixture-1",
+   "time": "2026-12-03T07:00:00.250Z",
+   "kinds": [
+    "visit",
+    "event",
+    "alignment",
+    "stream",
+    "now"
+   ],
+   "places": [
+    "weighbridge",
+    "loading-yard",
+    "north-gate"
+   ],
+   "streams": [
+    "cam-a",
+    "cam-b",
+    "cam-c",
+    "yard-a",
+    "gate-a",
+    "gate-b"
+   ],
+   "alignments": []
+  },
+  "messages": 0,
+  "skipped": 0,
+  "kinds": [],
+  "ids": [],
+  "texts": []
+ },
+ "damaged/header-twice.ndjson": {
+  "header": {
+   "unit_id": "yard-unit",
+   "boot": "fixture-1",
+   "time": "2026-12-03T07:00:00.250Z",
+   "kinds": [
+    "visit",
+    "event",
+    "alignment",
+    "stream",
+    "now"
+   ],
+   "places": [
+    "weighbridge",
+    "loading-yard",
+    "north-gate"
+   ],
+   "streams": [
+    "cam-a",
+    "cam-b",
+    "cam-c",
+    "yard-a",
+    "gate-a",
+    "gate-b"
+   ],
+   "alignments": []
+  },
+  "messages": 1,
+  "skipped": 1,
+  "kinds": [
+   "visit"
+  ],
+  "ids": [
+   101
+  ],
+  "texts": [
+   "visit opened: rail wagon loading-yard-V000001, since 2026-10-27 08:15:00Z (1 s so far), still here"
+  ]
+ },
+ "damaged/huge-numbers.ndjson": {
+  "header": {
+   "unit_id": "yard-unit",
+   "boot": "fixture-1",
+   "time": "2026-12-03T07:00:00.250Z",
+   "kinds": [
+    "visit",
+    "event",
+    "alignment",
+    "stream",
+    "now"
+   ],
+   "places": [
+    "weighbridge",
+    "loading-yard",
+    "north-gate"
+   ],
+   "streams": [
+    "cam-a",
+    "cam-b",
+    "cam-c",
+    "yard-a",
+    "gate-a",
+    "gate-b"
+   ],
+   "alignments": []
+  },
+  "messages": 1,
+  "skipped": 0,
+  "kinds": [
+   "visit"
+  ],
+  "ids": [
+   101
+  ],
+  "texts": [
+   "visit opened: rail wagon loading-yard-V000001, since 2026-10-27 08:15:00Z (1 s so far), still here"
+  ],
+  "raw": [
+   "{\"id\":101,\"time\":\"2026-10-27T08:15:01.600Z\",\"kind\":\"visit\",\"data\":{\"change\":\"opened\",\"visit\":{\"id\":\"loading-yard-V000001\",\"place\":\"loading-yard\",\"kind\":\"vehicle\",\"state\":\"open\",\"merged_into\":null,\"start\":\"2026-10-27T08:15:00.000Z\",\"end\":null,\"duration_s\":1.4,\"type\":\"freight_rail_wagon\",\"label\":\"Rail wagon\",\"type_sure\":0.95,\"description\":null,\"colors\":{\"cab\":null,\"body\":null},\"trailers\":null,\"arrived\":{\"time\":\"2026-10-27T08:15:00.000Z\",\"seen\":true,\"edge\":\"left\",\"stream\":\"yard-a\",\"load\":null},\"left\":null,\"load\":{\"state\":\"covered\",\"band\":null,\"sure\":0.8,\"text\":\"covered\"},\"load_change\":null,\"cargo\":null,\"stops\":[],\"zones\":[],\"gates\":[],\"cameras\":[{\"stream\":\"yard-a\",\"start\":\"2026-10-27T08:15:00.000Z\",\"end\":\"2026-10-27T09:45:00.000Z\",\"tracks\":[\"v1\"],\"share\":1.0}],\"path_m\":null,\"top_speed_mps\":null,\"complete\":false,\"doubts\":[{\"code\":\"still_here\",\"text\":\"it has not left yet\"}],\"person\":null,\"source\":\"precomputed\",\"model\":\"outdoor-model-0\",\"picture\":false,\"far\":null,\"wide\":null,\"rev\":1}}}"
+  ]
+ },
+ "damaged/junk-behind.ndjson.gz": {
+  "error": "decode",
+  "text": "decode: {path}: bad gzip data"
+ },
+ "damaged/no-line-end.ndjson": {
+  "header": {
+   "unit_id": "yard-unit",
+   "boot": "fixture-1",
+   "time": "2026-12-03T07:00:00.250Z",
+   "kinds": [
+    "visit",
+    "event",
+    "alignment",
+    "stream",
+    "now"
+   ],
+   "places": [
+    "weighbridge",
+    "loading-yard",
+    "north-gate"
+   ],
+   "streams": [
+    "cam-a",
+    "cam-b",
+    "cam-c",
+    "yard-a",
+    "gate-a",
+    "gate-b"
+   ],
+   "alignments": []
+  },
+  "messages": 5,
+  "skipped": 0,
+  "kinds": [
+   "visit",
+   "visit",
+   "visit",
+   "visit",
+   "visit"
+  ],
+  "ids": [
+   101,
+   102,
+   103,
+   104,
+   105
+  ],
+  "texts": [
+   "visit opened: rail wagon loading-yard-V000001, since 2026-10-27 08:15:00Z (1 s so far), still here",
+   "visit opened: locomotive loading-yard-V000002, since 2026-10-27 08:16:00Z (1 s so far), still here",
+   "visit closed: locomotive loading-yard-V000002, 2026-10-27 08:16:00Z to 09:38:20Z (1 h 22 min), not complete",
+   "visit closed: rail wagon loading-yard-V000001, 2026-10-27 08:15:00Z to 09:45:00Z (1 h 30 min), complete",
+   "visit opened: tractor loading-yard-V000003, since 2026-10-27 10:15:00Z (1 s so far), still here"
+  ]
+ },
+ "damaged/not-gzip.ndjson.gz": {
+  "error": "decode",
+  "text": "decode: {path}: bad gzip data"
+ },
+ "damaged/odd-schema.ndjson": {
+  "error": "decode",
+  "text": "decode: {path}: not an om3-record-1 recording (its schema is null)"
+ },
+ "damaged/other-schema.ndjson": {
+  "error": "decode",
+  "text": "decode: {path}: not an om3-record-1 recording (its schema is \"pfr1\")"
+ },
+ "damaged/text.txt": {
+  "error": "decode",
+  "text": "decode: {path}: not an om3-record-1 recording (nothing in it is a message)"
+ },
+ "recordings/busy-synthetic.ndjson.gz": {
+  "header": {
+   "unit_id": "yard-unit",
+   "boot": "fixture-1",
+   "time": "2026-12-03T07:00:00.250Z",
+   "kinds": [
+    "visit",
+    "event",
+    "alignment",
+    "stream",
+    "now"
+   ],
+   "places": [
+    "weighbridge",
+    "loading-yard",
+    "north-gate"
+   ],
+   "streams": [
+    "cam-a",
+    "cam-b",
+    "cam-c",
+    "yard-a",
+    "gate-a",
+    "gate-b"
+   ],
+   "alignments": []
+  },
+  "messages": 600,
+  "skipped": 0,
+  "kinds": [
+   "event",
+   "visit",
+   "event",
+   "visit",
+   "event",
+   "visit",
+   "event",
+   "visit",
+   "event",
+   "visit",
+   "event",
+   "visit"
+  ],
+  "ids": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "texts": [
+   "2026-12-01 22:14:43Z north-gate-P000001 arrived",
+   "visit opened: person north-gate-P000001, since 2026-12-01 22:14:43Z (1 s so far), still here",
+   "2026-12-01 22:22:11Z north-gate-P000001 left after 7 min 28 s",
+   "visit closed: person north-gate-P000001, 2026-12-01 22:14:43Z to 22:22:11Z (7 min 28 s), complete",
+   "2026-12-01 22:29:50Z weighbridge-V000002 arrived",
+   "visit opened: straight truck weighbridge-V000002, since 2026-12-01 22:29:50Z (1 s so far), still here",
+   "2026-12-01 22:37:18Z weighbridge-V000002 left after 7 min 29 s",
+   "visit closed: straight truck weighbridge-V000002, 2026-12-01 22:29:50Z to 22:37:18Z (7 min 29 s), complete",
+   "2026-12-01 22:40:35Z north-gate-V000003 arrived",
+   "visit opened: semi-trailer north-gate-V000003, since 2026-12-01 22:40:35Z (1 s so far), still here",
+   "2026-12-01 22:46:32Z weighbridge-V000004 arrived",
+   "visit opened: semi-trailer weighbridge-V000004, since 2026-12-01 22:46:32Z (1 s so far), still here"
+  ]
+ },
+ "recordings/edges-synthetic.ndjson": {
+  "header": {
+   "unit_id": "edge-unit",
+   "boot": null,
+   "time": null,
+   "kinds": [
+    "visit"
+   ],
+   "places": [
+    "ünï-yard",
+    "bare"
+   ],
+   "streams": [
+    "cam \"x\"",
+    "cam/y",
+    "cam-z"
+   ],
+   "alignments": [
+    "bare",
+    "ünï-yard"
+   ]
+  },
+  "messages": 170,
+  "skipped": 8,
+  "kinds": [
+   "visit",
+   "visit",
+   "visit",
+   "visit",
+   "visit",
+   "visit",
+   "visit",
+   "visit",
+   "visit",
+   "visit",
+   "visit",
+   "visit"
+  ],
+  "ids": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "texts": [
+   "visit opened: semi-trailer e-V000, since 2026-11-30 23:59:58Z (1 s so far), still here",
+   "visit opened: car e-V001, since 2026-11-30 23:59:58Z (1 s so far), still here",
+   "visit opened: concrete mixer e-V002, since 2026-11-30 23:59:58Z (1 s so far), still here",
+   "visit opened: excavator e-V003, since 2026-11-30 23:59:58Z (1 s so far), still here",
+   "visit opened: UTV e-V004, since 2026-11-30 23:59:58Z (1 s so far), still here",
+   "visit opened: vehicle e-V005, since 2026-11-30 23:59:58Z (1 s so far), still here",
+   "visit opened: vehicle e-V006, since 2026-11-30 23:59:58Z (1 s so far), still here",
+   "visit opened: semi-trailer e-V007, since 2026-11-30 23:59:58Z (1 s so far), still here",
+   "visit opened: car e-V008, since 2026-11-30 23:59:58Z (1 s so far), still here",
+   "visit opened: concrete mixer e-V009, since 2026-11-30 23:59:58Z (1 s so far), still here",
+   "visit opened: excavator e-V010, since 2026-11-30 23:59:58Z (1 s so far), still here",
+   "visit opened: UTV e-V011, since 2026-11-30 23:59:58Z (1 s so far), still here"
+  ]
+ },
+ "recordings/ended-synthetic.ndjson": {
+  "header": {
+   "unit_id": "yard-unit",
+   "boot": "fixture-1",
+   "time": "2026-12-03T07:00:00.250Z",
+   "kinds": [
+    "visit",
+    "event",
+    "stream"
+   ],
+   "places": [
+    "quarry"
+   ],
+   "streams": [
+    "pit-a"
+   ],
+   "alignments": []
+  },
+  "messages": 14,
+  "skipped": 0,
+  "kinds": [
+   "event",
+   "visit",
+   "event",
+   "visit",
+   "event",
+   "visit",
+   "event",
+   "visit",
+   "event",
+   "visit",
+   "event",
+   "visit"
+  ],
+  "ids": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "texts": [
+   "2026-11-12 05:10:00Z quarry-V000001 arrived",
+   "visit opened: dump truck quarry-V000001, since 2026-11-12 05:10:00Z (1 s so far), still here",
+   "2026-11-12 05:20:00Z quarry-V000001 left",
+   "visit closed: dump truck quarry-V000001, 2026-11-12 05:10:00Z to 05:20:00Z (10 min), complete",
+   "2026-11-12 05:25:00Z quarry-V000002 arrived",
+   "visit opened: dump truck quarry-V000002, since 2026-11-12 05:25:00Z (1 s so far), still here",
+   "2026-11-12 05:29:00Z quarry-V000003 arrived",
+   "visit opened: car quarry-V000003, since 2026-11-12 05:29:00Z (1 s so far), still here",
+   "2026-11-12 05:29:58Z quarry-P000001 arrived",
+   "visit opened: person quarry-P000001, since 2026-11-12 05:29:58Z (1 s so far), still here",
+   "2026-11-12 05:29:59Z quarry-V000003 left",
+   "visit closed: dump truck quarry-V000002, 2026-11-12 05:25:00Z to 05:30:00Z (5 min 1 s), not complete"
+  ]
+ },
+ "recordings/no-header.ndjson.gz": {
+  "header": null,
+  "messages": 39,
+  "skipped": 0,
+  "kinds": [
+   "visit",
+   "visit",
+   "visit",
+   "visit",
+   "visit",
+   "visit",
+   "visit",
+   "visit",
+   "event",
+   "stream",
+   "alignment",
+   "visit"
+  ],
+  "ids": [
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111,
+   112
+  ],
+  "texts": [
+   "visit opened: rail wagon loading-yard-V000001, since 2026-10-27 08:15:00Z (1 s so far), still here",
+   "visit opened: locomotive loading-yard-V000002, since 2026-10-27 08:16:00Z (1 s so far), still here",
+   "visit closed: locomotive loading-yard-V000002, 2026-10-27 08:16:00Z to 09:38:20Z (1 h 22 min), not complete",
+   "visit closed: rail wagon loading-yard-V000001, 2026-10-27 08:15:00Z to 09:45:00Z (1 h 30 min), complete",
+   "visit opened: tractor loading-yard-V000003, since 2026-10-27 10:15:00Z (1 s so far), still here",
+   "visit closed: tractor loading-yard-V000003, 2026-10-27 10:15:00Z to 10:16:30Z (1 min 30 s), complete",
+   "visit opened: skid-steer loading-yard-V000004, since 2026-10-27 16:35:00Z (1 s so far), still here",
+   "visit closed: skid-steer loading-yard-V000004, 2026-10-27 16:35:00Z to 16:35:03Z (3 s), complete",
+   "2026-12-03 05:00:09Z stream cam-c started",
+   "stream: cam-c (Office roof): camera at weighbridge, live, 5.0 pictures a second, data 2026-12-03 05:00:00Z to 07:00:00Z, 0 visits",
+   "alignment: weighbridge: 3 cameras, still learning how they fit together, measured against cam-a",
+   "visit opened: UTV north-gate-V000001, since 2026-12-03 05:05:00Z (1 s so far), still here"
+  ]
+ },
+ "recordings/stretch-synthetic.ndjson": {
+  "header": {
+   "unit_id": "yard-unit",
+   "boot": "fixture-1",
+   "time": "2026-12-03T07:00:00.250Z",
+   "kinds": [
+    "visit",
+    "event",
+    "alignment",
+    "stream"
+   ],
+   "places": [
+    "weighbridge",
+    "loading-yard",
+    "north-gate"
+   ],
+   "streams": [
+    "cam-a",
+    "cam-b",
+    "cam-c",
+    "yard-a",
+    "gate-a",
+    "gate-b"
+   ],
+   "alignments": [
+    "weighbridge",
+    "north-gate"
+   ]
+  },
+  "messages": 18,
+  "skipped": 0,
+  "kinds": [
+   "event",
+   "stream",
+   "event",
+   "visit",
+   "visit",
+   "visit",
+   "alignment",
+   "event",
+   "event",
+   "visit",
+   "visit",
+   "alignment"
+  ],
+  "ids": [
+   148,
+   149,
+   150,
+   151,
+   152,
+   153,
+   154,
+   155,
+   156,
+   157,
+   158,
+   159
+  ],
+  "texts": [
+   "2026-12-03 06:20:29Z stream cam-c stopped (no picture for 10 s)",
+   "stream: cam-c (Office roof): camera at weighbridge, no signal, data 2026-12-03 05:00:00Z to 07:00:00Z, 1 visit",
+   "2026-12-03 06:22:00Z weighbridge-V000022 lost from view after 12 min",
+   "visit closed: wheel loader weighbridge-V000022, 2026-12-03 06:10:00Z to 06:22:00Z (12 min), not complete",
+   "visit opened: vehicle weighbridge-V000023, since 2026-12-03 06:25:00Z (1 s so far), still here",
+   "visit closed: vehicle weighbridge-V000023, 2026-12-03 06:25:00Z to 06:25:15Z (15 s), not complete",
+   "alignment: weighbridge: 3 cameras, only roughly aligned, measured against cam-a",
+   "2026-12-03 06:28:00Z weighbridge: cameras only roughly aligned",
+   "2026-12-03 06:29:00Z north-gate: cameras not aligned",
+   "visit opened: semi-trailer weighbridge-V000025, since 2026-12-03 06:29:56Z (1 s so far), still here",
+   "visit merged: semi-trailer weighbridge-V000024, 2026-12-03 06:30:00Z to 06:30:20Z (20 s), part of weighbridge-V000025",
+   "alignment: weighbridge: 3 cameras, aligned, measured against cam-a"
+  ]
+ },
+ "recordings/yard-synthetic.ndjson": {
+  "header": {
+   "unit_id": "yard-unit",
+   "boot": "fixture-1",
+   "time": "2026-12-03T07:00:00.250Z",
+   "kinds": [
+    "visit",
+    "event",
+    "alignment",
+    "stream",
+    "now"
+   ],
+   "places": [
+    "weighbridge",
+    "loading-yard",
+    "north-gate"
+   ],
+   "streams": [
+    "cam-a",
+    "cam-b",
+    "cam-c",
+    "yard-a",
+    "gate-a",
+    "gate-b"
+   ],
+   "alignments": []
+  },
+  "messages": 72,
+  "skipped": 0,
+  "kinds": [
+   "visit",
+   "visit",
+   "visit",
+   "visit",
+   "visit",
+   "visit",
+   "visit",
+   "visit",
+   "event",
+   "stream",
+   "alignment",
+   "visit"
+  ],
+  "ids": [
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111,
+   112
+  ],
+  "texts": [
+   "visit opened: rail wagon loading-yard-V000001, since 2026-10-27 08:15:00Z (1 s so far), still here",
+   "visit opened: locomotive loading-yard-V000002, since 2026-10-27 08:16:00Z (1 s so far), still here",
+   "visit closed: locomotive loading-yard-V000002, 2026-10-27 08:16:00Z to 09:38:20Z (1 h 22 min), not complete",
+   "visit closed: rail wagon loading-yard-V000001, 2026-10-27 08:15:00Z to 09:45:00Z (1 h 30 min), complete",
+   "visit opened: tractor loading-yard-V000003, since 2026-10-27 10:15:00Z (1 s so far), still here",
+   "visit closed: tractor loading-yard-V000003, 2026-10-27 10:15:00Z to 10:16:30Z (1 min 30 s), complete",
+   "visit opened: skid-steer loading-yard-V000004, since 2026-10-27 16:35:00Z (1 s so far), still here",
+   "visit closed: skid-steer loading-yard-V000004, 2026-10-27 16:35:00Z to 16:35:03Z (3 s), complete",
+   "2026-12-03 05:00:09Z stream cam-c started",
+   "stream: cam-c (Office roof): camera at weighbridge, live, 5.0 pictures a second, data 2026-12-03 05:00:00Z to 07:00:00Z, 0 visits",
+   "alignment: weighbridge: 3 cameras, still learning how they fit together, measured against cam-a",
+   "visit opened: UTV north-gate-V000001, since 2026-12-03 05:05:00Z (1 s so far), still here"
+  ]
+ }
+}

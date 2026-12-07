@@ -1,0 +1,71 @@
+rail wagon loading-yard-V000001, since 2026-10-27 08:15:00Z (1 s so far), still here
+  load: covered (80 % sure)
+  seen by 1 camera: yard-a
+locomotive loading-yard-V000002, since 2026-10-27 08:16:00Z (1 s so far), still here
+  seen by 1 camera: yard-a
+locomotive loading-yard-V000002, 2026-10-27 08:16:00Z to 09:38:20Z (1 h 22 min), not complete
+  seen by 1 camera: yard-a
+  not complete because: it was last seen inside, not at an edge of the view
+rail wagon loading-yard-V000001, 2026-10-27 08:15:00Z to 09:45:00Z (1 h 30 min), complete
+  load: covered (80 % sure)
+  seen by 1 camera: yard-a
+tractor loading-yard-V000003, since 2026-10-27 10:15:00Z (1 s so far), still here
+  seen by 1 camera: yard-a
+tractor loading-yard-V000003, 2026-10-27 10:15:00Z to 10:16:30Z (1 min 30 s), complete
+  stopped 30 s
+  seen by 1 camera: yard-a
+skid-steer loading-yard-V000004, since 2026-10-27 16:35:00Z (1 s so far), still here
+  load: 10 % full (66 % sure)
+  seen by 1 camera: yard-a
+skid-steer loading-yard-V000004, 2026-10-27 16:35:00Z to 16:35:03Z (3 s), complete
+  load: 10 % full (66 % sure)
+  seen by 1 camera: yard-a
+UTV north-gate-V000001, since 2026-12-03 05:05:00Z (1 s so far), still here
+  seen by 1 camera: gate-a
+UTV north-gate-V000001, 2026-12-03 05:05:00Z to 05:05:33Z (33 s), complete
+  crossed in at 05:05:04Z (left to right)
+  seen by 1 camera: gate-a
+machine north-gate-V000002, since 2026-12-03 05:15:00Z (1 s so far), still here
+  seen by 1 camera: gate-a
+semi-trailer weighbridge-V000017, since 2026-12-03 05:31:20Z (1 s so far), still here
+  looks: white cab, silver body, 2 trailers
+  load: 50-75 % full when it came (86 % sure)
+  seen by 2 cameras: cam-a, cam-b
+person weighbridge-P000003, since 2026-12-03 05:33:00Z (1 s so far), still here
+  looks: hi-vis vest, hard hat, walking
+  seen by 2 cameras: cam-a, cam-b
+person weighbridge-P000003, 2026-12-03 05:33:00Z to 05:34:04Z (1 min 4 s), complete
+  looks: hi-vis vest, hard hat, walking
+  stopped 11 s on scale
+  seen by 2 cameras: cam-a, cam-b
+semi-trailer weighbridge-V000017, 2026-12-03 05:31:20Z to 05:34:02Z (2 min 42 s), complete
+  looks: white cab, silver body, 2 trailers
+  load: 50-75 % full when it came, empty when it left (unloaded here, 81 % sure)
+  stopped 1 min 58 s on scale, whole vehicle on it
+  on queue for 7 s, no stop there
+  crossed barrier at 05:33:50Z (left to right)
+  seen by 2 cameras: cam-a, cam-b
+semi-trailer weighbridge-V000018, since 2026-12-03 05:40:10Z (1 s so far), still here
+  looks: red cab, 1 trailer
+  load: 75-100 % full when it came (91 % sure)
+  seen by 3 cameras: cam-a, cam-b, cam-c
+semi-trailer weighbridge-V000018, 2026-12-03 05:40:10Z to 05:46:55Z (6 min 45 s), complete
+  looks: red cab, 1 trailer
+  load: 75-100 % full (no change, 90 % sure)
+  stopped 5 min 29 s on scale, not the whole vehicle on it
+  crossed barrier at 05:46:33Z (left to right)
+  seen by 3 cameras: cam-a, cam-b, cam-c
+straight truck weighbridge-V000019, since 2026-12-03 05:50:00Z (1 s so far), still here
+  looks: blue cab, dark grey body, no trailer
+  load: empty when it came (95 % sure)
+  cargo: 14 block trays
+  seen by 1 camera: cam-b
+straight truck weighbridge-V000019, 2026-12-03 05:50:00Z to 06:00:40Z (10 min 40 s), complete
+  looks: blue cab, dark grey body, no trailer
+  load: empty when it came, loaded when it left (loaded here, 90 % sure)
+  cargo: 14 block trays
+  stopped 9 min
+  seen by 1 camera: cam-b
+  note: only one camera saw it where two should
+pickup truck weighbridge-V000020, since 2026-12-03 06:02:30Z (1 s so far), still here
+  seen by 1 camera: cam-a

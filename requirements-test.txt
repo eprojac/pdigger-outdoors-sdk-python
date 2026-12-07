@@ -1,0 +1,29 @@
+# The test, lint and type tools of `make test`, pinned with their dependencies as the Docker image (Python 3.12)
+# resolves them. The SDK itself needs only httpx.
+
+# runtime dependency of the SDK
+httpx==0.28.1
+anyio==4.16.0
+certifi==2026.11.20
+h11==0.16.0
+httpcore==1.0.9
+idna==3.20
+typing_extensions==4.16.0
+
+# tests
+pytest==9.2.0
+pytest-cov==7.1.0
+pytest-timeout==2.4.0
+coverage==7.17.3
+iniconfig==2.3.1
+packaging==26.3
+pluggy==1.7.0
+Pygments==2.21.0
+
+# lint and types
+ruff==0.17.6
+mypy==2.4.1
+mypy_extensions==1.2.0
+ast_serialize==0.13.1
+librt==0.17.0
+pathspec==1.1.1

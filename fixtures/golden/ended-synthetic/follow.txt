@@ -1,0 +1,14 @@
+dump truck quarry-V000001, 2026-11-12 05:10:00Z to 05:20:00Z (10 min), complete
+  seen by 1 camera: pit-a
+  times are nominal: the clock of pit-a is not verified
+car quarry-V000003, 2026-11-12 05:29:00Z to 05:29:59Z (1 min), complete
+  seen by 1 camera: pit-a
+  times are nominal: the clock of pit-a is not verified
+person quarry-P000001, 2026-11-12 05:29:58Z to 05:30:00Z (3 s), not complete
+  seen by 1 camera: pit-a
+  not complete because: the stream ended while it was there
+  times are nominal: the clock of pit-a is not verified
+dump truck quarry-V000002, 2026-11-12 05:25:00Z to 05:30:00Z (5 min 1 s), not complete
+  seen by 1 camera: pit-a
+  not complete because: the stream ended while it was there
+  times are nominal: the clock of pit-a is not verified

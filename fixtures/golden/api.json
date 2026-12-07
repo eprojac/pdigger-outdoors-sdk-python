@@ -1,0 +1,945 @@
+{
+ "root": {
+  "describe": "yard-unit (Yard unit), pdigger-outdoors 3.0.0, model outdoor-model-1"
+ },
+ "openapi": {
+  "operations": 22
+ },
+ "health": {
+  "status": "ok",
+  "boot": "fixture-1",
+  "uptime_s": 60.0
+ },
+ "metrics": {
+  "metrics": [
+   [
+    "outdoors_visits",
+    {},
+    19.0
+   ],
+   [
+    "outdoors_stream_live",
+    {
+     "stream": "cam-a"
+    },
+    1.0
+   ],
+   [
+    "outdoors_stream_live",
+    {
+     "stream": "cam-b"
+    },
+    1.0
+   ],
+   [
+    "outdoors_stream_live",
+    {
+     "stream": "cam-c"
+    },
+    0.0
+   ],
+   [
+    "outdoors_stream_live",
+    {
+     "stream": "yard-a"
+    },
+    0.0
+   ],
+   [
+    "outdoors_stream_live",
+    {
+     "stream": "gate-a"
+    },
+    1.0
+   ],
+   [
+    "outdoors_stream_live",
+    {
+     "stream": "gate-b"
+    },
+    0.0
+   ]
+  ]
+ },
+ "streams": {
+  "items": [
+   {
+    "describe": "cam-a (Gatehouse): camera at weighbridge, live, 5.0 pictures a second, data 2026-12-03 05:00:00Z to 07:00:00Z, 12 visits"
+   },
+   {
+    "describe": "cam-b (Scale house): camera at weighbridge, live, 5.0 pictures a second, data 2026-12-03 05:00:00Z to 07:00:00Z, 9 visits"
+   },
+   {
+    "describe": "cam-c (Office roof): camera at weighbridge, no signal, data 2026-12-03 05:00:00Z to 07:00:00Z, 1 visit"
+   },
+   {
+    "describe": "yard-a (Loading yard): recording at loading-yard, stored, data 2026-10-27 05:59:06Z to 17:59:06Z, 4 visits, times are nominal"
+   },
+   {
+    "describe": "gate-a (North gate, left): camera at north-gate, live, 5.0 pictures a second, data 2026-12-03 05:00:00Z to 07:00:00Z, 2 visits"
+   },
+   {
+    "describe": "gate-b (North gate, right): recording at north-gate, being replayed, data 2026-12-03 05:00:00Z to 07:00:00Z, 0 visits"
+   }
+  ]
+ },
+ "streams-cameras": {
+  "items": [
+   {
+    "describe": "cam-a (Gatehouse): camera at weighbridge, live, 5.0 pictures a second, data 2026-12-03 05:00:00Z to 07:00:00Z, 12 visits"
+   },
+   {
+    "describe": "cam-b (Scale house): camera at weighbridge, live, 5.0 pictures a second, data 2026-12-03 05:00:00Z to 07:00:00Z, 9 visits"
+   },
+   {
+    "describe": "cam-c (Office roof): camera at weighbridge, no signal, data 2026-12-03 05:00:00Z to 07:00:00Z, 1 visit"
+   }
+  ]
+ },
+ "stream": {
+  "describe": "cam-a (Gatehouse): camera at weighbridge, live, 5.0 pictures a second, data 2026-12-03 05:00:00Z to 07:00:00Z, 12 visits"
+ },
+ "frames": {
+  "items": [
+   {
+    "frame": 26341,
+    "run": 3,
+    "time": "2026-12-03T06:57:00.040Z",
+    "objects": [
+     "v12"
+    ],
+    "packet": true
+   },
+   {
+    "frame": 26342,
+    "run": 3,
+    "time": "2026-12-03T06:57:00.240Z",
+    "objects": [
+     "v12"
+    ],
+    "packet": true
+   },
+   {
+    "frame": 26343,
+    "run": 3,
+    "time": "2026-12-03T06:57:00.440Z",
+    "objects": [
+     "v12"
+    ],
+    "packet": true
+   },
+   {
+    "frame": 26344,
+    "run": 3,
+    "time": "2026-12-03T06:57:00.640Z",
+    "objects": [
+     "v12"
+    ],
+    "packet": true
+   },
+   {
+    "frame": 26345,
+    "run": 3,
+    "time": "2026-12-03T06:57:00.840Z",
+    "objects": [
+     "v12"
+    ],
+    "packet": true
+   },
+   {
+    "frame": 26346,
+    "run": 3,
+    "time": "2026-12-03T06:57:01.040Z",
+    "objects": [
+     "v12"
+    ],
+    "packet": true
+   },
+   {
+    "frame": 26347,
+    "run": 3,
+    "time": "2026-12-03T06:57:01.240Z",
+    "objects": [
+     "v12"
+    ],
+    "packet": true
+   },
+   {
+    "frame": 26348,
+    "run": 3,
+    "time": "2026-12-03T06:57:01.440Z",
+    "objects": [
+     "v12"
+    ],
+    "packet": true
+   },
+   {
+    "frame": 26349,
+    "run": 3,
+    "time": "2026-12-03T06:57:01.640Z",
+    "objects": [
+     "v12"
+    ],
+    "packet": true
+   },
+   {
+    "frame": 26350,
+    "run": 3,
+    "time": "2026-12-03T06:57:01.840Z",
+    "objects": [
+     "v12"
+    ],
+    "packet": true
+   }
+  ],
+  "next": "WzgwMjM5NTI5NSwgIjIwMjYtMTItMDNUMDU6MzE6MjAuMjUwWiIsIG51bGwsICIxNzk2MjgxMDIxODQwIiwgIiJd",
+  "from": "2026-12-03T05:31:20.250Z",
+  "to": "2026-12-03T07:00:00.000Z"
+ },
+ "frames-thinned": {
+  "items": [
+   {
+    "frame": 26341,
+    "run": 3,
+    "time": "2026-12-03T06:57:00.040Z",
+    "objects": [
+     "v12"
+    ],
+    "packet": false
+   },
+   {
+    "frame": 26346,
+    "run": 3,
+    "time": "2026-12-03T06:57:01.040Z",
+    "objects": [
+     "v12"
+    ],
+    "packet": false
+   },
+   {
+    "frame": 26351,
+    "run": 3,
+    "time": "2026-12-03T06:57:02.040Z",
+    "objects": [
+     "v12",
+     "p3"
+    ],
+    "packet": false
+   },
+   {
+    "frame": 26356,
+    "run": 3,
+    "time": "2026-12-03T06:57:03.040Z",
+    "objects": [
+     "v12",
+     "p3"
+    ],
+    "packet": false
+   },
+   {
+    "frame": 26361,
+    "run": 3,
+    "time": "2026-12-03T06:57:04.040Z",
+    "objects": [
+     "v12",
+     "p3"
+    ],
+    "packet": false
+   }
+  ],
+  "next": null,
+  "from": "2026-12-03T05:31:20.250Z",
+  "to": "2026-12-03T07:00:00.000Z"
+ },
+ "frame-latest": {
+  "frame": 26365,
+  "run": 3,
+  "time": "2026-12-03T06:57:04.840Z",
+  "objects": [
+   "v12",
+   "p3"
+  ],
+  "packet": false
+ },
+ "frame-raw": {
+  "frame": 26350,
+  "run": 3,
+  "time": "2026-12-03T06:57:01.840Z",
+  "objects": [
+   "v12"
+  ],
+  "packet": true
+ },
+ "stream-live": {
+  "events": [
+   "stream",
+   {
+    "frame": 26361,
+    "run": 3,
+    "time": "2026-12-03T06:57:04.040Z",
+    "objects": [
+     "v12",
+     "p3"
+    ],
+    "packet": false
+   },
+   {
+    "frame": 26362,
+    "run": 3,
+    "time": "2026-12-03T06:57:04.240Z",
+    "objects": [
+     "v12",
+     "p3"
+    ],
+    "packet": false
+   },
+   {
+    "frame": 26363,
+    "run": 3,
+    "time": "2026-12-03T06:57:04.440Z",
+    "objects": [
+     "v12",
+     "p3"
+    ],
+    "packet": false
+   },
+   {
+    "frame": 26364,
+    "run": 3,
+    "time": "2026-12-03T06:57:04.640Z",
+    "objects": [
+     "v12",
+     "p3"
+    ],
+    "packet": false
+   },
+   {
+    "frame": 26365,
+    "run": 3,
+    "time": "2026-12-03T06:57:04.840Z",
+    "objects": [
+     "v12",
+     "p3"
+    ],
+    "packet": false
+   },
+   "bye"
+  ],
+  "comments": 1
+ },
+ "stream-picture": {
+  "describe": "picture of cam-a, 2026-12-03 07:00:00Z, 286 bytes",
+  "to_dict": {
+   "source": "cam-a",
+   "time": "2026-12-03T07:00:00.000Z",
+   "bytes": 286
+  }
+ },
+ "stream-picture-at": {
+  "describe": "picture of cam-a, 2026-12-03 05:33:00Z, 286 bytes",
+  "to_dict": {
+   "source": "cam-a",
+   "time": "2026-12-03T05:33:00.000Z",
+   "bytes": 286
+  }
+ },
+ "places": {
+  "items": [
+   {
+    "describe": "weighbridge (Weighbridge): 3 streams (cam-a, cam-b, cam-c), aligned, zones Scale and Queue, gate Barrier"
+   },
+   {
+    "describe": "loading-yard (Loading yard, 27 October): 1 stream (yard-a)"
+   },
+   {
+    "describe": "north-gate (North gate): 2 streams (gate-a, gate-b), still learning how they fit together, zone Apron, gates Way in and Way out"
+   }
+  ]
+ },
+ "place": {
+  "describe": "weighbridge (Weighbridge): 3 streams (cam-a, cam-b, cam-c), aligned, zones Scale and Queue, gate Barrier"
+ },
+ "now": {
+  "describe": "weighbridge, 2026-12-03 07:00:00Z, live: 1 vehicle, 1 person\n  semi-trailer weighbridge-V000027, standing for 7 min 38 s, on scale, 25-50 % full, about 12 block trays, seen by cam-a and cam-b\n  person weighbridge-P000005, standing for 50 s, seen by cam-b"
+ },
+ "now-at": {
+  "describe": "weighbridge, 2026-12-03 05:33:00Z, from history: 1 vehicle, 1 person\n  person weighbridge-P000003, seen by cam-a and cam-b\n  semi-trailer weighbridge-V000017, standing for 1 min 20 s, on scale, 50-75 % full, seen by cam-a and cam-b"
+ },
+ "now-people": {
+  "describe": "weighbridge, 2026-12-03 05:33:20Z, from history: 1 person\n  person weighbridge-P000003, standing for 10 s, on scale, seen by cam-a and cam-b"
+ },
+ "alignment": {
+  "describe": "weighbridge: 3 cameras, aligned, measured against cam-a\n  cam-b: aligned, typically 0.60 m apart (1.30 m before), 9 in 10 under 1.40 m, clock -0.14 s, 9 shared objects in 5 min 10 s\n  cam-c: still learning, typically 2.35 m apart, clock difference not measurable, 1 shared object in 8 s"
+ },
+ "alignment-single": {
+  "describe": "loading-yard: one camera, nothing to align"
+ },
+ "visits": {
+  "items": [
+   {
+    "describe": "semi-trailer weighbridge-V000017, 2026-12-03 05:31:20Z to 05:34:02Z (2 min 42 s), complete\n  looks: white cab, silver body, 2 trailers\n  load: 50-75 % full when it came, empty when it left (unloaded here, 81 % sure)\n  stopped 1 min 58 s on scale, whole vehicle on it\n  on queue for 7 s, no stop there\n  crossed barrier at 05:33:50Z (left to right)\n  seen by 2 cameras: cam-a, cam-b"
+   },
+   {
+    "describe": "semi-trailer weighbridge-V000018, 2026-12-03 05:40:10Z to 05:46:55Z (6 min 45 s), complete\n  looks: red cab, 1 trailer\n  load: 75-100 % full (no change, 90 % sure)\n  stopped 5 min 29 s on scale, not the whole vehicle on it\n  crossed barrier at 05:46:33Z (left to right)\n  seen by 3 cameras: cam-a, cam-b, cam-c"
+   },
+   {
+    "describe": "straight truck weighbridge-V000019, 2026-12-03 05:50:00Z to 06:00:40Z (10 min 40 s), complete\n  looks: blue cab, dark grey body, no trailer\n  load: empty when it came, loaded when it left (loaded here, 90 % sure)\n  cargo: 14 block trays\n  stopped 9 min\n  seen by 1 camera: cam-b\n  note: only one camera saw it where two should"
+   },
+   {
+    "describe": "pickup truck weighbridge-V000020, 2026-12-03 06:02:30Z to 06:03:12Z (42 s), complete\n  on scale for 6 s, no stop there\n  seen by 1 camera: cam-a"
+   },
+   {
+    "describe": "car weighbridge-V000021, 2026-12-03 06:05:00Z to 06:59:05Z (54 min 5 s), not complete\n  seen by 2 cameras: cam-a, cam-c\n  not complete because: it was already inside when it was first seen; its type is not sure; it was out of sight for over 10 s\n  note: two stretches were joined by place and look"
+   }
+  ],
+  "next": "WzIyMzUxNzE0MzIsIG51bGwsIG51bGwsICIxNzk2Mjc3OTAwMDAwIiwgIndlaWdoYnJpZGdlLVYwMDAwMjEiXQ==",
+  "from": "2026-12-03T05:00:09.000Z",
+  "to": "2026-12-03T07:00:00.000Z"
+ },
+ "visits-filtered": {
+  "items": [
+   {
+    "describe": "semi-trailer weighbridge-V000018, 2026-12-03 05:40:10Z to 05:46:55Z (6 min 45 s), complete\n  looks: red cab, 1 trailer\n  load: 75-100 % full (no change, 90 % sure)\n  stopped 5 min 29 s on scale, not the whole vehicle on it\n  crossed barrier at 05:46:33Z (left to right)\n  seen by 3 cameras: cam-a, cam-b, cam-c"
+   },
+   {
+    "describe": "semi-trailer weighbridge-V000017, 2026-12-03 05:31:20Z to 05:34:02Z (2 min 42 s), complete\n  looks: white cab, silver body, 2 trailers\n  load: 50-75 % full when it came, empty when it left (unloaded here, 81 % sure)\n  stopped 1 min 58 s on scale, whole vehicle on it\n  on queue for 7 s, no stop there\n  crossed barrier at 05:33:50Z (left to right)\n  seen by 2 cameras: cam-a, cam-b"
+   }
+  ],
+  "next": null,
+  "from": "2026-10-27T08:15:00.000Z",
+  "to": "2026-12-03T07:00:00.000Z"
+ },
+ "visits-none": {
+  "items": [],
+  "next": null,
+  "from": "2026-11-01T00:00:00.000Z",
+  "to": "2026-11-02T00:00:00.000Z"
+ },
+ "visit": {
+  "describe": "semi-trailer weighbridge-V000017, 2026-12-03 05:31:20Z to 05:34:02Z (2 min 42 s), complete\n  looks: white cab, silver body, 2 trailers\n  load: 50-75 % full when it came, empty when it left (unloaded here, 81 % sure)\n  stopped 1 min 58 s on scale, whole vehicle on it\n  on queue for 7 s, no stop there\n  crossed barrier at 05:33:50Z (left to right)\n  seen by 2 cameras: cam-a, cam-b"
+ },
+ "visit-open": {
+  "describe": "semi-trailer weighbridge-V000027, since 2026-12-03 06:52:00Z (8 min so far), still here\n  looks: white cab, silver body, 1 trailer\n  load: 25-50 % full when it came (84 % sure)\n  cargo: about 12 block trays\n  standing since 06:52:22Z on scale, whole vehicle on it\n  seen by 2 cameras: cam-a, cam-b\n  so far in doubt: a camera that saw it did not fit the others"
+ },
+ "visit-merged": {
+  "describe": "semi-trailer weighbridge-V000024, 2026-12-03 06:30:00Z to 06:30:20Z (20 s), part of weighbridge-V000025\n  seen by 1 camera: cam-c"
+ },
+ "visit-path": {
+  "visit": "weighbridge-V000017",
+  "units": "m",
+  "points": [
+   [
+    "2026-12-03T05:31:20.250Z",
+    -6.2,
+    0.4,
+    [
+     "cam-a"
+    ],
+    "observed"
+   ],
+   [
+    "2026-12-03T05:31:22.250Z",
+    -2.2,
+    0.4,
+    [
+     "cam-a"
+    ],
+    "observed"
+   ],
+   [
+    "2026-12-03T05:31:24.250Z",
+    1.8,
+    0.4,
+    [
+     "cam-a",
+     "cam-b"
+    ],
+    "held"
+   ],
+   [
+    "2026-12-03T05:31:25.250Z",
+    3.8,
+    0.4,
+    [
+     "cam-a",
+     "cam-b"
+    ],
+    "observed"
+   ]
+  ]
+ },
+ "visit-picture": {
+  "describe": "picture of weighbridge-V000017 (best view), 286 bytes",
+  "to_dict": {
+   "source": "weighbridge-V000017 (best view)",
+   "time": null,
+   "bytes": 286
+  }
+ },
+ "events": {
+  "items": [
+   {
+    "describe": "2026-12-03 05:31:20Z weighbridge-V000017 arrived"
+   },
+   {
+    "describe": "2026-12-03 05:31:22Z weighbridge-V000017 is a semi-trailer"
+   },
+   {
+    "describe": "2026-12-03 05:31:24Z weighbridge-V000017: load 50-75 % full (86 % sure)"
+   },
+   {
+    "describe": "2026-12-03 05:31:35Z weighbridge-V000017 entered scale"
+   }
+  ],
+  "next": "WzMzOTA0NDA5MDQsIG51bGwsIG51bGwsICIxNzk2Mjc1ODk1MjUwIiwgIndlaWdoYnJpZGdlLVYwMDAwMTctZTQiXQ==",
+  "from": "2026-10-27T08:15:00.000Z",
+  "to": "2026-12-03T07:00:00.000Z"
+ },
+ "events-crossed": {
+  "items": [
+   {
+    "describe": "2026-12-03 05:33:50Z weighbridge-V000017 crossed barrier (left to right)"
+   },
+   {
+    "describe": "2026-12-03 05:33:51Z weighbridge-V000017 crossed the line of cam-b (right to left)"
+   }
+  ],
+  "next": null,
+  "from": "2026-10-27T08:15:00.000Z",
+  "to": "2026-12-03T07:00:00.000Z"
+ },
+ "counts": {
+  "describe": "weighbridge, vehicles, 2026-12-03 05:00:00Z to 07:00:00Z: 10 came, 9 left, stay 10 min 21 s on average, 54 min 5 s at most\n  types: 4 semi-trailers, 1 car, 1 forklift, 1 pickup truck, 1 straight truck, 1 wheel loader, 1 not known\n  loads: 4 loaded, 1 covered, 1 not visible, 1 not known\n  2026-12-03 05:00:00Z to 06:00:00Z: 3 came, 2 left\n  2026-12-03 06:00:00Z to 07:00:00Z: 7 came, 7 left"
+ },
+ "counts-days": {
+  "describe": "all places, vehicles and people, 2026-10-27 08:15:00Z to 2026-12-03 07:00:00Z: 19 came, 17 left, stay 19 min 21 s on average, 1 h 30 min at most\n  types: 4 semi-trailers, 3 people, 1 car, 1 forklift, 1 rail wagon, 1 locomotive, 1 machine, 1 pickup truck, 1 skid-steer, 1 straight truck, 1 tractor, 1 UTV, 1 wheel loader, 1 not known\n  loads: 5 loaded, 2 covered, 1 not visible, 1 not known\n  2026-10-27 08:15:00Z to 2026-10-28 00:00:00Z: 4 came, 4 left\n  2026-12-03 00:00:00Z to 07:00:00Z: 15 came, 13 left"
+ },
+ "live": {
+  "events": [
+   {
+    "id": null,
+    "describe": "connected at 2026-12-03 07:00:00Z"
+   },
+   {
+    "id": null,
+    "describe": "now: weighbridge, 2026-12-03 07:00:00Z, live: 1 vehicle, 1 person"
+   },
+   {
+    "id": 63,
+    "describe": "visit opened: semi-trailer weighbridge-V000027, since 2026-12-03 06:52:00Z (1 s so far), still here"
+   },
+   {
+    "id": 64,
+    "describe": "visit opened: person weighbridge-P000005, since 2026-12-03 06:58:30Z (1 s so far), still here"
+   },
+   {
+    "id": 65,
+    "describe": "visit closed: car weighbridge-V000021, 2026-12-03 06:05:00Z to 06:59:05Z (54 min 5 s), not complete"
+   },
+   {
+    "id": 66,
+    "describe": "visit updated: person weighbridge-P000005, since 2026-12-03 06:58:30Z (1 min 25 s so far), still here"
+   },
+   {
+    "id": 67,
+    "describe": "visit updated: semi-trailer weighbridge-V000027, since 2026-12-03 06:52:00Z (8 min so far), still here"
+   },
+   {
+    "id": null,
+    "describe": "connection ended by the unit (max s)"
+   }
+  ],
+  "comments": 1
+ },
+ "live-resumed": {
+  "events": [
+   {
+    "id": null,
+    "describe": "connected at 2026-12-03 07:00:00Z"
+   },
+   {
+    "id": 61,
+    "describe": "visit opened: forklift weighbridge-V000026, since 2026-12-03 06:40:00Z (1 s so far), still here"
+   },
+   {
+    "id": 62,
+    "describe": "visit closed: forklift weighbridge-V000026, 2026-12-03 06:40:00Z to 06:40:59Z (1 min), complete"
+   },
+   {
+    "id": 63,
+    "describe": "visit opened: semi-trailer weighbridge-V000027, since 2026-12-03 06:52:00Z (1 s so far), still here"
+   },
+   {
+    "id": 64,
+    "describe": "visit opened: person weighbridge-P000005, since 2026-12-03 06:58:30Z (1 s so far), still here"
+   },
+   {
+    "id": 65,
+    "describe": "visit closed: car weighbridge-V000021, 2026-12-03 06:05:00Z to 06:59:05Z (54 min 5 s), not complete"
+   },
+   {
+    "id": 66,
+    "describe": "visit updated: person weighbridge-P000005, since 2026-12-03 06:58:30Z (1 min 25 s so far), still here"
+   },
+   {
+    "id": null,
+    "describe": "connection ended by the unit (max s)"
+   }
+  ],
+  "comments": 1
+ },
+ "live-gap": {
+  "events": [
+   {
+    "id": null,
+    "describe": "connected at 2026-12-03 07:00:00Z"
+   },
+   {
+    "id": null,
+    "describe": "17 messages missed"
+   },
+   {
+    "id": 21,
+    "describe": "2026-12-03 05:31:24Z weighbridge-V000017: load 50-75 % full (86 % sure)"
+   },
+   {
+    "id": 22,
+    "describe": "2026-12-03 05:31:35Z weighbridge-V000017 entered scale"
+   },
+   {
+    "id": 23,
+    "describe": "2026-12-03 05:31:40Z weighbridge-V000017 stopped on scale"
+   },
+   {
+    "id": 25,
+    "describe": "2026-12-03 05:33:38Z weighbridge-V000017 moved off from scale after 1 min 58 s"
+   },
+   {
+    "id": null,
+    "describe": "connection ended by the unit (max s)"
+   }
+  ],
+  "comments": 1
+ },
+ "export": {
+  "lines": [
+   "{\"schema\":\"om3-record-1\",\"unit\":{\"id\":\"yard-unit\",\"name\":\"Yard unit\"},\"boot\":\"fixture-1\",\"time\":\"2026-12-03T07:00:00.000Z\",\"place\":\"weighbridge\",\"from\":\"2026-12-03T06:20:00.000Z\",\"to\":\"2026-12-03T06:30:00.000Z\",\"kinds\":[\"event\",\"stream\"]}",
+   "{\"id\":48,\"time\":\"2026-12-03T06:20:29.400Z\",\"kind\":\"event\",\"data\":{\"id\":\"cam-c-stream-down-1796278829000\",\"time\":\"2026-12-03T06:20:29.000Z\",\"place\":\"weighbridge\",\"visit\":null,\"object\":null,\"kind\":\"stream_down\",\"zone\":null,\"gate\":null,\"stream\":\"cam-c\",\"text\":\"stream down\",\"data\":{\"reason\":\"no picture for 10 s\"}}}",
+   "{\"id\":49,\"time\":\"2026-12-03T06:20:30.000Z\",\"kind\":\"stream\",\"data\":{\"id\":\"cam-c\",\"name\":\"Office roof\",\"place\":\"weighbridge\",\"kind\":\"camera\",\"state\":\"no_signal\",\"state_since\":\"2026-12-03T06:20:30.000Z\",\"fps\":null,\"width\":1280,\"height\":720,\"from\":\"2026-12-03T05:00:00.120Z\",\"to\":\"2026-12-03T07:00:00.000Z\",\"duration_s\":7199.88,\"clock\":{\"source\":\"received\",\"verified\":true},\"calibrated\":true,\"picture\":true,\"visits\":1,\"model\":\"outdoor-model-1\"}}",
+   "{\"id\":50,\"time\":\"2026-12-03T06:22:00.400Z\",\"kind\":\"event\",\"data\":{\"id\":\"weighbridge-V000022-e2\",\"time\":\"2026-12-03T06:22:00.000Z\",\"place\":\"weighbridge\",\"visit\":\"weighbridge-V000022\",\"object\":\"weighbridge-V000022\",\"kind\":\"left\",\"zone\":null,\"gate\":null,\"stream\":\"cam-c\",\"text\":\"left\",\"data\":{\"seen\":false,\"edge\":null,\"duration_s\":720.0}}}",
+   "{\"id\":55,\"time\":\"2026-12-03T06:28:00.400Z\",\"kind\":\"event\",\"data\":{\"id\":\"weighbridge-alignment-weak-1796279280000\",\"time\":\"2026-12-03T06:28:00.000Z\",\"place\":\"weighbridge\",\"visit\":null,\"object\":null,\"kind\":\"alignment_weak\",\"zone\":null,\"gate\":null,\"stream\":null,\"text\":\"alignment weak\",\"data\":{\"state\":\"weak\"}}}"
+  ]
+ },
+ "error-unknown-parameter": {
+  "error": {
+   "code": "invalid_param",
+   "status": 400,
+   "field": "color",
+   "retry_ms": null,
+   "retryable": false
+  }
+ },
+ "error-kind": {
+  "error": {
+   "code": "invalid_param",
+   "status": 400,
+   "field": "kind",
+   "retry_ms": null,
+   "retryable": false
+  }
+ },
+ "error-time": {
+  "error": {
+   "code": "invalid_param",
+   "status": 400,
+   "field": "from",
+   "retry_ms": null,
+   "retryable": false
+  }
+ },
+ "error-interval": {
+  "error": {
+   "code": "invalid_param",
+   "status": 400,
+   "field": "from",
+   "retry_ms": null,
+   "retryable": false
+  }
+ },
+ "error-limit": {
+  "error": {
+   "code": "invalid_param",
+   "status": 400,
+   "field": "limit",
+   "retry_ms": null,
+   "retryable": false
+  }
+ },
+ "error-cursor": {
+  "error": {
+   "code": "invalid_param",
+   "status": 400,
+   "field": "cursor",
+   "retry_ms": null,
+   "retryable": false
+  }
+ },
+ "error-no-visit": {
+  "error": {
+   "code": "not_found",
+   "status": 404,
+   "field": "visit",
+   "retry_ms": null,
+   "retryable": false
+  }
+ },
+ "error-no-stream": {
+  "error": {
+   "code": "not_found",
+   "status": 404,
+   "field": "stream",
+   "retry_ms": null,
+   "retryable": false
+  }
+ },
+ "error-no-place": {
+  "error": {
+   "code": "not_found",
+   "status": 404,
+   "field": "place",
+   "retry_ms": null,
+   "retryable": false
+  }
+ },
+ "error-no-data": {
+  "error": {
+   "code": "no_data",
+   "status": 404,
+   "field": null,
+   "retry_ms": null,
+   "retryable": false
+  }
+ },
+ "error-no-frame": {
+  "error": {
+   "code": "no_data",
+   "status": 404,
+   "field": null,
+   "retry_ms": null,
+   "retryable": false
+  }
+ },
+ "error-no-picture": {
+  "error": {
+   "code": "invalid_param",
+   "status": 400,
+   "field": "when",
+   "retry_ms": null,
+   "retryable": false
+  }
+ },
+ "error-last-event-id": {
+  "error": {
+   "code": "invalid_param",
+   "status": 400,
+   "field": "Last-Event-ID",
+   "retry_ms": null,
+   "retryable": false
+  }
+ },
+ "error-busy": {
+  "error": {
+   "code": "too_many_requests",
+   "status": 429,
+   "field": null,
+   "retry_ms": 1500,
+   "retryable": true
+  }
+ },
+ "error-starting": {
+  "error": {
+   "code": "not_ready",
+   "status": 503,
+   "field": null,
+   "retry_ms": 3000,
+   "retryable": true
+  }
+ },
+ "error-internal": {
+  "error": {
+   "code": "internal",
+   "status": 500,
+   "field": null,
+   "retry_ms": null,
+   "retryable": false
+  }
+ },
+ "error-forbidden": {
+  "error": {
+   "code": "forbidden",
+   "status": 403,
+   "field": null,
+   "retry_ms": null,
+   "retryable": false
+  }
+ },
+ "error-login": {
+  "error": {
+   "code": "forbidden",
+   "status": 401,
+   "field": null,
+   "retry_ms": null,
+   "retryable": false
+  }
+ },
+ "error-method": {
+  "error": {
+   "code": "method_not_allowed",
+   "status": 405,
+   "field": null,
+   "retry_ms": null,
+   "retryable": false
+  }
+ },
+ "error-proxy": {
+  "error": {
+   "code": "internal",
+   "status": 502,
+   "field": null,
+   "retry_ms": null,
+   "retryable": true
+  }
+ },
+ "error-gateway-timeout": {
+  "error": {
+   "code": "internal",
+   "status": 504,
+   "field": null,
+   "retry_ms": null,
+   "retryable": true
+  }
+ },
+ "error-own-code": {
+  "error": {
+   "code": "teapot",
+   "status": 418,
+   "field": null,
+   "retry_ms": null,
+   "retryable": false
+  }
+ },
+ "error-odd-status": {
+  "error": {
+   "code": "decode",
+   "status": 410,
+   "field": null,
+   "retry_ms": null,
+   "retryable": false
+  }
+ },
+ "error-not-json": {
+  "error": {
+   "code": "decode",
+   "status": null,
+   "field": null,
+   "retry_ms": null,
+   "retryable": false
+  }
+ },
+ "error-no-items": {
+  "error": {
+   "code": "decode",
+   "status": null,
+   "field": null,
+   "retry_ms": null,
+   "retryable": false
+  }
+ },
+ "error-wrong-shape": {
+  "error": {
+   "code": "decode",
+   "status": null,
+   "field": null,
+   "retry_ms": null,
+   "retryable": false
+  }
+ },
+ "error-nan": {
+  "error": {
+   "code": "decode",
+   "status": null,
+   "field": null,
+   "retry_ms": null,
+   "retryable": false
+  }
+ },
+ "error-empty-picture": {
+  "error": {
+   "code": "decode",
+   "status": 200,
+   "field": null,
+   "retry_ms": null,
+   "retryable": false
+  }
+ },
+ "visits-pieces": {
+  "items": [
+   {
+    "describe": "semi-trailer weighbridge-V000031, 2026-12-03 07:02:10Z to 07:03:40Z (1 min 30 s), complete\n  looks: white cab, white body, 2 trailers\n  load: empty (70 % sure)\n  seen by 1 camera: cam-a\n  note: near the camera it was boxed in pieces, and the pieces were joined to it"
+   },
+   {
+    "describe": "semi-trailer weighbridge-V000032, 2026-12-03 07:05:02Z to 07:06:31Z (1 min 29 s), not complete\n  looks: white cab, white body, 2 trailers\n  load: 50-75 % full (no change, 88 % sure)\n  load by trailer: front trailer 50-75 % full; rear trailer not visible\n  seen by 1 camera: cam-a\n  not complete because: it was last seen inside, not at an edge of the view\n  note: near the camera it was boxed in pieces, and the pieces were joined to it"
+   },
+   {
+    "describe": "semi-trailer weighbridge-V000033, 2026-12-03 07:08:00Z to 07:09:12Z (1 min 13 s), complete\n  looks: white cab, white body, 2 trailers\n  load: covered (80 % sure)\n  load by trailer: front trailer covered; rear trailer not known\n  seen by 1 camera: cam-a\n  note: two stretches were joined by place and look; near the camera it was boxed in pieces, and the pieces were joined to it"
+   }
+  ],
+  "next": null,
+  "from": "2026-12-03T07:00:00.000Z",
+  "to": "2026-12-03T07:10:00.000Z"
+ },
+ "visits-odd": {
+  "items": [
+   {
+    "describe": "object ok, since 2026-12-03 05:00:00Z, complete"
+   }
+  ],
+  "next": null,
+  "from": null,
+  "to": null
+ },
+ "metrics-odd": {
+  "metrics": [
+   [
+    "a",
+    {},
+    1.0
+   ],
+   [
+    "b",
+    {
+     "l": "1"
+    },
+    2.5
+   ],
+   [
+    "c",
+    {
+     "l": "a\"b\\c\nd",
+     "m": ""
+    },
+    3.0
+   ],
+   [
+    "h",
+    {},
+    null
+   ],
+   [
+    "i",
+    {},
+    null
+   ]
+  ]
+ }
+}

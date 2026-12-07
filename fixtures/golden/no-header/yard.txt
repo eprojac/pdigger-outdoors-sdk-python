@@ -1,0 +1,10 @@
+recording: 3 places, 5 streams, 39 messages, 11 visits, 2026-10-27 08:15:00Z to 2026-12-03 06:02:31Z
+loading-yard: 1 stream (yard-a)
+north-gate: 1 stream (gate-a)
+weighbridge: 3 streams (cam-c, cam-a, cam-b)
+cam-c (Office roof): camera at weighbridge, live, 5.0 pictures a second, data 2026-12-03 05:00:00Z to 07:00:00Z, 0 visits
+yard-a: recording at loading-yard, stored
+gate-a: recording at north-gate, stored
+cam-a: recording at weighbridge, stored
+cam-b: recording at weighbridge, stored
+skipped lines: 0

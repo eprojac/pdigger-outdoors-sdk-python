@@ -1,0 +1,72 @@
+visit opened: rail wagon loading-yard-V000001, since 2026-10-27 08:15:00Z (1 s so far), still here
+visit opened: locomotive loading-yard-V000002, since 2026-10-27 08:16:00Z (1 s so far), still here
+visit closed: locomotive loading-yard-V000002, 2026-10-27 08:16:00Z to 09:38:20Z (1 h 22 min), not complete
+visit closed: rail wagon loading-yard-V000001, 2026-10-27 08:15:00Z to 09:45:00Z (1 h 30 min), complete
+visit opened: tractor loading-yard-V000003, since 2026-10-27 10:15:00Z (1 s so far), still here
+visit closed: tractor loading-yard-V000003, 2026-10-27 10:15:00Z to 10:16:30Z (1 min 30 s), complete
+visit opened: skid-steer loading-yard-V000004, since 2026-10-27 16:35:00Z (1 s so far), still here
+visit closed: skid-steer loading-yard-V000004, 2026-10-27 16:35:00Z to 16:35:03Z (3 s), complete
+2026-12-03 05:00:09Z stream cam-c started
+stream: cam-c (Office roof): camera at weighbridge, live, 5.0 pictures a second, data 2026-12-03 05:00:00Z to 07:00:00Z, 0 visits
+alignment: weighbridge: 3 cameras, still learning how they fit together, measured against cam-a
+visit opened: UTV north-gate-V000001, since 2026-12-03 05:05:00Z (1 s so far), still here
+visit closed: UTV north-gate-V000001, 2026-12-03 05:05:00Z to 05:05:33Z (33 s), complete
+alignment: north-gate: 2 cameras, still learning how they fit together, measured against gate-a
+visit opened: machine north-gate-V000002, since 2026-12-03 05:15:00Z (1 s so far), still here
+alignment: weighbridge: 3 cameras, aligned, measured against cam-a
+2026-12-03 05:20:00Z weighbridge: cameras aligned
+2026-12-03 05:31:20Z weighbridge-V000017 arrived
+visit opened: semi-trailer weighbridge-V000017, since 2026-12-03 05:31:20Z (1 s so far), still here
+2026-12-03 05:31:22Z weighbridge-V000017 is a semi-trailer
+2026-12-03 05:31:24Z weighbridge-V000017: load 50-75 % full (86 % sure)
+2026-12-03 05:31:35Z weighbridge-V000017 entered Scale
+2026-12-03 05:31:40Z weighbridge-V000017 stopped on Scale
+visit opened: person weighbridge-P000003, since 2026-12-03 05:33:00Z (1 s so far), still here
+2026-12-03 05:33:38Z weighbridge-V000017 moved off from Scale after 1 min 58 s
+2026-12-03 05:33:45Z weighbridge-V000017 left Scale after 2 min 10 s
+2026-12-03 05:33:50Z weighbridge-V000017 crossed Barrier (left to right)
+2026-12-03 05:33:51Z weighbridge-V000017 crossed the line of cam-b (right to left)
+2026-12-03 05:34:02Z weighbridge-V000017 was unloaded here
+2026-12-03 05:34:02Z weighbridge-V000017 left after 2 min 42 s
+visit closed: person weighbridge-P000003, 2026-12-03 05:33:00Z to 05:34:04Z (1 min 4 s), complete
+visit closed: semi-trailer weighbridge-V000017, 2026-12-03 05:31:20Z to 05:34:02Z (2 min 42 s), complete
+visit opened: semi-trailer weighbridge-V000018, since 2026-12-03 05:40:10Z (1 s so far), still here
+visit closed: semi-trailer weighbridge-V000018, 2026-12-03 05:40:10Z to 05:46:55Z (6 min 45 s), complete
+visit opened: straight truck weighbridge-V000019, since 2026-12-03 05:50:00Z (1 s so far), still here
+2026-12-03 05:58:20Z weighbridge-V000019 carries 14 block trays
+2026-12-03 06:00:40Z weighbridge-V000019 was loaded here
+visit closed: straight truck weighbridge-V000019, 2026-12-03 05:50:00Z to 06:00:40Z (10 min 40 s), complete
+visit opened: pickup truck weighbridge-V000020, since 2026-12-03 06:02:30Z (1 s so far), still here
+visit closed: pickup truck weighbridge-V000020, 2026-12-03 06:02:30Z to 06:03:12Z (42 s), complete
+2026-12-03 06:05:00Z weighbridge-V000021 first seen, already inside
+visit opened: car weighbridge-V000021, since 2026-12-03 06:05:00Z (1 s so far), still here
+visit opened: wheel loader weighbridge-V000022, since 2026-12-03 06:10:00Z (1 s so far), still here
+visit opened: person weighbridge-P000004, since 2026-12-03 06:12:00Z (1 s so far), still here
+visit closed: person weighbridge-P000004, 2026-12-03 06:12:00Z to 06:12:09Z (9 s), not complete
+2026-12-03 06:15:00Z weighbridge-V000022 is reversing
+visit closed: machine north-gate-V000002, 2026-12-03 05:15:00Z to 06:15:00Z (1 h), not complete
+2026-12-03 06:20:29Z stream cam-c stopped (no picture for 10 s)
+stream: cam-c (Office roof): camera at weighbridge, no signal, data 2026-12-03 05:00:00Z to 07:00:00Z, 1 visit
+2026-12-03 06:22:00Z weighbridge-V000022 lost from view after 12 min
+visit closed: wheel loader weighbridge-V000022, 2026-12-03 06:10:00Z to 06:22:00Z (12 min), not complete
+visit opened: vehicle weighbridge-V000023, since 2026-12-03 06:25:00Z (1 s so far), still here
+visit closed: vehicle weighbridge-V000023, 2026-12-03 06:25:00Z to 06:25:15Z (15 s), not complete
+alignment: weighbridge: 3 cameras, only roughly aligned, measured against cam-a
+2026-12-03 06:28:00Z weighbridge: cameras only roughly aligned
+2026-12-03 06:29:00Z north-gate: cameras not aligned
+visit opened: semi-trailer weighbridge-V000025, since 2026-12-03 06:29:56Z (1 s so far), still here
+visit merged: semi-trailer weighbridge-V000024, 2026-12-03 06:30:00Z to 06:30:20Z (20 s), part of weighbridge-V000025
+alignment: weighbridge: 3 cameras, aligned, measured against cam-a
+visit closed: semi-trailer weighbridge-V000025, 2026-12-03 06:29:56Z to 06:35:00Z (5 min 4 s), not complete
+visit opened: forklift weighbridge-V000026, since 2026-12-03 06:40:00Z (1 s so far), still here
+visit closed: forklift weighbridge-V000026, 2026-12-03 06:40:00Z to 06:40:59Z (1 min), complete
+visit opened: semi-trailer weighbridge-V000027, since 2026-12-03 06:52:00Z (1 s so far), still here
+now: weighbridge, 2026-12-03 06:57:00Z, live: 2 vehicles, 1 person
+now: weighbridge, 2026-12-03 06:57:01Z, live, 12 s old: 1 vehicle
+now: weighbridge, 2026-12-03 06:57:06Z, live: nothing there
+visit opened: person weighbridge-P000005, since 2026-12-03 06:58:30Z (1 s so far), still here
+now: weighbridge, 2026-12-03 06:59:00Z, live: 1 vehicle
+visit closed: car weighbridge-V000021, 2026-12-03 06:05:00Z to 06:59:05Z (54 min 5 s), not complete
+visit updated: person weighbridge-P000005, since 2026-12-03 06:58:30Z (1 min 25 s so far), still here
+visit updated: semi-trailer weighbridge-V000027, since 2026-12-03 06:52:00Z (8 min so far), still here
+now: weighbridge, 2026-12-03 06:59:59Z, live: 1 vehicle, 1 person

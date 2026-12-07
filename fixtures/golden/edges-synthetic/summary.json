@@ -1,0 +1,162 @@
+{
+ "vehicle": {
+  "visits": 64,
+  "vehicles": 64,
+  "people": 0,
+  "open": 4,
+  "closed": 60,
+  "complete": 53,
+  "not_complete": 7,
+  "first": "2026-11-30T23:59:58.500Z",
+  "last": "2026-12-03T07:33:18.500Z",
+  "types": {
+   "semi_trailer": 32,
+   "car": 2,
+   "concrete_mixer": 2,
+   "excavator": 2,
+   "utv": 2,
+   "unknown": 4,
+   "straight_truck": 18,
+   "other_machinery": 1,
+   "wheel_loader": 1
+  },
+  "loads": {
+   "unknown": 40,
+   "loaded": 10
+  },
+  "load_changes": {
+   "unknown": 40,
+   "loaded_here": 2,
+   "unloaded_here": 2,
+   "none": 2
+  },
+  "mean_s": 6637.508,
+  "longest_s": 200000.0,
+  "longest_id": "e-V013",
+  "stops": 7,
+  "stopped_s": 31.0,
+  "stop_zones": {
+   "no-such-zone": 1,
+   "Größe <1> & more": 4
+  },
+  "cameras": {
+   "cam \"x\"": 61,
+   "cam/y": 61,
+   "cam-z": 2
+  },
+  "places": {
+   "ünï-yard": 62,
+   "bare": 2
+  },
+  "doubts": {
+   "first_seen_inside": 1,
+   "still_here": 2,
+   "lost_inside": 2,
+   "stream_ended": 1,
+   "type_not_sure": 2,
+   "load_not_sure": 1,
+   "gap": 4,
+   "mixed": 1,
+   "split": 1,
+   "same_spot": 1,
+   "alignment": 1,
+   "odd_code": 1,
+   "one_camera": 1
+  }
+ },
+ "person": {
+  "visits": 5,
+  "vehicles": 0,
+  "people": 5,
+  "open": 0,
+  "closed": 5,
+  "complete": 5,
+  "not_complete": 0,
+  "first": "2026-12-01T12:00:00.000Z",
+  "last": "2026-12-01T12:00:14.000Z",
+  "types": {},
+  "loads": {},
+  "load_changes": {},
+  "mean_s": 10.0,
+  "longest_s": 10.0,
+  "longest_id": "e-P0",
+  "stops": 5,
+  "stopped_s": 10.0,
+  "stop_zones": {
+   "Größe <1> & more": 5
+  },
+  "cameras": {
+   "cam \"x\"": 5,
+   "cam/y": 5
+  },
+  "places": {
+   "ünï-yard": 5
+  },
+  "doubts": {}
+ },
+ "all": {
+  "visits": 73,
+  "vehicles": 64,
+  "people": 5,
+  "open": 5,
+  "closed": 67,
+  "complete": 60,
+  "not_complete": 7,
+  "first": "2026-11-30T23:59:58.500Z",
+  "last": "2026-12-03T07:33:18.500Z",
+  "types": {
+   "semi_trailer": 32,
+   "car": 2,
+   "concrete_mixer": 2,
+   "excavator": 2,
+   "utv": 2,
+   "unknown": 4,
+   "straight_truck": 18,
+   "other_machinery": 1,
+   "wheel_loader": 1
+  },
+  "loads": {
+   "unknown": 40,
+   "loaded": 10
+  },
+  "load_changes": {
+   "unknown": 40,
+   "loaded_here": 2,
+   "unloaded_here": 2,
+   "none": 2
+  },
+  "mean_s": 5946.126,
+  "longest_s": 200000.0,
+  "longest_id": "e-V013",
+  "stops": 12,
+  "stopped_s": 41.0,
+  "stop_zones": {
+   "Größe <1> & more": 9,
+   "no-such-zone": 1
+  },
+  "cameras": {
+   "cam \"x\"": 66,
+   "cam/y": 66,
+   "cam-z": 2
+  },
+  "places": {
+   "ünï-yard": 67,
+   "bare": 2
+  },
+  "doubts": {
+   "first_seen_inside": 1,
+   "still_here": 2,
+   "lost_inside": 2,
+   "stream_ended": 1,
+   "type_not_sure": 2,
+   "load_not_sure": 1,
+   "gap": 4,
+   "mixed": 1,
+   "split": 1,
+   "same_spot": 1,
+   "alignment": 1,
+   "odd_code": 1,
+   "one_camera": 1
+  }
+ }
+}

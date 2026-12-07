@@ -1,0 +1,17 @@
+quarry, 2026-11-12 05:00:00Z, from history: nothing there
+quarry, 2026-11-12 05:03:00Z, from history: nothing there
+quarry, 2026-11-12 05:06:00Z, from history: nothing there
+quarry, 2026-11-12 05:09:00Z, from history: nothing there
+quarry, 2026-11-12 05:12:00Z, from history: 1 vehicle
+  dump truck quarry-V000001, seen by pit-a
+quarry, 2026-11-12 05:15:00Z, from history: 1 vehicle
+  dump truck quarry-V000001, seen by pit-a
+quarry, 2026-11-12 05:18:00Z, from history: 1 vehicle
+  dump truck quarry-V000001, seen by pit-a
+quarry, 2026-11-12 05:21:00Z, from history: nothing there
+quarry, 2026-11-12 05:24:00Z, from history: nothing there
+quarry, 2026-11-12 05:27:00Z, from history: 1 vehicle
+  dump truck quarry-V000002, seen by pit-a
+quarry, 2026-11-12 05:30:00Z, from history: 1 vehicle, 1 person
+  person quarry-P000001, seen by pit-a
+  dump truck quarry-V000002, seen by pit-a

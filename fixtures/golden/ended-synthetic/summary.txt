@@ -1,0 +1,23 @@
+vehicle
+3 visits (3 vehicles), 2026-11-12 05:10:00Z to 05:30:00Z
+3 finished (2 complete, 1 not complete)
+types: 2 dump trucks, 1 car
+stay: 5 min 20 s on average, 10 min at most (quarry-V000001)
+cameras: pit-a 3
+places: quarry 3
+not complete: 1 because the stream ended while it was there
+person
+1 visit (1 person), 2026-11-12 05:29:58Z to 05:30:00Z
+1 finished (0 complete, 1 not complete)
+stay: 3 s on average, 3 s at most (quarry-P000001)
+cameras: pit-a 1
+places: quarry 1
+not complete: 1 because the stream ended while it was there
+all
+4 visits (3 vehicles and 1 person), 2026-11-12 05:10:00Z to 05:30:00Z
+4 finished (2 complete, 2 not complete)
+types: 2 dump trucks, 1 car
+stay: 4 min 1 s on average, 10 min at most (quarry-V000001)
+cameras: pit-a 4
+places: quarry 4
+not complete: 2 because the stream ended while it was there

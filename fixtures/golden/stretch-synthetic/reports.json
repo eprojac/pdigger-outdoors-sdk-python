@@ -1,0 +1,384 @@
+{
+ "items": [
+  {
+   "id": "weighbridge-V000021",
+   "place": "weighbridge",
+   "kind": "vehicle",
+   "type": "car",
+   "noun": "car",
+   "state": "closed",
+   "start": "2026-12-03T06:05:00.000Z",
+   "end": "2026-12-03T06:59:05.000Z",
+   "duration_s": 3245.0,
+   "complete": false,
+   "doubts": [
+    "first_seen_inside",
+    "type_not_sure",
+    "gap",
+    "stitched"
+   ],
+   "why": [
+    "it was already inside when it was first seen",
+    "its type is not sure",
+    "it was out of sight for over 10 s"
+   ],
+   "notes": [
+    "two stretches were joined by place and look"
+   ],
+   "load_came": null,
+   "load_left": null,
+   "load": null,
+   "load_change": null,
+   "load_sure": null,
+   "cargo": null,
+   "trays": null,
+   "cab": null,
+   "body": null,
+   "trailers": null,
+   "hi_vis": null,
+   "hard_hat": null,
+   "posture": null,
+   "stops": [],
+   "stopped_s": 0.0,
+   "passes": [],
+   "gates": [],
+   "cameras": [
+    "cam-a",
+    "cam-c"
+   ],
+   "clock_verified": true,
+   "text": "car weighbridge-V000021, 2026-12-03 06:05:00Z to 06:59:05Z (54 min 5 s), not complete\n  seen by 2 cameras: cam-a, cam-c\n  not complete because: it was already inside when it was first seen; its type is not sure; it was out of sight for over 10 s\n  note: two stretches were joined by place and look"
+  },
+  {
+   "id": "weighbridge-V000022",
+   "place": "weighbridge",
+   "kind": "vehicle",
+   "type": "wheel_loader",
+   "noun": "wheel loader",
+   "state": "closed",
+   "start": "2026-12-03T06:10:00.000Z",
+   "end": "2026-12-03T06:22:00.000Z",
+   "duration_s": 720.0,
+   "complete": false,
+   "doubts": [
+    "alignment",
+    "lost_inside"
+   ],
+   "why": [
+    "a camera that saw it did not fit the others",
+    "it was last seen inside, not at an edge of the view"
+   ],
+   "notes": [],
+   "load_came": null,
+   "load_left": null,
+   "load": "not visible",
+   "load_change": null,
+   "load_sure": 0.7,
+   "cargo": null,
+   "trays": null,
+   "cab": null,
+   "body": null,
+   "trailers": null,
+   "hi_vis": null,
+   "hard_hat": null,
+   "posture": null,
+   "stops": [
+    {
+     "start": "2026-12-03T06:10:20.000Z",
+     "end": "2026-12-03T06:10:50.000Z",
+     "duration_s": 30.0,
+     "zone": "scale",
+     "zone_name": "Scale",
+     "whole": false
+    },
+    {
+     "start": "2026-12-03T06:12:00.000Z",
+     "end": "2026-12-03T06:13:01.000Z",
+     "duration_s": 61.0,
+     "zone": "queue",
+     "zone_name": "Queue",
+     "whole": true
+    },
+    {
+     "start": "2026-12-03T06:13:40.000Z",
+     "end": "2026-12-03T06:13:52.500Z",
+     "duration_s": 12.5,
+     "zone": null,
+     "zone_name": null,
+     "whole": null
+    },
+    {
+     "start": "2026-12-03T06:15:20.000Z",
+     "end": "2026-12-03T06:16:21.000Z",
+     "duration_s": 61.0,
+     "zone": "scale",
+     "zone_name": "Scale",
+     "whole": true
+    },
+    {
+     "start": "2026-12-03T06:17:00.000Z",
+     "end": "2026-12-03T06:17:45.000Z",
+     "duration_s": 45.0,
+     "zone": "queue",
+     "zone_name": "Queue",
+     "whole": null
+    }
+   ],
+   "stopped_s": 209.5,
+   "passes": [
+    {
+     "start": "2026-12-03T06:18:20.000Z",
+     "end": "2026-12-03T06:18:28.000Z",
+     "duration_s": 8.0,
+     "zone": "scale",
+     "zone_name": "Scale"
+    },
+    {
+     "start": "2026-12-03T06:18:40.000Z",
+     "end": "2026-12-03T06:18:53.000Z",
+     "duration_s": 13.0,
+     "zone": "queue",
+     "zone_name": "Queue"
+    },
+    {
+     "start": "2026-12-03T06:19:00.000Z",
+     "end": "2026-12-03T06:19:04.400Z",
+     "duration_s": 4.4,
+     "zone": "scale",
+     "zone_name": "Scale"
+    },
+    {
+     "start": "2026-12-03T06:19:20.000Z",
+     "end": "2026-12-03T06:19:21.000Z",
+     "duration_s": 1.0,
+     "zone": "queue",
+     "zone_name": "Queue"
+    }
+   ],
+   "gates": [
+    {
+     "gate": "barrier",
+     "gate_name": "Barrier",
+     "time": "2026-12-03T06:20:00.000Z",
+     "direction": "left_to_right"
+    },
+    {
+     "gate": "barrier",
+     "gate_name": "Barrier",
+     "time": "2026-12-03T06:20:10.000Z",
+     "direction": "right_to_left"
+    },
+    {
+     "gate": null,
+     "gate_name": null,
+     "time": "2026-12-03T06:20:20.000Z",
+     "direction": "left_to_right"
+    },
+    {
+     "gate": "barrier",
+     "gate_name": "Barrier",
+     "time": "2026-12-03T06:20:30.000Z",
+     "direction": null
+    },
+    {
+     "gate": "side",
+     "gate_name": "side",
+     "time": "2026-12-03T06:20:40.000Z",
+     "direction": "right_to_left"
+    }
+   ],
+   "cameras": [
+    "cam-c",
+    "cam-b"
+   ],
+   "clock_verified": true,
+   "text": "wheel loader weighbridge-V000022, 2026-12-03 06:10:00Z to 06:22:00Z (12 min), not complete\n  load: not visible (70 % sure)\n  stopped 1 min 1 s on Queue, whole vehicle on it\n  stopped 1 min 1 s on Scale, whole vehicle on it\n  stopped 45 s on Queue\n  and 2 more stops, 43 s in all\n  on Scale for 8 s, no stop there\n  on Queue for 13 s, no stop there\n  on Scale for 4 s, no stop there\n  and 1 more pass, 1 s in all\n  crossed Barrier at 06:20:00Z (left to right)\n  crossed Barrier at 06:20:10Z (right to left)\n  crossed a camera's line at 06:20:20Z (left to right)\n  and 2 more crossings\n  seen by 2 cameras: cam-c, cam-b\n  not complete because: a camera that saw it did not fit the others; it was last seen inside, not at an edge of the view"
+  },
+  {
+   "id": "weighbridge-V000023",
+   "place": "weighbridge",
+   "kind": "vehicle",
+   "type": null,
+   "noun": "vehicle",
+   "state": "closed",
+   "start": "2026-12-03T06:25:00.000Z",
+   "end": "2026-12-03T06:25:15.000Z",
+   "duration_s": 15.0,
+   "complete": false,
+   "doubts": [
+    "type_not_sure",
+    "stream_ended"
+   ],
+   "why": [
+    "its type is not sure",
+    "the stream ended while it was there"
+   ],
+   "notes": [],
+   "load_came": null,
+   "load_left": null,
+   "load": null,
+   "load_change": null,
+   "load_sure": null,
+   "cargo": null,
+   "trays": null,
+   "cab": null,
+   "body": null,
+   "trailers": null,
+   "hi_vis": null,
+   "hard_hat": null,
+   "posture": null,
+   "stops": [],
+   "stopped_s": 0.0,
+   "passes": [],
+   "gates": [],
+   "cameras": [
+    "cam-b"
+   ],
+   "clock_verified": true,
+   "text": "vehicle weighbridge-V000023, 2026-12-03 06:25:00Z to 06:25:15Z (15 s), not complete\n  seen by 1 camera: cam-b\n  not complete because: its type is not sure; the stream ended while it was there"
+  },
+  {
+   "id": "weighbridge-V000025",
+   "place": "weighbridge",
+   "kind": "vehicle",
+   "type": "semi_trailer",
+   "noun": "semi-trailer",
+   "state": "closed",
+   "start": "2026-12-03T06:29:56.000Z",
+   "end": "2026-12-03T06:35:00.000Z",
+   "duration_s": 304.0,
+   "complete": false,
+   "doubts": [
+    "merged",
+    "load_not_sure"
+   ],
+   "why": [
+    "its load could not be read"
+   ],
+   "notes": [
+    "two objects turned out to be one"
+   ],
+   "load_came": null,
+   "load_left": null,
+   "load": null,
+   "load_change": null,
+   "load_sure": null,
+   "cargo": null,
+   "trays": null,
+   "cab": null,
+   "body": null,
+   "trailers": null,
+   "hi_vis": null,
+   "hard_hat": null,
+   "posture": null,
+   "stops": [
+    {
+     "start": "2026-12-03T06:30:40.000Z",
+     "end": "2026-12-03T06:34:10.000Z",
+     "duration_s": 210.0,
+     "zone": "scale",
+     "zone_name": "Scale",
+     "whole": null
+    }
+   ],
+   "stopped_s": 210.0,
+   "passes": [],
+   "gates": [],
+   "cameras": [
+    "cam-a",
+    "cam-b"
+   ],
+   "clock_verified": true,
+   "text": "semi-trailer weighbridge-V000025, 2026-12-03 06:29:56Z to 06:35:00Z (5 min 4 s), not complete\n  load: not known\n  stopped 3 min 30 s on Scale\n  seen by 2 cameras: cam-a, cam-b\n  not complete because: its load could not be read\n  note: two objects turned out to be one"
+  },
+  {
+   "id": "weighbridge-V000026",
+   "place": "weighbridge",
+   "kind": "vehicle",
+   "type": "forklift",
+   "noun": "forklift",
+   "state": "closed",
+   "start": "2026-12-03T06:40:00.000Z",
+   "end": "2026-12-03T06:40:59.600Z",
+   "duration_s": 59.6,
+   "complete": true,
+   "doubts": [],
+   "why": [],
+   "notes": [],
+   "load_came": "covered",
+   "load_left": null,
+   "load": "covered",
+   "load_change": null,
+   "load_sure": null,
+   "cargo": "other cargo",
+   "trays": null,
+   "cab": null,
+   "body": null,
+   "trailers": null,
+   "hi_vis": null,
+   "hard_hat": null,
+   "posture": null,
+   "stops": [],
+   "stopped_s": 0.0,
+   "passes": [],
+   "gates": [],
+   "cameras": [
+    "cam-b"
+   ],
+   "clock_verified": true,
+   "text": "forklift weighbridge-V000026, 2026-12-03 06:40:00Z to 06:40:59Z (1 min), complete\n  load: covered when it came, not known when it left\n  cargo: other cargo\n  seen by 1 camera: cam-b"
+  },
+  {
+   "id": "weighbridge-V000027",
+   "place": "weighbridge",
+   "kind": "vehicle",
+   "type": "semi_trailer",
+   "noun": "semi-trailer",
+   "state": "open",
+   "start": "2026-12-03T06:52:00.000Z",
+   "end": null,
+   "duration_s": 480.0,
+   "complete": false,
+   "doubts": [
+    "alignment",
+    "still_here"
+   ],
+   "why": [
+    "a camera that saw it did not fit the others"
+   ],
+   "notes": [],
+   "load_came": "25-50 % full",
+   "load_left": null,
+   "load": "25-50 % full",
+   "load_change": null,
+   "load_sure": 0.84,
+   "cargo": "about 12 block trays",
+   "trays": 12,
+   "cab": "white",
+   "body": "silver",
+   "trailers": 1,
+   "hi_vis": null,
+   "hard_hat": null,
+   "posture": null,
+   "stops": [
+    {
+     "start": "2026-12-03T06:52:22.200Z",
+     "end": null,
+     "duration_s": 457.8,
+     "zone": "scale",
+     "zone_name": "Scale",
+     "whole": true
+    }
+   ],
+   "stopped_s": 457.8,
+   "passes": [],
+   "gates": [],
+   "cameras": [
+    "cam-a",
+    "cam-b"
+   ],
+   "clock_verified": true,
+   "text": "semi-trailer weighbridge-V000027, since 2026-12-03 06:52:00Z (8 min so far), still here\n  looks: white cab, silver body, 1 trailer\n  load: 25-50 % full when it came (84 % sure)\n  cargo: about 12 block trays\n  standing since 06:52:22Z on Scale, whole vehicle on it\n  seen by 2 cameras: cam-a, cam-b\n  so far in doubt: a camera that saw it did not fit the others"
+  }
+ ]
+}

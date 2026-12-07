@@ -1,0 +1,30 @@
+vehicle
+16 visits (16 vehicles), 2026-10-27 08:15:00Z to 2026-12-03 06:59:05Z
+15 finished (9 complete, 6 not complete), 1 still here
+types: 4 semi-trailers, 1 car, 1 forklift, 1 rail wagon, 1 locomotive, 1 machine, 1 pickup truck, 1 skid-steer, 1 straight truck, 1 tractor, 1 UTV, 1 wheel loader, 1 not known
+loads: 5 loaded, 2 covered, 1 not visible, 1 not known
+load changes: 1 loaded here, 1 unloaded here, 1 no change, 5 not known
+stay: 21 min 51 s on average, 1 h 30 min at most (loading-yard-V000001)
+stops: 11, 31 min 35 s in all (6 on Scale, 2 on Queue)
+cameras: cam-b 8, cam-a 6, yard-a 4, cam-c 3, gate-a 2
+places: weighbridge 10, loading-yard 4, north-gate 2
+not complete: 2 because a camera that saw it did not fit the others; 2 because it was last seen inside, not at an edge of the view; 2 because its type is not sure; 1 because it was already inside when it was first seen; 1 because it was out of sight for over 10 s; 1 because its load could not be read; 1 because the stream ended while it was there
+person
+3 visits (3 people), 2026-12-03 05:33:00Z to 06:58:30Z
+2 finished (1 complete, 1 not complete), 1 still here
+stay: 37 s on average, 1 min 4 s at most (weighbridge-P000003)
+stops: 2, 56 s in all (1 on Scale)
+cameras: cam-b 2, cam-a 1, cam-c 1
+places: weighbridge 3
+not complete: 1 because it was last seen inside, not at an edge of the view
+all
+19 visits (16 vehicles and 3 people), 2026-10-27 08:15:00Z to 2026-12-03 06:59:05Z
+17 finished (10 complete, 7 not complete), 2 still here
+types: 4 semi-trailers, 1 car, 1 forklift, 1 rail wagon, 1 locomotive, 1 machine, 1 pickup truck, 1 skid-steer, 1 straight truck, 1 tractor, 1 UTV, 1 wheel loader, 1 not known
+loads: 5 loaded, 2 covered, 1 not visible, 1 not known
+load changes: 1 loaded here, 1 unloaded here, 1 no change, 5 not known
+stay: 19 min 21 s on average, 1 h 30 min at most (loading-yard-V000001)
+stops: 13, 32 min 31 s in all (7 on Scale, 2 on Queue)
+cameras: cam-b 10, cam-a 7, cam-c 4, yard-a 4, gate-a 2
+places: weighbridge 13, loading-yard 4, north-gate 2
+not complete: 3 because it was last seen inside, not at an edge of the view; 2 because a camera that saw it did not fit the others; 2 because its type is not sure; 1 because it was already inside when it was first seen; 1 because it was out of sight for over 10 s; 1 because its load could not be read; 1 because the stream ended while it was there

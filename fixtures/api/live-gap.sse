@@ -1,0 +1,29 @@
+retry: 3000
+
+event: hello
+data: {"boot":"fixture-1","id":67,"time":"2026-12-03T07:00:00.000Z","replayed_from":"2026-12-03T07:00:00.000Z"}
+
+event: gap
+data: {"missed":17}
+
+id: 21
+event: event
+data: {"id":"weighbridge-V000017-e3","time":"2026-12-03T05:31:24.250Z","place":"weighbridge","visit":"weighbridge-V000017","object":"weighbridge-V000017","kind":"load","zone":null,"gate":null,"stream":null,"text":"load","data":{"load":{"state":"loaded","band":[50,75],"sure":0.86,"text":"loaded, about 50-75 % full"}}}
+
+id: 22
+event: event
+data: {"id":"weighbridge-V000017-e4","time":"2026-12-03T05:31:35.250Z","place":"weighbridge","visit":"weighbridge-V000017","object":"weighbridge-V000017","kind":"entered","zone":"scale","gate":null,"stream":null,"text":"entered","data":{}}
+
+id: 23
+event: event
+data: {"id":"weighbridge-V000017-e5","time":"2026-12-03T05:31:40.250Z","place":"weighbridge","visit":"weighbridge-V000017","object":"weighbridge-V000017","kind":"stopped","zone":"scale","gate":null,"stream":null,"text":"stopped","data":{"position":{"x":11.82,"y":0.14}}}
+
+id: 25
+event: event
+data: {"id":"weighbridge-V000017-e6","time":"2026-12-03T05:33:38.450Z","place":"weighbridge","visit":"weighbridge-V000017","object":"weighbridge-V000017","kind":"moving","zone":"scale","gate":null,"stream":null,"text":"moving","data":{"stopped_s":118.2}}
+
+: hb
+
+event: bye
+data: {"reason":"max_s"}
+

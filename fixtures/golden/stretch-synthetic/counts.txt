@@ -1,0 +1,40 @@
+all places, vehicles, 2026-12-03 06:20:00Z to 06:55:00Z: 4 came, 4 left, stay 4 min 35 s on average, 12 min at most
+  types: 2 semi-trailers, 1 forklift, 1 not known
+  loads: 1 covered, 1 loaded, 1 not known
+all places, vehicles, 2026-12-03 06:20:00Z to 06:55:00Z: 4 came, 4 left, stay 4 min 35 s on average, 12 min at most
+  types: 2 semi-trailers, 1 forklift, 1 not known
+  loads: 1 covered, 1 loaded, 1 not known
+all places, people, 2026-12-03 06:20:00Z to 06:55:00Z: 0 came, 0 left
+all places, people, 2026-12-03 06:20:00Z to 06:55:00Z: 0 came, 0 left
+all places, vehicles and people, 2026-12-03 06:20:00Z to 06:55:00Z: 4 came, 4 left, stay 4 min 35 s on average, 12 min at most
+  types: 2 semi-trailers, 1 forklift, 1 not known
+  loads: 1 covered, 1 loaded, 1 not known
+all places, vehicles and people, 2026-12-03 06:20:00Z to 06:55:00Z: 4 came, 4 left, stay 4 min 35 s on average, 12 min at most
+  types: 2 semi-trailers, 1 forklift, 1 not known
+  loads: 1 covered, 1 loaded, 1 not known
+weighbridge, vehicles, 2026-12-03 06:20:00Z to 06:55:00Z: 4 came, 4 left, stay 4 min 35 s on average, 12 min at most
+  types: 2 semi-trailers, 1 forklift, 1 not known
+  loads: 1 covered, 1 loaded, 1 not known
+weighbridge, vehicles, 2026-12-03 06:20:00Z to 06:55:00Z: 4 came, 4 left, stay 4 min 35 s on average, 12 min at most
+  types: 2 semi-trailers, 1 forklift, 1 not known
+  loads: 1 covered, 1 loaded, 1 not known
+weighbridge, people, 2026-12-03 06:20:00Z to 06:55:00Z: 0 came, 0 left
+weighbridge, people, 2026-12-03 06:20:00Z to 06:55:00Z: 0 came, 0 left
+weighbridge, vehicles and people, 2026-12-03 06:20:00Z to 06:55:00Z: 4 came, 4 left, stay 4 min 35 s on average, 12 min at most
+  types: 2 semi-trailers, 1 forklift, 1 not known
+  loads: 1 covered, 1 loaded, 1 not known
+weighbridge, vehicles and people, 2026-12-03 06:20:00Z to 06:55:00Z: 4 came, 4 left, stay 4 min 35 s on average, 12 min at most
+  types: 2 semi-trailers, 1 forklift, 1 not known
+  loads: 1 covered, 1 loaded, 1 not known
+loading-yard, vehicle, hour: no_data
+loading-yard, vehicle, day: no_data
+loading-yard, person, hour: no_data
+loading-yard, person, day: no_data
+loading-yard, all, hour: no_data
+loading-yard, all, day: no_data
+north-gate, vehicles, 2026-12-03 06:20:00Z to 06:55:00Z: 0 came, 0 left
+north-gate, vehicles, 2026-12-03 06:20:00Z to 06:55:00Z: 0 came, 0 left
+north-gate, people, 2026-12-03 06:20:00Z to 06:55:00Z: 0 came, 0 left
+north-gate, people, 2026-12-03 06:20:00Z to 06:55:00Z: 0 came, 0 left
+north-gate, vehicles and people, 2026-12-03 06:20:00Z to 06:55:00Z: 0 came, 0 left
+north-gate, vehicles and people, 2026-12-03 06:20:00Z to 06:55:00Z: 0 came, 0 left

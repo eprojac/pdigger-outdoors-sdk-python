@@ -1,0 +1,5589 @@
+[
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "visits",
+  "args": {},
+  "expect": [
+   "loading-yard-V000001",
+   "loading-yard-V000002",
+   "loading-yard-V000003",
+   "loading-yard-V000004",
+   "north-gate-V000001",
+   "north-gate-V000002",
+   "weighbridge-V000017",
+   "weighbridge-V000018",
+   "weighbridge-V000019",
+   "weighbridge-V000020",
+   "weighbridge-V000021",
+   "weighbridge-V000022",
+   "weighbridge-V000023",
+   "weighbridge-V000025",
+   "weighbridge-V000026",
+   "weighbridge-V000027"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "visits",
+  "args": {
+   "kind": "person"
+  },
+  "expect": [
+   "weighbridge-P000003",
+   "weighbridge-P000004",
+   "weighbridge-P000005"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "visits",
+  "args": {
+   "kind": "all"
+  },
+  "expect": [
+   "loading-yard-V000001",
+   "loading-yard-V000002",
+   "loading-yard-V000003",
+   "loading-yard-V000004",
+   "north-gate-V000001",
+   "north-gate-V000002",
+   "weighbridge-V000017",
+   "weighbridge-P000003",
+   "weighbridge-V000018",
+   "weighbridge-V000019",
+   "weighbridge-V000020",
+   "weighbridge-V000021",
+   "weighbridge-V000022",
+   "weighbridge-P000004",
+   "weighbridge-V000023",
+   "weighbridge-V000025",
+   "weighbridge-V000026",
+   "weighbridge-V000027",
+   "weighbridge-P000005"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "visits",
+  "args": {
+   "limit": 3
+  },
+  "expect": [
+   "weighbridge-V000025",
+   "weighbridge-V000026",
+   "weighbridge-V000027"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "visits",
+  "args": {
+   "kind": "all",
+   "limit": 100
+  },
+  "expect": [
+   "loading-yard-V000001",
+   "loading-yard-V000002",
+   "loading-yard-V000003",
+   "loading-yard-V000004",
+   "north-gate-V000001",
+   "north-gate-V000002",
+   "weighbridge-V000017",
+   "weighbridge-P000003",
+   "weighbridge-V000018",
+   "weighbridge-V000019",
+   "weighbridge-V000020",
+   "weighbridge-V000021",
+   "weighbridge-V000022",
+   "weighbridge-P000004",
+   "weighbridge-V000023",
+   "weighbridge-V000025",
+   "weighbridge-V000026",
+   "weighbridge-V000027",
+   "weighbridge-P000005"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "visits",
+  "args": {
+   "last": "1h"
+  },
+  "expect": [
+   "north-gate-V000002",
+   "weighbridge-V000019",
+   "weighbridge-V000020",
+   "weighbridge-V000021",
+   "weighbridge-V000022",
+   "weighbridge-V000023",
+   "weighbridge-V000025",
+   "weighbridge-V000026",
+   "weighbridge-V000027"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "visits",
+  "args": {
+   "last": "90m",
+   "limit": 2
+  },
+  "expect": [
+   "weighbridge-V000026",
+   "weighbridge-V000027"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "visits",
+  "args": {
+   "day": "2026-12-03"
+  },
+  "expect": [
+   "north-gate-V000001",
+   "north-gate-V000002",
+   "weighbridge-V000017",
+   "weighbridge-V000018",
+   "weighbridge-V000019",
+   "weighbridge-V000020",
+   "weighbridge-V000021",
+   "weighbridge-V000022",
+   "weighbridge-V000023",
+   "weighbridge-V000025",
+   "weighbridge-V000026",
+   "weighbridge-V000027"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "visits",
+  "args": {
+   "day": "2026-10-27"
+  },
+  "expect": [
+   "loading-yard-V000001",
+   "loading-yard-V000002",
+   "loading-yard-V000003",
+   "loading-yard-V000004"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "visits",
+  "args": {
+   "since": "2026-12-03T06:00:00Z"
+  },
+  "expect": [
+   "north-gate-V000002",
+   "weighbridge-V000019",
+   "weighbridge-V000020",
+   "weighbridge-V000021",
+   "weighbridge-V000022",
+   "weighbridge-V000023",
+   "weighbridge-V000025",
+   "weighbridge-V000026",
+   "weighbridge-V000027"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "visits",
+  "args": {
+   "since": "-30m",
+   "until": "-10m"
+  },
+  "expect": [
+   "weighbridge-V000021",
+   "weighbridge-V000025",
+   "weighbridge-V000026"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "visits",
+  "args": {
+   "until": "2026-12-03T05:45:00+00:00"
+  },
+  "expect": [
+   "loading-yard-V000001",
+   "loading-yard-V000002",
+   "loading-yard-V000003",
+   "loading-yard-V000004",
+   "north-gate-V000001",
+   "north-gate-V000002",
+   "weighbridge-V000017",
+   "weighbridge-V000018"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "visits",
+  "args": {
+   "type": "semi_trailer"
+  },
+  "expect": [
+   "weighbridge-V000017",
+   "weighbridge-V000018",
+   "weighbridge-V000025",
+   "weighbridge-V000027"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "visits",
+  "args": {
+   "load": "loaded"
+  },
+  "expect": [
+   "loading-yard-V000004",
+   "weighbridge-V000017",
+   "weighbridge-V000018",
+   "weighbridge-V000019",
+   "weighbridge-V000027"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "visits",
+  "args": {
+   "load": "covered",
+   "kind": "all"
+  },
+  "expect": [
+   "loading-yard-V000001",
+   "weighbridge-V000026"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "visits",
+  "args": {
+   "state": "open"
+  },
+  "expect": [
+   "weighbridge-V000027"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "visits",
+  "args": {
+   "state": "closed",
+   "kind": "all"
+  },
+  "expect": [
+   "loading-yard-V000001",
+   "loading-yard-V000002",
+   "loading-yard-V000003",
+   "loading-yard-V000004",
+   "north-gate-V000001",
+   "north-gate-V000002",
+   "weighbridge-V000017",
+   "weighbridge-P000003",
+   "weighbridge-V000018",
+   "weighbridge-V000019",
+   "weighbridge-V000020",
+   "weighbridge-V000021",
+   "weighbridge-V000022",
+   "weighbridge-P000004",
+   "weighbridge-V000023",
+   "weighbridge-V000025",
+   "weighbridge-V000026"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "visits",
+  "args": {
+   "state": "merged"
+  },
+  "expect": [
+   "weighbridge-V000024"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "visits",
+  "args": {
+   "complete": true
+  },
+  "expect": [
+   "loading-yard-V000001",
+   "loading-yard-V000003",
+   "loading-yard-V000004",
+   "north-gate-V000001",
+   "weighbridge-V000017",
+   "weighbridge-V000018",
+   "weighbridge-V000019",
+   "weighbridge-V000020",
+   "weighbridge-V000026"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "visits",
+  "args": {
+   "complete": false,
+   "kind": "all"
+  },
+  "expect": [
+   "loading-yard-V000002",
+   "north-gate-V000002",
+   "weighbridge-V000021",
+   "weighbridge-V000022",
+   "weighbridge-P000004",
+   "weighbridge-V000023",
+   "weighbridge-V000025",
+   "weighbridge-V000027",
+   "weighbridge-P000005"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "visits",
+  "args": {
+   "min_s": 600
+  },
+  "expect": [
+   "loading-yard-V000001",
+   "loading-yard-V000002",
+   "north-gate-V000002",
+   "weighbridge-V000019",
+   "weighbridge-V000021",
+   "weighbridge-V000022"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "visits",
+  "args": {
+   "stream": "cam-b",
+   "min_s": 60.5
+  },
+  "expect": [
+   "weighbridge-V000017",
+   "weighbridge-V000018",
+   "weighbridge-V000019",
+   "weighbridge-V000022",
+   "weighbridge-V000025",
+   "weighbridge-V000027"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "visits",
+  "args": {
+   "type": "none"
+  },
+  "expect": [
+   "weighbridge-V000023"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "visits",
+  "args": {
+   "load": "none"
+  },
+  "expect": [
+   "weighbridge-V000025"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "visits",
+  "args": {
+   "zone": "scale"
+  },
+  "expect": [
+   "weighbridge-V000017",
+   "weighbridge-V000018",
+   "weighbridge-V000020",
+   "weighbridge-V000022",
+   "weighbridge-V000027"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "visits",
+  "args": {
+   "zone": "scale",
+   "kind": "all",
+   "min_s": 90
+  },
+  "expect": [
+   "weighbridge-V000017",
+   "weighbridge-V000018",
+   "weighbridge-V000022",
+   "weighbridge-V000027"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "visits",
+  "args": {
+   "zone": "scale",
+   "load": "loaded",
+   "limit": 2
+  },
+  "expect": [
+   "weighbridge-V000018",
+   "weighbridge-V000027"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "visits",
+  "args": {
+   "until": "2026-12-03T05:40:10.200Z"
+  },
+  "expect": [
+   "loading-yard-V000001",
+   "loading-yard-V000002",
+   "loading-yard-V000003",
+   "loading-yard-V000004",
+   "north-gate-V000001",
+   "north-gate-V000002",
+   "weighbridge-V000017",
+   "weighbridge-V000018"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "visits",
+  "args": {
+   "until": "2026-12-03T05:40:10.199Z"
+  },
+  "expect": [
+   "loading-yard-V000001",
+   "loading-yard-V000002",
+   "loading-yard-V000003",
+   "loading-yard-V000004",
+   "north-gate-V000001",
+   "north-gate-V000002",
+   "weighbridge-V000017"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "visits",
+  "args": {
+   "since": "2026-12-03T06:03:12Z"
+  },
+  "expect": [
+   "north-gate-V000002",
+   "weighbridge-V000020",
+   "weighbridge-V000021",
+   "weighbridge-V000022",
+   "weighbridge-V000023",
+   "weighbridge-V000025",
+   "weighbridge-V000026",
+   "weighbridge-V000027"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "visits",
+  "args": {
+   "since": "2026-12-03T06:03:12.001Z"
+  },
+  "expect": [
+   "north-gate-V000002",
+   "weighbridge-V000021",
+   "weighbridge-V000022",
+   "weighbridge-V000023",
+   "weighbridge-V000025",
+   "weighbridge-V000026",
+   "weighbridge-V000027"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "visits",
+  "args": {
+   "since": "2026-12-03T07:00:00Z",
+   "kind": "all"
+  },
+  "expect": [
+   "weighbridge-V000027",
+   "weighbridge-P000005"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "visits",
+  "args": {
+   "since": "2026-12-03T07:00:00.001Z",
+   "kind": "all"
+  },
+  "expect": []
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "visits",
+  "args": {
+   "day": "2026-12-20"
+  },
+  "expect": []
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "counts",
+  "args": {},
+  "expect": [
+   "all places, vehicles, 2026-10-27 08:15:00Z to 2026-12-03 07:00:00Z: 16 came, 15 left, stay 21 min 51 s on average, 1 h 30 min at most",
+   "  types: 4 semi-trailers, 1 car, 1 forklift, 1 rail wagon, 1 locomotive, 1 machine, 1 pickup truck, 1 skid-steer, 1 straight truck, 1 tractor, 1 UTV, 1 wheel loader, 1 not known",
+   "  loads: 5 loaded, 2 covered, 1 not visible, 1 not known",
+   "  2026-10-27 08:15:00Z to 09:00:00Z: 2 came, 0 left",
+   "  2026-10-27 09:00:00Z to 10:00:00Z: 0 came, 2 left",
+   "  2026-10-27 10:00:00Z to 11:00:00Z: 1 came, 1 left",
+   "  2026-10-27 16:00:00Z to 17:00:00Z: 1 came, 1 left",
+   "  2026-12-03 05:00:00Z to 06:00:00Z: 5 came, 3 left",
+   "  2026-12-03 06:00:00Z to 07:00:00Z: 7 came, 8 left"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "counts",
+  "args": {
+   "kind": "all",
+   "bucket": "day"
+  },
+  "expect": [
+   "all places, vehicles and people, 2026-10-27 08:15:00Z to 2026-12-03 07:00:00Z: 19 came, 17 left, stay 19 min 21 s on average, 1 h 30 min at most",
+   "  types: 4 semi-trailers, 3 people, 1 car, 1 forklift, 1 rail wagon, 1 locomotive, 1 machine, 1 pickup truck, 1 skid-steer, 1 straight truck, 1 tractor, 1 UTV, 1 wheel loader, 1 not known",
+   "  loads: 5 loaded, 2 covered, 1 not visible, 1 not known",
+   "  2026-10-27 08:15:00Z to 2026-10-28 00:00:00Z: 4 came, 4 left",
+   "  2026-12-03 00:00:00Z to 07:00:00Z: 15 came, 13 left"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "counts",
+  "args": {
+   "kind": "person"
+  },
+  "expect": [
+   "all places, people, 2026-10-27 08:15:00Z to 2026-12-03 07:00:00Z: 3 came, 2 left, stay 37 s on average, 1 min 4 s at most",
+   "  types: 3 people",
+   "  2026-12-03 05:00:00Z to 06:00:00Z: 1 came, 1 left",
+   "  2026-12-03 06:00:00Z to 07:00:00Z: 2 came, 1 left"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "counts",
+  "args": {
+   "since": "2026-12-03T05:00:00Z",
+   "until": "2026-12-03T06:00:00Z"
+  },
+  "expect": [
+   "all places, vehicles, 2026-12-03 05:00:00Z to 06:00:00Z: 5 came, 3 left, stay 3 min 20 s on average, 6 min 45 s at most",
+   "  types: 2 semi-trailers, 1 machine, 1 straight truck, 1 UTV",
+   "  loads: 3 loaded"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "counts",
+  "args": {
+   "last": "2h"
+  },
+  "expect": [
+   "all places, vehicles, 2026-12-03 05:00:00Z to 07:00:00Z: 12 came, 11 left, stay 13 min 59 s on average, 1 h at most",
+   "  types: 4 semi-trailers, 1 car, 1 forklift, 1 machine, 1 pickup truck, 1 straight truck, 1 UTV, 1 wheel loader, 1 not known",
+   "  loads: 4 loaded, 1 covered, 1 not visible, 1 not known",
+   "  2026-12-03 05:00:00Z to 06:00:00Z: 5 came, 3 left",
+   "  2026-12-03 06:00:00Z to 07:00:00Z: 7 came, 8 left"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "counts",
+  "args": {
+   "day": "2026-12-03",
+   "bucket": "day"
+  },
+  "expect": [
+   "all places, vehicles, 2026-12-03 00:00:00Z to 2026-12-04 00:00:00Z: 12 came, 11 left, stay 13 min 59 s on average, 1 h at most",
+   "  types: 4 semi-trailers, 1 car, 1 forklift, 1 machine, 1 pickup truck, 1 straight truck, 1 UTV, 1 wheel loader, 1 not known",
+   "  loads: 4 loaded, 1 covered, 1 not visible, 1 not known"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "counts",
+  "args": {
+   "zone": "scale"
+  },
+  "expect": [
+   "all places, vehicles, 2026-10-27 08:15:00Z to 2026-12-03 07:00:00Z: 5 came, 4 left, stay 5 min 32 s on average, 12 min at most",
+   "  types: 3 semi-trailers, 1 pickup truck, 1 wheel loader",
+   "  loads: 3 loaded, 1 not visible",
+   "  2026-12-03 05:00:00Z to 06:00:00Z: 2 came, 2 left",
+   "  2026-12-03 06:00:00Z to 07:00:00Z: 3 came, 2 left"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "counts",
+  "args": {
+   "kind": "all",
+   "zone": "scale",
+   "min_s": 90,
+   "bucket": "day"
+  },
+  "expect": [
+   "all places, vehicles and people, 2026-10-27 08:15:00Z to 2026-12-03 07:00:00Z: 4 came, 3 left, stay 7 min 9 s on average, 12 min at most",
+   "  types: 3 semi-trailers, 1 wheel loader",
+   "  loads: 3 loaded, 1 not visible",
+   "  2026-12-03 00:00:00Z to 07:00:00Z: 4 came, 3 left"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "counts",
+  "args": {
+   "min_s": 600.5
+  },
+  "expect": [
+   "all places, vehicles, 2026-10-27 08:15:00Z to 2026-12-03 07:00:00Z: 6 came, 6 left, stay 51 min 31 s on average, 1 h 30 min at most",
+   "  types: 1 car, 1 rail wagon, 1 locomotive, 1 machine, 1 straight truck, 1 wheel loader",
+   "  loads: 1 covered, 1 not visible, 1 loaded",
+   "  2026-10-27 08:15:00Z to 09:00:00Z: 2 came, 0 left",
+   "  2026-10-27 09:00:00Z to 10:00:00Z: 0 came, 2 left",
+   "  2026-12-03 05:00:00Z to 06:00:00Z: 2 came, 0 left",
+   "  2026-12-03 06:00:00Z to 07:00:00Z: 2 came, 4 left"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "events",
+  "args": {},
+  "expect": [
+   "2026-12-03 05:00:09Z stream cam-c started",
+   "2026-12-03 05:20:00Z weighbridge: cameras aligned",
+   "2026-12-03 05:31:20Z weighbridge-V000017 arrived",
+   "2026-12-03 05:31:22Z weighbridge-V000017 is a semi-trailer",
+   "2026-12-03 05:31:24Z weighbridge-V000017: load 50-75 % full (86 % sure)",
+   "2026-12-03 05:31:35Z weighbridge-V000017 entered Scale",
+   "2026-12-03 05:31:40Z weighbridge-V000017 stopped on Scale",
+   "2026-12-03 05:33:38Z weighbridge-V000017 moved off from Scale after 1 min 58 s",
+   "2026-12-03 05:33:45Z weighbridge-V000017 left Scale after 2 min 10 s",
+   "2026-12-03 05:33:50Z weighbridge-V000017 crossed Barrier (left to right)",
+   "2026-12-03 05:33:51Z weighbridge-V000017 crossed the line of cam-b (right to left)",
+   "2026-12-03 05:34:02Z weighbridge-V000017 was unloaded here",
+   "2026-12-03 05:34:02Z weighbridge-V000017 left after 2 min 42 s",
+   "2026-12-03 05:58:20Z weighbridge-V000019 carries 14 block trays",
+   "2026-12-03 06:00:40Z weighbridge-V000019 was loaded here",
+   "2026-12-03 06:05:00Z weighbridge-V000021 first seen, already inside",
+   "2026-12-03 06:15:00Z weighbridge-V000022 is reversing",
+   "2026-12-03 06:20:29Z stream cam-c stopped (no picture for 10 s)",
+   "2026-12-03 06:22:00Z weighbridge-V000022 lost from view after 12 min",
+   "2026-12-03 06:28:00Z weighbridge: cameras only roughly aligned",
+   "2026-12-03 06:29:00Z north-gate: cameras not aligned"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "events",
+  "args": {
+   "limit": 2
+  },
+  "expect": [
+   "2026-12-03 06:28:00Z weighbridge: cameras only roughly aligned",
+   "2026-12-03 06:29:00Z north-gate: cameras not aligned"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "events",
+  "args": {
+   "last": "1h"
+  },
+  "expect": [
+   "2026-12-03 06:00:40Z weighbridge-V000019 was loaded here",
+   "2026-12-03 06:05:00Z weighbridge-V000021 first seen, already inside",
+   "2026-12-03 06:15:00Z weighbridge-V000022 is reversing",
+   "2026-12-03 06:20:29Z stream cam-c stopped (no picture for 10 s)",
+   "2026-12-03 06:22:00Z weighbridge-V000022 lost from view after 12 min",
+   "2026-12-03 06:28:00Z weighbridge: cameras only roughly aligned",
+   "2026-12-03 06:29:00Z north-gate: cameras not aligned"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "events",
+  "args": {
+   "kind": "crossed"
+  },
+  "expect": [
+   "2026-12-03 05:33:50Z weighbridge-V000017 crossed Barrier (left to right)",
+   "2026-12-03 05:33:51Z weighbridge-V000017 crossed the line of cam-b (right to left)"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "events",
+  "args": {
+   "visit": "weighbridge-V000017",
+   "limit": 3
+  },
+  "expect": [
+   "2026-12-03 05:33:51Z weighbridge-V000017 crossed the line of cam-b (right to left)",
+   "2026-12-03 05:34:02Z weighbridge-V000017 was unloaded here",
+   "2026-12-03 05:34:02Z weighbridge-V000017 left after 2 min 42 s"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "events",
+  "args": {
+   "since": "2026-12-03T06:00:00Z",
+   "until": "2026-12-03T06:21:00Z"
+  },
+  "expect": [
+   "2026-12-03 06:00:40Z weighbridge-V000019 was loaded here",
+   "2026-12-03 06:05:00Z weighbridge-V000021 first seen, already inside",
+   "2026-12-03 06:15:00Z weighbridge-V000022 is reversing",
+   "2026-12-03 06:20:29Z stream cam-c stopped (no picture for 10 s)"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "events",
+  "args": {
+   "since": "2026-12-03T05:34:02.050Z",
+   "until": "2026-12-03T06:22:00Z"
+  },
+  "expect": [
+   "2026-12-03 05:34:02Z weighbridge-V000017 was unloaded here",
+   "2026-12-03 05:34:02Z weighbridge-V000017 left after 2 min 42 s",
+   "2026-12-03 05:58:20Z weighbridge-V000019 carries 14 block trays",
+   "2026-12-03 06:00:40Z weighbridge-V000019 was loaded here",
+   "2026-12-03 06:05:00Z weighbridge-V000021 first seen, already inside",
+   "2026-12-03 06:15:00Z weighbridge-V000022 is reversing",
+   "2026-12-03 06:20:29Z stream cam-c stopped (no picture for 10 s)",
+   "2026-12-03 06:22:00Z weighbridge-V000022 lost from view after 12 min"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "events",
+  "args": {
+   "until": "2026-12-03T06:21:59.999Z",
+   "limit": 1
+  },
+  "expect": [
+   "2026-12-03 06:20:29Z stream cam-c stopped (no picture for 10 s)"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "places",
+  "args": {},
+  "expect": [
+   "weighbridge",
+   "loading-yard",
+   "north-gate"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "streams",
+  "args": {},
+  "expect": [
+   "cam-a",
+   "cam-b",
+   "cam-c",
+   "yard-a",
+   "gate-a",
+   "gate-b"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "follow",
+  "args": {},
+  "expect": [
+   "loading-yard-V000002",
+   "loading-yard-V000001",
+   "loading-yard-V000003",
+   "loading-yard-V000004",
+   "north-gate-V000001",
+   "weighbridge-V000017",
+   "weighbridge-V000018",
+   "weighbridge-V000019",
+   "weighbridge-V000020",
+   "north-gate-V000002",
+   "weighbridge-V000022",
+   "weighbridge-V000023",
+   "weighbridge-V000025",
+   "weighbridge-V000026",
+   "weighbridge-V000021"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "follow",
+  "args": {
+   "kind": "all"
+  },
+  "expect": [
+   "loading-yard-V000002",
+   "loading-yard-V000001",
+   "loading-yard-V000003",
+   "loading-yard-V000004",
+   "north-gate-V000001",
+   "weighbridge-V000017",
+   "weighbridge-P000003",
+   "weighbridge-V000018",
+   "weighbridge-V000019",
+   "weighbridge-V000020",
+   "weighbridge-P000004",
+   "north-gate-V000002",
+   "weighbridge-V000022",
+   "weighbridge-V000023",
+   "weighbridge-V000025",
+   "weighbridge-V000026",
+   "weighbridge-V000021"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "follow",
+  "args": {
+   "kind": "person"
+  },
+  "expect": [
+   "weighbridge-P000003",
+   "weighbridge-P000004"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "follow",
+  "args": {
+   "since": "2026-12-03T06:00:00Z"
+  },
+  "expect": [
+   "weighbridge-V000019",
+   "weighbridge-V000020",
+   "north-gate-V000002",
+   "weighbridge-V000022",
+   "weighbridge-V000023",
+   "weighbridge-V000025",
+   "weighbridge-V000026",
+   "weighbridge-V000021"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "follow",
+  "args": {
+   "since": "-1h",
+   "kind": "all"
+  },
+  "expect": [
+   "weighbridge-V000019",
+   "weighbridge-V000020",
+   "weighbridge-P000004",
+   "north-gate-V000002",
+   "weighbridge-V000022",
+   "weighbridge-V000023",
+   "weighbridge-V000025",
+   "weighbridge-V000026",
+   "weighbridge-V000021"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "follow",
+  "args": {
+   "zone": "scale"
+  },
+  "expect": [
+   "weighbridge-V000017",
+   "weighbridge-V000018",
+   "weighbridge-V000020",
+   "weighbridge-V000022"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "follow",
+  "args": {
+   "zone": "scale",
+   "kind": "all",
+   "since": "2026-12-03T06:00:00Z"
+  },
+  "expect": [
+   "weighbridge-V000020",
+   "weighbridge-V000022"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "at",
+  "args": {
+   "time": "2026-12-03T05:33:00Z",
+   "kind": "all"
+  },
+  "expect": {
+   "error": "which_place",
+   "text": "which_place: there are several places, say which one: loading-yard, north-gate, weighbridge (field place)"
+  }
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "at",
+  "args": {
+   "time": "2026-12-03T05:33:20.500Z",
+   "kind": "all"
+  },
+  "expect": {
+   "error": "which_place",
+   "text": "which_place: there are several places, say which one: loading-yard, north-gate, weighbridge (field place)"
+  }
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "at",
+  "args": {
+   "time": "-10m",
+   "kind": "all"
+  },
+  "expect": {
+   "error": "which_place",
+   "text": "which_place: there are several places, say which one: loading-yard, north-gate, weighbridge (field place)"
+  }
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "at",
+  "args": {
+   "time": "-10m5.5s",
+   "kind": "all"
+  },
+  "expect": {
+   "error": "which_place",
+   "text": "which_place: there are several places, say which one: loading-yard, north-gate, weighbridge (field place)"
+  }
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "at",
+  "args": {
+   "time": "2026-12-03T06:57:01Z",
+   "kind": "all"
+  },
+  "expect": {
+   "error": "which_place",
+   "text": "which_place: there are several places, say which one: loading-yard, north-gate, weighbridge (field place)"
+  }
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "at",
+  "args": {
+   "time": "2026-12-03T07:00:05Z",
+   "kind": "all"
+  },
+  "expect": {
+   "error": "which_place",
+   "text": "which_place: there are several places, say which one: loading-yard, north-gate, weighbridge (field place)"
+  }
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "at",
+  "args": {
+   "time": "2026-12-03T07:00:05.001Z",
+   "kind": "all"
+  },
+  "expect": {
+   "error": "which_place",
+   "text": "which_place: there are several places, say which one: loading-yard, north-gate, weighbridge (field place)"
+  }
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "at",
+  "args": {
+   "time": "2020-01-01",
+   "kind": "all"
+  },
+  "expect": {
+   "error": "which_place",
+   "text": "which_place: there are several places, say which one: loading-yard, north-gate, weighbridge (field place)"
+  }
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "at",
+  "args": {
+   "time": "soon",
+   "kind": "all"
+  },
+  "expect": {
+   "error": "which_place",
+   "text": "which_place: there are several places, say which one: loading-yard, north-gate, weighbridge (field place)"
+  }
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "at",
+  "args": {
+   "time": "2026-12-03T05:33:00Z",
+   "kind": "person"
+  },
+  "expect": {
+   "error": "which_place",
+   "text": "which_place: there are several places, say which one: loading-yard, north-gate, weighbridge (field place)"
+  }
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "unit": false,
+  "call": "now",
+  "args": {},
+  "expect": {
+   "error": "which_place",
+   "text": "which_place: there are several places, say which one: loading-yard, north-gate, weighbridge (field place)"
+  }
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "alignment",
+  "args": {},
+  "expect": {
+   "error": "which_place",
+   "text": "which_place: there are several places, say which one: loading-yard, north-gate, weighbridge (field place)"
+  }
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "visits",
+  "args": {},
+  "expect": [
+   "weighbridge-V000017",
+   "weighbridge-V000018",
+   "weighbridge-V000019",
+   "weighbridge-V000020",
+   "weighbridge-V000021",
+   "weighbridge-V000022",
+   "weighbridge-V000023",
+   "weighbridge-V000025",
+   "weighbridge-V000026",
+   "weighbridge-V000027"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "visits",
+  "args": {
+   "kind": "person"
+  },
+  "expect": [
+   "weighbridge-P000003",
+   "weighbridge-P000004",
+   "weighbridge-P000005"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "visits",
+  "args": {
+   "kind": "all"
+  },
+  "expect": [
+   "weighbridge-V000017",
+   "weighbridge-P000003",
+   "weighbridge-V000018",
+   "weighbridge-V000019",
+   "weighbridge-V000020",
+   "weighbridge-V000021",
+   "weighbridge-V000022",
+   "weighbridge-P000004",
+   "weighbridge-V000023",
+   "weighbridge-V000025",
+   "weighbridge-V000026",
+   "weighbridge-V000027",
+   "weighbridge-P000005"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "visits",
+  "args": {
+   "limit": 3
+  },
+  "expect": [
+   "weighbridge-V000025",
+   "weighbridge-V000026",
+   "weighbridge-V000027"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "visits",
+  "args": {
+   "kind": "all",
+   "limit": 100
+  },
+  "expect": [
+   "weighbridge-V000017",
+   "weighbridge-P000003",
+   "weighbridge-V000018",
+   "weighbridge-V000019",
+   "weighbridge-V000020",
+   "weighbridge-V000021",
+   "weighbridge-V000022",
+   "weighbridge-P000004",
+   "weighbridge-V000023",
+   "weighbridge-V000025",
+   "weighbridge-V000026",
+   "weighbridge-V000027",
+   "weighbridge-P000005"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "visits",
+  "args": {
+   "last": "1h"
+  },
+  "expect": [
+   "weighbridge-V000019",
+   "weighbridge-V000020",
+   "weighbridge-V000021",
+   "weighbridge-V000022",
+   "weighbridge-V000023",
+   "weighbridge-V000025",
+   "weighbridge-V000026",
+   "weighbridge-V000027"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "visits",
+  "args": {
+   "last": "90m",
+   "limit": 2
+  },
+  "expect": [
+   "weighbridge-V000026",
+   "weighbridge-V000027"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "visits",
+  "args": {
+   "day": "2026-12-03"
+  },
+  "expect": [
+   "weighbridge-V000017",
+   "weighbridge-V000018",
+   "weighbridge-V000019",
+   "weighbridge-V000020",
+   "weighbridge-V000021",
+   "weighbridge-V000022",
+   "weighbridge-V000023",
+   "weighbridge-V000025",
+   "weighbridge-V000026",
+   "weighbridge-V000027"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "visits",
+  "args": {
+   "day": "2026-10-27"
+  },
+  "expect": []
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "visits",
+  "args": {
+   "since": "2026-12-03T06:00:00Z"
+  },
+  "expect": [
+   "weighbridge-V000019",
+   "weighbridge-V000020",
+   "weighbridge-V000021",
+   "weighbridge-V000022",
+   "weighbridge-V000023",
+   "weighbridge-V000025",
+   "weighbridge-V000026",
+   "weighbridge-V000027"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "visits",
+  "args": {
+   "since": "-30m",
+   "until": "-10m"
+  },
+  "expect": [
+   "weighbridge-V000021",
+   "weighbridge-V000025",
+   "weighbridge-V000026"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "visits",
+  "args": {
+   "until": "2026-12-03T05:45:00+00:00"
+  },
+  "expect": [
+   "weighbridge-V000017",
+   "weighbridge-V000018"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "visits",
+  "args": {
+   "type": "semi_trailer"
+  },
+  "expect": [
+   "weighbridge-V000017",
+   "weighbridge-V000018",
+   "weighbridge-V000025",
+   "weighbridge-V000027"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "visits",
+  "args": {
+   "load": "loaded"
+  },
+  "expect": [
+   "weighbridge-V000017",
+   "weighbridge-V000018",
+   "weighbridge-V000019",
+   "weighbridge-V000027"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "visits",
+  "args": {
+   "load": "covered",
+   "kind": "all"
+  },
+  "expect": [
+   "weighbridge-V000026"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "visits",
+  "args": {
+   "state": "open"
+  },
+  "expect": [
+   "weighbridge-V000027"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "visits",
+  "args": {
+   "state": "closed",
+   "kind": "all"
+  },
+  "expect": [
+   "weighbridge-V000017",
+   "weighbridge-P000003",
+   "weighbridge-V000018",
+   "weighbridge-V000019",
+   "weighbridge-V000020",
+   "weighbridge-V000021",
+   "weighbridge-V000022",
+   "weighbridge-P000004",
+   "weighbridge-V000023",
+   "weighbridge-V000025",
+   "weighbridge-V000026"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "visits",
+  "args": {
+   "state": "merged"
+  },
+  "expect": [
+   "weighbridge-V000024"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "visits",
+  "args": {
+   "complete": true
+  },
+  "expect": [
+   "weighbridge-V000017",
+   "weighbridge-V000018",
+   "weighbridge-V000019",
+   "weighbridge-V000020",
+   "weighbridge-V000026"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "visits",
+  "args": {
+   "complete": false,
+   "kind": "all"
+  },
+  "expect": [
+   "weighbridge-V000021",
+   "weighbridge-V000022",
+   "weighbridge-P000004",
+   "weighbridge-V000023",
+   "weighbridge-V000025",
+   "weighbridge-V000027",
+   "weighbridge-P000005"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "visits",
+  "args": {
+   "min_s": 600
+  },
+  "expect": [
+   "weighbridge-V000019",
+   "weighbridge-V000021",
+   "weighbridge-V000022"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "visits",
+  "args": {
+   "stream": "cam-b",
+   "min_s": 60.5
+  },
+  "expect": [
+   "weighbridge-V000017",
+   "weighbridge-V000018",
+   "weighbridge-V000019",
+   "weighbridge-V000022",
+   "weighbridge-V000025",
+   "weighbridge-V000027"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "visits",
+  "args": {
+   "type": "none"
+  },
+  "expect": [
+   "weighbridge-V000023"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "visits",
+  "args": {
+   "load": "none"
+  },
+  "expect": [
+   "weighbridge-V000025"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "visits",
+  "args": {
+   "zone": "scale"
+  },
+  "expect": [
+   "weighbridge-V000017",
+   "weighbridge-V000018",
+   "weighbridge-V000020",
+   "weighbridge-V000022",
+   "weighbridge-V000027"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "visits",
+  "args": {
+   "zone": "scale",
+   "kind": "all",
+   "min_s": 90
+  },
+  "expect": [
+   "weighbridge-V000017",
+   "weighbridge-V000018",
+   "weighbridge-V000022",
+   "weighbridge-V000027"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "visits",
+  "args": {
+   "zone": "scale",
+   "load": "loaded",
+   "limit": 2
+  },
+  "expect": [
+   "weighbridge-V000018",
+   "weighbridge-V000027"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "visits",
+  "args": {
+   "until": "2026-12-03T05:40:10.200Z"
+  },
+  "expect": [
+   "weighbridge-V000017",
+   "weighbridge-V000018"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "visits",
+  "args": {
+   "until": "2026-12-03T05:40:10.199Z"
+  },
+  "expect": [
+   "weighbridge-V000017"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "visits",
+  "args": {
+   "since": "2026-12-03T06:03:12Z"
+  },
+  "expect": [
+   "weighbridge-V000020",
+   "weighbridge-V000021",
+   "weighbridge-V000022",
+   "weighbridge-V000023",
+   "weighbridge-V000025",
+   "weighbridge-V000026",
+   "weighbridge-V000027"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "visits",
+  "args": {
+   "since": "2026-12-03T06:03:12.001Z"
+  },
+  "expect": [
+   "weighbridge-V000021",
+   "weighbridge-V000022",
+   "weighbridge-V000023",
+   "weighbridge-V000025",
+   "weighbridge-V000026",
+   "weighbridge-V000027"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "visits",
+  "args": {
+   "since": "2026-12-03T07:00:00Z",
+   "kind": "all"
+  },
+  "expect": [
+   "weighbridge-V000027",
+   "weighbridge-P000005"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "visits",
+  "args": {
+   "since": "2026-12-03T07:00:00.001Z",
+   "kind": "all"
+  },
+  "expect": []
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "visits",
+  "args": {
+   "day": "2026-12-20"
+  },
+  "expect": []
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "counts",
+  "args": {},
+  "expect": [
+   "weighbridge, vehicles, 2026-12-03 05:00:09Z to 07:00:00Z: 10 came, 9 left, stay 10 min 21 s on average, 54 min 5 s at most",
+   "  types: 4 semi-trailers, 1 car, 1 forklift, 1 pickup truck, 1 straight truck, 1 wheel loader, 1 not known",
+   "  loads: 4 loaded, 1 covered, 1 not visible, 1 not known",
+   "  2026-12-03 05:00:09Z to 06:00:00Z: 3 came, 2 left",
+   "  2026-12-03 06:00:00Z to 07:00:00Z: 7 came, 7 left"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "counts",
+  "args": {
+   "kind": "all",
+   "bucket": "day"
+  },
+  "expect": [
+   "weighbridge, vehicles and people, 2026-12-03 05:00:09Z to 07:00:00Z: 13 came, 11 left, stay 8 min 35 s on average, 54 min 5 s at most",
+   "  types: 4 semi-trailers, 3 people, 1 car, 1 forklift, 1 pickup truck, 1 straight truck, 1 wheel loader, 1 not known",
+   "  loads: 4 loaded, 1 covered, 1 not visible, 1 not known"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "counts",
+  "args": {
+   "kind": "person"
+  },
+  "expect": [
+   "weighbridge, people, 2026-12-03 05:00:09Z to 07:00:00Z: 3 came, 2 left, stay 37 s on average, 1 min 4 s at most",
+   "  types: 3 people",
+   "  2026-12-03 05:00:09Z to 06:00:00Z: 1 came, 1 left",
+   "  2026-12-03 06:00:00Z to 07:00:00Z: 2 came, 1 left"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "counts",
+  "args": {
+   "since": "2026-12-03T05:00:00Z",
+   "until": "2026-12-03T06:00:00Z"
+  },
+  "expect": [
+   "weighbridge, vehicles, 2026-12-03 05:00:00Z to 06:00:00Z: 3 came, 2 left, stay 4 min 44 s on average, 6 min 45 s at most",
+   "  types: 2 semi-trailers, 1 straight truck",
+   "  loads: 3 loaded"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "counts",
+  "args": {
+   "last": "2h"
+  },
+  "expect": [
+   "weighbridge, vehicles, 2026-12-03 05:00:00Z to 07:00:00Z: 10 came, 9 left, stay 10 min 21 s on average, 54 min 5 s at most",
+   "  types: 4 semi-trailers, 1 car, 1 forklift, 1 pickup truck, 1 straight truck, 1 wheel loader, 1 not known",
+   "  loads: 4 loaded, 1 covered, 1 not visible, 1 not known",
+   "  2026-12-03 05:00:00Z to 06:00:00Z: 3 came, 2 left",
+   "  2026-12-03 06:00:00Z to 07:00:00Z: 7 came, 7 left"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "counts",
+  "args": {
+   "day": "2026-12-03",
+   "bucket": "day"
+  },
+  "expect": [
+   "weighbridge, vehicles, 2026-12-03 00:00:00Z to 2026-12-04 00:00:00Z: 10 came, 9 left, stay 10 min 21 s on average, 54 min 5 s at most",
+   "  types: 4 semi-trailers, 1 car, 1 forklift, 1 pickup truck, 1 straight truck, 1 wheel loader, 1 not known",
+   "  loads: 4 loaded, 1 covered, 1 not visible, 1 not known"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "counts",
+  "args": {
+   "zone": "scale"
+  },
+  "expect": [
+   "weighbridge, vehicles, 2026-12-03 05:00:09Z to 07:00:00Z: 5 came, 4 left, stay 5 min 32 s on average, 12 min at most",
+   "  types: 3 semi-trailers, 1 pickup truck, 1 wheel loader",
+   "  loads: 3 loaded, 1 not visible",
+   "  2026-12-03 05:00:09Z to 06:00:00Z: 2 came, 2 left",
+   "  2026-12-03 06:00:00Z to 07:00:00Z: 3 came, 2 left"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "counts",
+  "args": {
+   "kind": "all",
+   "zone": "scale",
+   "min_s": 90,
+   "bucket": "day"
+  },
+  "expect": [
+   "weighbridge, vehicles and people, 2026-12-03 05:00:09Z to 07:00:00Z: 4 came, 3 left, stay 7 min 9 s on average, 12 min at most",
+   "  types: 3 semi-trailers, 1 wheel loader",
+   "  loads: 3 loaded, 1 not visible"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "counts",
+  "args": {
+   "min_s": 600.5
+  },
+  "expect": [
+   "weighbridge, vehicles, 2026-12-03 05:00:09Z to 07:00:00Z: 3 came, 3 left, stay 25 min 35 s on average, 54 min 5 s at most",
+   "  types: 1 car, 1 straight truck, 1 wheel loader",
+   "  loads: 1 not visible, 1 loaded",
+   "  2026-12-03 05:00:09Z to 06:00:00Z: 1 came, 0 left",
+   "  2026-12-03 06:00:00Z to 07:00:00Z: 2 came, 3 left"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "events",
+  "args": {},
+  "expect": [
+   "2026-12-03 05:00:09Z stream cam-c started",
+   "2026-12-03 05:20:00Z weighbridge: cameras aligned",
+   "2026-12-03 05:31:20Z weighbridge-V000017 arrived",
+   "2026-12-03 05:31:22Z weighbridge-V000017 is a semi-trailer",
+   "2026-12-03 05:31:24Z weighbridge-V000017: load 50-75 % full (86 % sure)",
+   "2026-12-03 05:31:35Z weighbridge-V000017 entered Scale",
+   "2026-12-03 05:31:40Z weighbridge-V000017 stopped on Scale",
+   "2026-12-03 05:33:38Z weighbridge-V000017 moved off from Scale after 1 min 58 s",
+   "2026-12-03 05:33:45Z weighbridge-V000017 left Scale after 2 min 10 s",
+   "2026-12-03 05:33:50Z weighbridge-V000017 crossed Barrier (left to right)",
+   "2026-12-03 05:33:51Z weighbridge-V000017 crossed the line of cam-b (right to left)",
+   "2026-12-03 05:34:02Z weighbridge-V000017 was unloaded here",
+   "2026-12-03 05:34:02Z weighbridge-V000017 left after 2 min 42 s",
+   "2026-12-03 05:58:20Z weighbridge-V000019 carries 14 block trays",
+   "2026-12-03 06:00:40Z weighbridge-V000019 was loaded here",
+   "2026-12-03 06:05:00Z weighbridge-V000021 first seen, already inside",
+   "2026-12-03 06:15:00Z weighbridge-V000022 is reversing",
+   "2026-12-03 06:20:29Z stream cam-c stopped (no picture for 10 s)",
+   "2026-12-03 06:22:00Z weighbridge-V000022 lost from view after 12 min",
+   "2026-12-03 06:28:00Z weighbridge: cameras only roughly aligned"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "events",
+  "args": {
+   "limit": 2
+  },
+  "expect": [
+   "2026-12-03 06:22:00Z weighbridge-V000022 lost from view after 12 min",
+   "2026-12-03 06:28:00Z weighbridge: cameras only roughly aligned"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "events",
+  "args": {
+   "last": "1h"
+  },
+  "expect": [
+   "2026-12-03 06:00:40Z weighbridge-V000019 was loaded here",
+   "2026-12-03 06:05:00Z weighbridge-V000021 first seen, already inside",
+   "2026-12-03 06:15:00Z weighbridge-V000022 is reversing",
+   "2026-12-03 06:20:29Z stream cam-c stopped (no picture for 10 s)",
+   "2026-12-03 06:22:00Z weighbridge-V000022 lost from view after 12 min",
+   "2026-12-03 06:28:00Z weighbridge: cameras only roughly aligned"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "events",
+  "args": {
+   "kind": "crossed"
+  },
+  "expect": [
+   "2026-12-03 05:33:50Z weighbridge-V000017 crossed Barrier (left to right)",
+   "2026-12-03 05:33:51Z weighbridge-V000017 crossed the line of cam-b (right to left)"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "events",
+  "args": {
+   "visit": "weighbridge-V000017",
+   "limit": 3
+  },
+  "expect": [
+   "2026-12-03 05:33:51Z weighbridge-V000017 crossed the line of cam-b (right to left)",
+   "2026-12-03 05:34:02Z weighbridge-V000017 was unloaded here",
+   "2026-12-03 05:34:02Z weighbridge-V000017 left after 2 min 42 s"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "events",
+  "args": {
+   "since": "2026-12-03T06:00:00Z",
+   "until": "2026-12-03T06:21:00Z"
+  },
+  "expect": [
+   "2026-12-03 06:00:40Z weighbridge-V000019 was loaded here",
+   "2026-12-03 06:05:00Z weighbridge-V000021 first seen, already inside",
+   "2026-12-03 06:15:00Z weighbridge-V000022 is reversing",
+   "2026-12-03 06:20:29Z stream cam-c stopped (no picture for 10 s)"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "events",
+  "args": {
+   "since": "2026-12-03T05:34:02.050Z",
+   "until": "2026-12-03T06:22:00Z"
+  },
+  "expect": [
+   "2026-12-03 05:34:02Z weighbridge-V000017 was unloaded here",
+   "2026-12-03 05:34:02Z weighbridge-V000017 left after 2 min 42 s",
+   "2026-12-03 05:58:20Z weighbridge-V000019 carries 14 block trays",
+   "2026-12-03 06:00:40Z weighbridge-V000019 was loaded here",
+   "2026-12-03 06:05:00Z weighbridge-V000021 first seen, already inside",
+   "2026-12-03 06:15:00Z weighbridge-V000022 is reversing",
+   "2026-12-03 06:20:29Z stream cam-c stopped (no picture for 10 s)",
+   "2026-12-03 06:22:00Z weighbridge-V000022 lost from view after 12 min"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "events",
+  "args": {
+   "until": "2026-12-03T06:21:59.999Z",
+   "limit": 1
+  },
+  "expect": [
+   "2026-12-03 06:20:29Z stream cam-c stopped (no picture for 10 s)"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "places",
+  "args": {},
+  "expect": [
+   "weighbridge"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "streams",
+  "args": {},
+  "expect": [
+   "cam-a",
+   "cam-b",
+   "cam-c"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "follow",
+  "args": {},
+  "expect": [
+   "weighbridge-V000017",
+   "weighbridge-V000018",
+   "weighbridge-V000019",
+   "weighbridge-V000020",
+   "weighbridge-V000022",
+   "weighbridge-V000023",
+   "weighbridge-V000025",
+   "weighbridge-V000026",
+   "weighbridge-V000021"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "follow",
+  "args": {
+   "kind": "all"
+  },
+  "expect": [
+   "weighbridge-V000017",
+   "weighbridge-P000003",
+   "weighbridge-V000018",
+   "weighbridge-V000019",
+   "weighbridge-V000020",
+   "weighbridge-P000004",
+   "weighbridge-V000022",
+   "weighbridge-V000023",
+   "weighbridge-V000025",
+   "weighbridge-V000026",
+   "weighbridge-V000021"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "follow",
+  "args": {
+   "kind": "person"
+  },
+  "expect": [
+   "weighbridge-P000003",
+   "weighbridge-P000004"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "follow",
+  "args": {
+   "since": "2026-12-03T06:00:00Z"
+  },
+  "expect": [
+   "weighbridge-V000019",
+   "weighbridge-V000020",
+   "weighbridge-V000022",
+   "weighbridge-V000023",
+   "weighbridge-V000025",
+   "weighbridge-V000026",
+   "weighbridge-V000021"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "follow",
+  "args": {
+   "since": "-1h",
+   "kind": "all"
+  },
+  "expect": [
+   "weighbridge-V000019",
+   "weighbridge-V000020",
+   "weighbridge-P000004",
+   "weighbridge-V000022",
+   "weighbridge-V000023",
+   "weighbridge-V000025",
+   "weighbridge-V000026",
+   "weighbridge-V000021"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "follow",
+  "args": {
+   "zone": "scale"
+  },
+  "expect": [
+   "weighbridge-V000017",
+   "weighbridge-V000018",
+   "weighbridge-V000020",
+   "weighbridge-V000022"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "follow",
+  "args": {
+   "zone": "scale",
+   "kind": "all",
+   "since": "2026-12-03T06:00:00Z"
+  },
+  "expect": [
+   "weighbridge-V000020",
+   "weighbridge-V000022"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "at",
+  "args": {
+   "time": "2026-12-03T05:33:00Z",
+   "kind": "all"
+  },
+  "expect": [
+   "weighbridge, 2026-12-03 05:33:00Z, from history: 1 vehicle, 1 person",
+   "  person weighbridge-P000003, seen by cam-a and cam-b",
+   "  semi-trailer weighbridge-V000017, standing for 1 min 20 s, on Scale, 50-75 % full, seen by cam-a and cam-b"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "at",
+  "args": {
+   "time": "2026-12-03T05:33:20.500Z",
+   "kind": "all"
+  },
+  "expect": [
+   "weighbridge, 2026-12-03 05:33:20Z, from history: 1 vehicle, 1 person",
+   "  person weighbridge-P000003, standing for 11 s, on Scale, seen by cam-a and cam-b",
+   "  semi-trailer weighbridge-V000017, standing for 1 min 40 s, on Scale, 50-75 % full, seen by cam-a and cam-b"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "at",
+  "args": {
+   "time": "-10m",
+   "kind": "all"
+  },
+  "expect": [
+   "weighbridge, 2026-12-03 06:50:00Z, from history: 1 vehicle",
+   "  car weighbridge-V000021, seen by cam-a and cam-c"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "at",
+  "args": {
+   "time": "-10m5.5s",
+   "kind": "all"
+  },
+  "expect": {
+   "error": "invalid_param",
+   "text": "invalid_param: not a time: '-10m5.5s' (field at)"
+  }
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "at",
+  "args": {
+   "time": "2026-12-03T06:57:01Z",
+   "kind": "all"
+  },
+  "expect": [
+   "weighbridge, 2026-12-03 06:57:01Z, from history: 1 vehicle",
+   "  semi-trailer weighbridge-V000027, standing for 4 min 39 s, on Scale, 25-50 % full, about 12 block trays, seen by cam-a and cam-b",
+   "  cameras only roughly aligned"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "at",
+  "args": {
+   "time": "2026-12-03T07:00:05Z",
+   "kind": "all"
+  },
+  "expect": [
+   "weighbridge, 2026-12-03 07:00:05Z, from history: 1 vehicle, 1 person",
+   "  person weighbridge-P000005, standing for 55 s, last seen 06:59:55Z",
+   "  semi-trailer weighbridge-V000027, standing for 7 min 43 s, on Scale, 25-50 % full, about 12 block trays, last seen 07:00:00Z"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "at",
+  "args": {
+   "time": "2026-12-03T07:00:05.001Z",
+   "kind": "all"
+  },
+  "expect": {
+   "error": "no_data",
+   "text": "HTTP 404 no_data: place 'weighbridge' has data from 2026-12-03T05:00:09.000Z to 2026-12-03T07:00:00.000Z"
+  }
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "at",
+  "args": {
+   "time": "2020-01-01",
+   "kind": "all"
+  },
+  "expect": {
+   "error": "no_data",
+   "text": "HTTP 404 no_data: place 'weighbridge' has data from 2026-12-03T05:00:09.000Z to 2026-12-03T07:00:00.000Z"
+  }
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "at",
+  "args": {
+   "time": "soon",
+   "kind": "all"
+  },
+  "expect": {
+   "error": "invalid_param",
+   "text": "invalid_param: not a time: 'soon' (field at)"
+  }
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "at",
+  "args": {
+   "time": "2026-12-03T05:33:00Z",
+   "kind": "person"
+  },
+  "expect": [
+   "weighbridge, 2026-12-03 05:33:00Z, from history: 1 person",
+   "  person weighbridge-P000003, seen by cam-a and cam-b"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "unit": false,
+  "place": "weighbridge",
+  "call": "now",
+  "args": {},
+  "expect": [
+   "weighbridge, 2026-12-03 07:00:00Z, from history: 1 vehicle, 1 person",
+   "  semi-trailer weighbridge-V000027, standing for 7 min 38 s, on Scale, 25-50 % full, about 12 block trays, seen by cam-a and cam-b",
+   "  person weighbridge-P000005, standing for 50 s, seen by cam-b"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "place": "weighbridge",
+  "call": "alignment",
+  "args": {},
+  "expect": [
+   "weighbridge: 3 cameras, aligned, measured against cam-a",
+   "  cam-b: aligned, typically 0.60 m apart (1.30 m before), 9 in 10 under 1.40 m, clock -0.14 s, 9 shared objects in 5 min 10 s",
+   "  cam-c: still learning, typically 2.35 m apart, clock difference not measurable, 1 shared object in 8 s"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "visits",
+  "args": {},
+  "expect": [
+   "weighbridge-V000018",
+   "weighbridge-V000021",
+   "weighbridge-V000022"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "visits",
+  "args": {
+   "kind": "person"
+  },
+  "expect": [
+   "weighbridge-P000004"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "visits",
+  "args": {
+   "kind": "all"
+  },
+  "expect": [
+   "weighbridge-V000018",
+   "weighbridge-V000021",
+   "weighbridge-V000022",
+   "weighbridge-P000004"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "visits",
+  "args": {
+   "limit": 3
+  },
+  "expect": [
+   "weighbridge-V000018",
+   "weighbridge-V000021",
+   "weighbridge-V000022"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "visits",
+  "args": {
+   "kind": "all",
+   "limit": 100
+  },
+  "expect": [
+   "weighbridge-V000018",
+   "weighbridge-V000021",
+   "weighbridge-V000022",
+   "weighbridge-P000004"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "visits",
+  "args": {
+   "last": "1h"
+  },
+  "expect": [
+   "weighbridge-V000021",
+   "weighbridge-V000022"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "visits",
+  "args": {
+   "last": "90m",
+   "limit": 2
+  },
+  "expect": [
+   "weighbridge-V000021",
+   "weighbridge-V000022"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "visits",
+  "args": {
+   "day": "2026-12-03"
+  },
+  "expect": [
+   "weighbridge-V000018",
+   "weighbridge-V000021",
+   "weighbridge-V000022"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "visits",
+  "args": {
+   "day": "2026-10-27"
+  },
+  "expect": []
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "visits",
+  "args": {
+   "since": "2026-12-03T06:00:00Z"
+  },
+  "expect": [
+   "weighbridge-V000021",
+   "weighbridge-V000022"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "visits",
+  "args": {
+   "since": "-30m",
+   "until": "-10m"
+  },
+  "expect": [
+   "weighbridge-V000021"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "visits",
+  "args": {
+   "until": "2026-12-03T05:45:00+00:00"
+  },
+  "expect": [
+   "weighbridge-V000018"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "visits",
+  "args": {
+   "type": "semi_trailer"
+  },
+  "expect": [
+   "weighbridge-V000018"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "visits",
+  "args": {
+   "load": "loaded"
+  },
+  "expect": [
+   "weighbridge-V000018"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "visits",
+  "args": {
+   "load": "covered",
+   "kind": "all"
+  },
+  "expect": []
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "visits",
+  "args": {
+   "state": "open"
+  },
+  "expect": []
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "visits",
+  "args": {
+   "state": "closed",
+   "kind": "all"
+  },
+  "expect": [
+   "weighbridge-V000018",
+   "weighbridge-V000021",
+   "weighbridge-V000022",
+   "weighbridge-P000004"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "visits",
+  "args": {
+   "state": "merged"
+  },
+  "expect": [
+   "weighbridge-V000024"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "visits",
+  "args": {
+   "complete": true
+  },
+  "expect": [
+   "weighbridge-V000018"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "visits",
+  "args": {
+   "complete": false,
+   "kind": "all"
+  },
+  "expect": [
+   "weighbridge-V000021",
+   "weighbridge-V000022",
+   "weighbridge-P000004"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "visits",
+  "args": {
+   "min_s": 600
+  },
+  "expect": [
+   "weighbridge-V000021",
+   "weighbridge-V000022"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "visits",
+  "args": {
+   "stream": "cam-b",
+   "min_s": 60.5
+  },
+  "expect": [
+   "weighbridge-V000017",
+   "weighbridge-V000018",
+   "weighbridge-V000019",
+   "weighbridge-V000022",
+   "weighbridge-V000025",
+   "weighbridge-V000027"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "visits",
+  "args": {
+   "type": "none"
+  },
+  "expect": []
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "visits",
+  "args": {
+   "load": "none"
+  },
+  "expect": []
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "visits",
+  "args": {
+   "zone": "scale"
+  },
+  "expect": [
+   "weighbridge-V000018",
+   "weighbridge-V000022"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "visits",
+  "args": {
+   "zone": "scale",
+   "kind": "all",
+   "min_s": 90
+  },
+  "expect": [
+   "weighbridge-V000018",
+   "weighbridge-V000022"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "visits",
+  "args": {
+   "zone": "scale",
+   "load": "loaded",
+   "limit": 2
+  },
+  "expect": [
+   "weighbridge-V000018"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "visits",
+  "args": {
+   "until": "2026-12-03T05:40:10.200Z"
+  },
+  "expect": [
+   "weighbridge-V000018"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "visits",
+  "args": {
+   "until": "2026-12-03T05:40:10.199Z"
+  },
+  "expect": []
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "visits",
+  "args": {
+   "since": "2026-12-03T06:03:12Z"
+  },
+  "expect": [
+   "weighbridge-V000021",
+   "weighbridge-V000022"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "visits",
+  "args": {
+   "since": "2026-12-03T06:03:12.001Z"
+  },
+  "expect": [
+   "weighbridge-V000021",
+   "weighbridge-V000022"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "visits",
+  "args": {
+   "since": "2026-12-03T07:00:00Z",
+   "kind": "all"
+  },
+  "expect": []
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "visits",
+  "args": {
+   "since": "2026-12-03T07:00:00.001Z",
+   "kind": "all"
+  },
+  "expect": []
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "visits",
+  "args": {
+   "day": "2026-12-20"
+  },
+  "expect": []
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "counts",
+  "args": {},
+  "expect": [
+   "weighbridge, vehicles, 2026-12-03 05:00:09Z to 06:59:05Z: 3 came, 3 left, stay 24 min 17 s on average, 54 min 5 s at most",
+   "  types: 1 car, 1 semi-trailer, 1 wheel loader",
+   "  loads: 1 not visible, 1 loaded",
+   "  2026-12-03 05:00:09Z to 06:00:00Z: 1 came, 1 left",
+   "  2026-12-03 06:00:00Z to 06:59:05Z: 2 came, 2 left"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "counts",
+  "args": {
+   "kind": "all",
+   "bucket": "day"
+  },
+  "expect": [
+   "weighbridge, vehicles and people, 2026-12-03 05:00:09Z to 06:59:05Z: 4 came, 4 left, stay 18 min 15 s on average, 54 min 5 s at most",
+   "  types: 1 car, 1 person, 1 semi-trailer, 1 wheel loader",
+   "  loads: 1 not visible, 1 loaded"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "counts",
+  "args": {
+   "kind": "person"
+  },
+  "expect": [
+   "weighbridge, people, 2026-12-03 05:00:09Z to 06:59:05Z: 1 came, 1 left, stay 9 s on average, 9 s at most",
+   "  types: 1 person",
+   "  2026-12-03 06:00:00Z to 06:59:05Z: 1 came, 1 left"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "counts",
+  "args": {
+   "since": "2026-12-03T05:00:00Z",
+   "until": "2026-12-03T06:00:00Z"
+  },
+  "expect": [
+   "weighbridge, vehicles, 2026-12-03 05:00:00Z to 06:00:00Z: 1 came, 1 left, stay 6 min 45 s on average, 6 min 45 s at most",
+   "  types: 1 semi-trailer",
+   "  loads: 1 loaded"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "counts",
+  "args": {
+   "last": "2h"
+  },
+  "expect": [
+   "weighbridge, vehicles, 2026-12-03 04:59:05Z to 06:59:05Z: 3 came, 3 left, stay 24 min 17 s on average, 54 min 5 s at most",
+   "  types: 1 car, 1 semi-trailer, 1 wheel loader",
+   "  loads: 1 not visible, 1 loaded",
+   "  2026-12-03 05:00:00Z to 06:00:00Z: 1 came, 1 left",
+   "  2026-12-03 06:00:00Z to 06:59:05Z: 2 came, 2 left"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "counts",
+  "args": {
+   "day": "2026-12-03",
+   "bucket": "day"
+  },
+  "expect": [
+   "weighbridge, vehicles, 2026-12-03 00:00:00Z to 2026-12-04 00:00:00Z: 3 came, 3 left, stay 24 min 17 s on average, 54 min 5 s at most",
+   "  types: 1 car, 1 semi-trailer, 1 wheel loader",
+   "  loads: 1 not visible, 1 loaded"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "counts",
+  "args": {
+   "zone": "scale"
+  },
+  "expect": [
+   "weighbridge, vehicles, 2026-12-03 05:00:09Z to 06:59:05Z: 2 came, 2 left, stay 9 min 23 s on average, 12 min at most",
+   "  types: 1 semi-trailer, 1 wheel loader",
+   "  loads: 1 not visible, 1 loaded",
+   "  2026-12-03 05:00:09Z to 06:00:00Z: 1 came, 1 left",
+   "  2026-12-03 06:00:00Z to 06:59:05Z: 1 came, 1 left"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "counts",
+  "args": {
+   "kind": "all",
+   "zone": "scale",
+   "min_s": 90,
+   "bucket": "day"
+  },
+  "expect": [
+   "weighbridge, vehicles and people, 2026-12-03 05:00:09Z to 06:59:05Z: 2 came, 2 left, stay 9 min 23 s on average, 12 min at most",
+   "  types: 1 semi-trailer, 1 wheel loader",
+   "  loads: 1 not visible, 1 loaded"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "counts",
+  "args": {
+   "min_s": 600.5
+  },
+  "expect": [
+   "weighbridge, vehicles, 2026-12-03 05:00:09Z to 06:59:05Z: 2 came, 2 left, stay 33 min 3 s on average, 54 min 5 s at most",
+   "  types: 1 car, 1 wheel loader",
+   "  loads: 1 not visible",
+   "  2026-12-03 06:00:00Z to 06:59:05Z: 2 came, 2 left"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "events",
+  "args": {},
+  "expect": [
+   "2026-12-03 05:00:09Z stream cam-c started",
+   "2026-12-03 06:20:29Z stream cam-c stopped (no picture for 10 s)",
+   "2026-12-03 06:22:00Z weighbridge-V000022 lost from view after 12 min"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "events",
+  "args": {
+   "limit": 2
+  },
+  "expect": [
+   "2026-12-03 06:20:29Z stream cam-c stopped (no picture for 10 s)",
+   "2026-12-03 06:22:00Z weighbridge-V000022 lost from view after 12 min"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "events",
+  "args": {
+   "last": "1h"
+  },
+  "expect": [
+   "2026-12-03 06:20:29Z stream cam-c stopped (no picture for 10 s)",
+   "2026-12-03 06:22:00Z weighbridge-V000022 lost from view after 12 min"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "events",
+  "args": {
+   "kind": "crossed"
+  },
+  "expect": [
+   "nothing"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "events",
+  "args": {
+   "visit": "weighbridge-V000017",
+   "limit": 3
+  },
+  "expect": [
+   "nothing"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "events",
+  "args": {
+   "since": "2026-12-03T06:00:00Z",
+   "until": "2026-12-03T06:21:00Z"
+  },
+  "expect": [
+   "2026-12-03 06:20:29Z stream cam-c stopped (no picture for 10 s)"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "events",
+  "args": {
+   "since": "2026-12-03T05:34:02.050Z",
+   "until": "2026-12-03T06:22:00Z"
+  },
+  "expect": [
+   "2026-12-03 06:20:29Z stream cam-c stopped (no picture for 10 s)",
+   "2026-12-03 06:22:00Z weighbridge-V000022 lost from view after 12 min"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "events",
+  "args": {
+   "until": "2026-12-03T06:21:59.999Z",
+   "limit": 1
+  },
+  "expect": [
+   "2026-12-03 06:20:29Z stream cam-c stopped (no picture for 10 s)"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "places",
+  "args": {},
+  "expect": [
+   "weighbridge"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "streams",
+  "args": {},
+  "expect": [
+   "cam-c"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "follow",
+  "args": {},
+  "expect": [
+   "weighbridge-V000018",
+   "weighbridge-V000022",
+   "weighbridge-V000021"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "follow",
+  "args": {
+   "kind": "all"
+  },
+  "expect": [
+   "weighbridge-V000018",
+   "weighbridge-P000004",
+   "weighbridge-V000022",
+   "weighbridge-V000021"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "follow",
+  "args": {
+   "kind": "person"
+  },
+  "expect": [
+   "weighbridge-P000004"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "follow",
+  "args": {
+   "since": "2026-12-03T06:00:00Z"
+  },
+  "expect": [
+   "weighbridge-V000022",
+   "weighbridge-V000021"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "follow",
+  "args": {
+   "since": "-1h",
+   "kind": "all"
+  },
+  "expect": [
+   "weighbridge-P000004",
+   "weighbridge-V000022",
+   "weighbridge-V000021"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "follow",
+  "args": {
+   "zone": "scale"
+  },
+  "expect": [
+   "weighbridge-V000018",
+   "weighbridge-V000022"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "follow",
+  "args": {
+   "zone": "scale",
+   "kind": "all",
+   "since": "2026-12-03T06:00:00Z"
+  },
+  "expect": [
+   "weighbridge-V000022"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "at",
+  "args": {
+   "time": "2026-12-03T05:33:00Z",
+   "kind": "all"
+  },
+  "expect": [
+   "weighbridge, 2026-12-03 05:33:00Z, from history: nothing there"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "at",
+  "args": {
+   "time": "2026-12-03T05:33:20.500Z",
+   "kind": "all"
+  },
+  "expect": [
+   "weighbridge, 2026-12-03 05:33:20Z, from history: nothing there"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "at",
+  "args": {
+   "time": "-10m",
+   "kind": "all"
+  },
+  "expect": [
+   "weighbridge, 2026-12-03 06:50:00Z, from history: 1 vehicle",
+   "  car weighbridge-V000021, seen by cam-a and cam-c"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "at",
+  "args": {
+   "time": "-10m5.5s",
+   "kind": "all"
+  },
+  "expect": {
+   "error": "invalid_param",
+   "text": "invalid_param: not a time: '-10m5.5s' (field at)"
+  }
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "at",
+  "args": {
+   "time": "2026-12-03T06:57:01Z",
+   "kind": "all"
+  },
+  "expect": [
+   "weighbridge, 2026-12-03 06:57:01Z, from history: nothing there",
+   "  cameras only roughly aligned"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "at",
+  "args": {
+   "time": "2026-12-03T07:00:05Z",
+   "kind": "all"
+  },
+  "expect": [
+   "weighbridge, 2026-12-03 07:00:05Z, from history: nothing there"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "at",
+  "args": {
+   "time": "2026-12-03T07:00:05.001Z",
+   "kind": "all"
+  },
+  "expect": {
+   "error": "no_data",
+   "text": "HTTP 404 no_data: place 'weighbridge' has data from 2026-12-03T05:00:09.000Z to 2026-12-03T07:00:00.000Z"
+  }
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "at",
+  "args": {
+   "time": "2020-01-01",
+   "kind": "all"
+  },
+  "expect": {
+   "error": "no_data",
+   "text": "HTTP 404 no_data: place 'weighbridge' has data from 2026-12-03T05:00:09.000Z to 2026-12-03T07:00:00.000Z"
+  }
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "at",
+  "args": {
+   "time": "soon",
+   "kind": "all"
+  },
+  "expect": {
+   "error": "invalid_param",
+   "text": "invalid_param: not a time: 'soon' (field at)"
+  }
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "at",
+  "args": {
+   "time": "2026-12-03T05:33:00Z",
+   "kind": "person"
+  },
+  "expect": [
+   "weighbridge, 2026-12-03 05:33:00Z, from history: nothing there"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "unit": false,
+  "stream": "cam-c",
+  "call": "now",
+  "args": {},
+  "expect": [
+   "weighbridge, 2026-12-03 07:00:00Z, from history: nothing there"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "stream": "cam-c",
+  "call": "alignment",
+  "args": {},
+  "expect": [
+   "weighbridge: 3 cameras, aligned, measured against cam-a",
+   "  cam-b: aligned, typically 0.60 m apart (1.30 m before), 9 in 10 under 1.40 m, clock -0.14 s, 9 shared objects in 5 min 10 s",
+   "  cam-c: still learning, typically 2.35 m apart, clock difference not measurable, 1 shared object in 8 s"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "visits",
+  "args": {
+   "kind": "boat"
+  },
+  "expect": {
+   "error": "invalid_param",
+   "text": "invalid_param: kind is vehicle, person or all, not 'boat' (field kind)"
+  }
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "visits",
+  "args": {
+   "limit": 0
+  },
+  "expect": {
+   "error": "invalid_param",
+   "text": "invalid_param: limit is a whole number, 1 or more, not 0 (field limit)"
+  }
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "visits",
+  "args": {
+   "last": "2w"
+  },
+  "expect": {
+   "error": "invalid_param",
+   "text": "invalid_param: last is a number and s, m, h or d, as in '2h', not '2w' (field last)"
+  }
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "visits",
+  "args": {
+   "last": "1h",
+   "day": "2026-12-03"
+  },
+  "expect": {
+   "error": "invalid_param",
+   "text": "invalid_param: give since and until, or last, or day, not several of them (field last)"
+  }
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "visits",
+  "args": {
+   "day": "2026-13-01"
+  },
+  "expect": {
+   "error": "invalid_param",
+   "text": "invalid_param: day is a date, as in '2026-11-06', not '2026-13-01' (field day)"
+  }
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "visits",
+  "args": {
+   "since": "soon"
+  },
+  "expect": {
+   "error": "invalid_param",
+   "text": "invalid_param: not a time: 'soon' (field from)"
+  }
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "visits",
+  "args": {
+   "since": "2026-12-03",
+   "until": "2026-10-27"
+  },
+  "expect": {
+   "error": "invalid_param",
+   "text": "invalid_param: from (2026-12-03T00:00:00.000Z) is after to (2026-10-28T00:00:00.000Z) (field from)"
+  }
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "visits",
+  "args": {
+   "kind": "it's"
+  },
+  "expect": {
+   "error": "invalid_param",
+   "text": "invalid_param: kind is vehicle, person or all, not 'it's' (field kind)"
+  }
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "visits",
+  "args": {
+   "last": "it's"
+  },
+  "expect": {
+   "error": "invalid_param",
+   "text": "invalid_param: last is a number and s, m, h or d, as in '2h', not 'it's' (field last)"
+  }
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "visits",
+  "args": {
+   "day": "2026-\n12"
+  },
+  "expect": {
+   "error": "invalid_param",
+   "text": "invalid_param: day is a date, as in '2026-11-06', not '2026-\n12' (field day)"
+  }
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "visits",
+  "args": {
+   "since": "it's \"soon\""
+  },
+  "expect": {
+   "error": "invalid_param",
+   "text": "invalid_param: not a time: 'it's \"soon\"' (field from)"
+  }
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "visits",
+  "args": {
+   "until": "\\ü"
+  },
+  "expect": {
+   "error": "invalid_param",
+   "text": "invalid_param: not a time: '\\ü' (field to)"
+  }
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "unit": false,
+  "call": "visits",
+  "args": {
+   "place": "it's"
+  },
+  "expect": {
+   "error": "invalid_param",
+   "text": "invalid_param: place is weighbridge, loading-yard, north-gate, not 'it's' (field place)"
+  }
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "unit": false,
+  "call": "visits",
+  "args": {
+   "stream": "\"x\""
+  },
+  "expect": {
+   "error": "invalid_param",
+   "text": "invalid_param: stream is cam-a, cam-b, cam-c, yard-a, gate-a, gate-b, not '\"x\"' (field stream)"
+  }
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "unit": false,
+  "call": "visits",
+  "args": {
+   "zone": "nowhere"
+  },
+  "expect": []
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "unit": false,
+  "call": "counts",
+  "args": {
+   "zone": "nowhere"
+  },
+  "expect": [
+   "all places, vehicles, 2026-10-27 08:15:00Z to 2026-12-03 07:00:00Z: 0 came, 0 left"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "counts",
+  "args": {
+   "since": "2020-01-01"
+  },
+  "expect": {
+   "error": "invalid_param",
+   "text": "invalid_param: more than 1000 buckets: ask for a shorter time (field bucket)"
+  }
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "counts",
+  "args": {
+   "bucket": "week"
+  },
+  "expect": {
+   "error": "invalid_param",
+   "text": "invalid_param: bucket is hour or day, not 'week' (field bucket)"
+  }
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "visit",
+  "args": {
+   "id": "weighbridge-V000017"
+  },
+  "expect": [
+   "semi-trailer weighbridge-V000017, 2026-12-03 05:31:20Z to 05:34:02Z (2 min 42 s), complete",
+   "  looks: white cab, silver body, 2 trailers",
+   "  load: 50-75 % full when it came, empty when it left (unloaded here, 81 % sure)",
+   "  stopped 1 min 58 s on Scale, whole vehicle on it",
+   "  on Queue for 7 s, no stop there",
+   "  crossed Barrier at 05:33:50Z (left to right)",
+   "  seen by 2 cameras: cam-a, cam-b"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "visit",
+  "args": {
+   "id": "weighbridge-V999999"
+  },
+  "expect": {
+   "error": "not_found",
+   "text": "HTTP 404 not_found: no visit 'weighbridge-V999999' (field visit)"
+  }
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "unit": false,
+  "call": "picture",
+  "args": {
+   "stream": "cam-a"
+  },
+  "expect": {
+   "error": "no_data",
+   "text": "no_data: a recording holds no pictures"
+  }
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "at",
+  "args": {
+   "time": "2026-12-03T05:33:00Z",
+   "place": "nowhere"
+  },
+  "expect": {
+   "error": "not_found",
+   "text": "HTTP 404 not_found: no place 'nowhere' (field place)"
+  }
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "call": "alignment",
+  "args": {
+   "place": "nowhere"
+  },
+  "expect": {
+   "error": "not_found",
+   "text": "HTTP 404 not_found: no place 'nowhere' (field place)"
+  }
+ },
+ {
+  "recording": "no-header.ndjson.gz",
+  "unit": false,
+  "call": "places",
+  "args": {},
+  "expect": [
+   "loading-yard",
+   "north-gate",
+   "weighbridge"
+  ]
+ },
+ {
+  "recording": "no-header.ndjson.gz",
+  "unit": false,
+  "call": "streams",
+  "args": {},
+  "expect": [
+   "cam-c",
+   "yard-a",
+   "gate-a",
+   "cam-a",
+   "cam-b"
+  ]
+ },
+ {
+  "recording": "no-header.ndjson.gz",
+  "unit": false,
+  "call": "visits",
+  "args": {},
+  "expect": [
+   "loading-yard-V000001",
+   "loading-yard-V000002",
+   "loading-yard-V000003",
+   "loading-yard-V000004",
+   "north-gate-V000001",
+   "north-gate-V000002",
+   "weighbridge-V000017",
+   "weighbridge-V000018",
+   "weighbridge-V000019",
+   "weighbridge-V000020"
+  ]
+ },
+ {
+  "recording": "no-header.ndjson.gz",
+  "unit": false,
+  "call": "events",
+  "args": {},
+  "expect": [
+   "2026-12-03 05:00:09Z stream cam-c started",
+   "2026-12-03 05:20:00Z weighbridge: cameras aligned",
+   "2026-12-03 05:31:20Z weighbridge-V000017 arrived",
+   "2026-12-03 05:31:22Z weighbridge-V000017 is a semi-trailer",
+   "2026-12-03 05:31:24Z weighbridge-V000017: load 50-75 % full (86 % sure)",
+   "2026-12-03 05:31:35Z weighbridge-V000017 entered scale",
+   "2026-12-03 05:31:40Z weighbridge-V000017 stopped on scale",
+   "2026-12-03 05:33:38Z weighbridge-V000017 moved off from scale after 1 min 58 s",
+   "2026-12-03 05:33:45Z weighbridge-V000017 left scale after 2 min 10 s",
+   "2026-12-03 05:33:50Z weighbridge-V000017 crossed barrier (left to right)",
+   "2026-12-03 05:33:51Z weighbridge-V000017 crossed the line of cam-b (right to left)",
+   "2026-12-03 05:34:02Z weighbridge-V000017 was unloaded here",
+   "2026-12-03 05:34:02Z weighbridge-V000017 left after 2 min 42 s",
+   "2026-12-03 05:58:20Z weighbridge-V000019 carries 14 block trays",
+   "2026-12-03 06:00:40Z weighbridge-V000019 was loaded here"
+  ]
+ },
+ {
+  "recording": "no-header.ndjson.gz",
+  "unit": false,
+  "call": "counts",
+  "args": {},
+  "expect": [
+   "all places, vehicles, 2026-10-27 08:15:00Z to 2026-12-03 06:02:31Z: 10 came, 8 left, stay 24 min 19 s on average, 1 h 30 min at most",
+   "  types: 2 semi-trailers, 1 rail wagon, 1 locomotive, 1 machine, 1 pickup truck, 1 skid-steer, 1 straight truck, 1 tractor, 1 UTV",
+   "  loads: 4 loaded, 1 covered",
+   "  2026-10-27 08:15:00Z to 09:00:00Z: 2 came, 0 left",
+   "  2026-10-27 09:00:00Z to 10:00:00Z: 0 came, 2 left",
+   "  2026-10-27 10:00:00Z to 11:00:00Z: 1 came, 1 left",
+   "  2026-10-27 16:00:00Z to 17:00:00Z: 1 came, 1 left",
+   "  2026-12-03 05:00:00Z to 06:00:00Z: 5 came, 3 left",
+   "  2026-12-03 06:00:00Z to 06:02:31Z: 1 came, 1 left"
+  ]
+ },
+ {
+  "recording": "no-header.ndjson.gz",
+  "unit": false,
+  "call": "at",
+  "args": {
+   "time": "now",
+   "place": "weighbridge"
+  },
+  "expect": [
+   "weighbridge, 2026-12-03 06:02:31Z, from history: 1 vehicle",
+   "  pickup truck weighbridge-V000020, seen by cam-a"
+  ]
+ },
+ {
+  "recording": "no-header.ndjson.gz",
+  "unit": false,
+  "call": "alignment",
+  "args": {
+   "place": "loading-yard"
+  },
+  "expect": {
+   "error": "no_data",
+   "text": "HTTP 404 no_data: place 'loading-yard' has no alignment"
+  }
+ },
+ {
+  "recording": "edges-synthetic.ndjson",
+  "call": "visits",
+  "args": {
+   "until": "2026-12-01",
+   "type": "wheel_loader"
+  },
+  "expect": []
+ },
+ {
+  "recording": "edges-synthetic.ndjson",
+  "call": "events",
+  "args": {
+   "until": "2026-12-01",
+   "kind": "reversing"
+  },
+  "expect": [
+   "2026-12-01 13:00:45Z cam-z is reversing"
+  ]
+ },
+ {
+  "recording": "edges-synthetic.ndjson",
+  "call": "visits",
+  "args": {
+   "until": "2026-12-02T00:00:00Z",
+   "type": "wheel_loader"
+  },
+  "expect": []
+ },
+ {
+  "recording": "edges-synthetic.ndjson",
+  "call": "events",
+  "args": {
+   "until": "2026-12-02T00:00:00Z",
+   "kind": "reversing"
+  },
+  "expect": [
+   "2026-12-01 13:00:45Z cam-z is reversing"
+  ]
+ },
+ {
+  "recording": "edges-synthetic.ndjson",
+  "call": "visits",
+  "args": {
+   "until": "2026-12-02T00:00:00.001Z",
+   "type": "wheel_loader"
+  },
+  "expect": [
+   "e-midnight"
+  ]
+ },
+ {
+  "recording": "edges-synthetic.ndjson",
+  "call": "events",
+  "args": {
+   "until": "2026-12-02T00:00:00.001Z",
+   "kind": "reversing"
+  },
+  "expect": [
+   "2026-12-01 13:00:45Z cam-z is reversing",
+   "2026-12-02 00:00:00Z e-midnight is reversing"
+  ]
+ },
+ {
+  "recording": "edges-synthetic.ndjson",
+  "call": "visits",
+  "args": {
+   "until": "2026-12-02",
+   "type": "wheel_loader"
+  },
+  "expect": [
+   "e-midnight"
+  ]
+ },
+ {
+  "recording": "edges-synthetic.ndjson",
+  "call": "events",
+  "args": {
+   "until": "2026-12-02",
+   "kind": "reversing"
+  },
+  "expect": [
+   "2026-12-01 13:00:45Z cam-z is reversing",
+   "2026-12-02 00:00:00Z e-midnight is reversing"
+  ]
+ },
+ {
+  "recording": "edges-synthetic.ndjson",
+  "call": "visits",
+  "args": {
+   "kind": "all",
+   "last": "1d"
+  },
+  "expect": [
+   "e-V013",
+   "e-bare",
+   "e-odd",
+   "e-open",
+   "e-open-notes",
+   "e-open-told"
+  ]
+ },
+ {
+  "recording": "edges-synthetic.ndjson",
+  "unit": false,
+  "call": "at",
+  "args": {
+   "time": "2026-12-01T14:00:10Z",
+   "place": "bare"
+  },
+  "expect": [
+   "bare, 2026-12-01 14:00:10Z, from history: 2 people"
+  ]
+ },
+ {
+  "recording": "edges-synthetic.ndjson",
+  "place": "bare",
+  "call": "counts",
+  "args": {
+   "bucket": "day"
+  },
+  "expect": [
+   "bare, vehicles, 2026-12-01 12:00:00Z to 14:00:10Z: 2 came, 2 left, stay 1 min 9 s on average, 1 min 44 s at most",
+   "  types: 1 machine, 1 semi-trailer",
+   "  loads: 1 not known"
+  ]
+ },
+ {
+  "recording": "edges-synthetic.ndjson",
+  "call": "visits",
+  "args": {
+   "load": "none",
+   "until": "2026-12-01T13:00:00Z"
+  },
+  "expect": [
+   "e-V000",
+   "e-V007",
+   "e-C000",
+   "e-C001",
+   "e-C002",
+   "e-C003",
+   "e-C004",
+   "e-C005",
+   "e-C006",
+   "e-C007",
+   "e-C008",
+   "e-C009",
+   "e-C010",
+   "e-C011",
+   "e-C012",
+   "e-C013",
+   "e-C014",
+   "e-C015",
+   "e-C016",
+   "e-C017",
+   "e-doubts",
+   "e-notes-0",
+   "e-notes-1",
+   "e-notes-2",
+   "e-notes-3",
+   "e-notes-4",
+   "e-notes-5",
+   "e-notes-6",
+   "e-open",
+   "e-open-notes",
+   "e-open-odd",
+   "e-open-told",
+   "e-overlap",
+   "e-rev",
+   "e-times",
+   "e-told-0",
+   "e-told-1",
+   "e-told-2",
+   "e-told-3",
+   "e-told-4"
+  ]
+ },
+ {
+  "recording": "edges-synthetic.ndjson",
+  "call": "visits",
+  "args": {
+   "load": "none",
+   "type": "semi_trailer",
+   "until": "2026-12-01T13:00:00Z"
+  },
+  "expect": [
+   "e-V000",
+   "e-V007",
+   "e-doubts",
+   "e-notes-0",
+   "e-notes-1",
+   "e-notes-2",
+   "e-notes-3",
+   "e-notes-4",
+   "e-notes-5",
+   "e-notes-6",
+   "e-open",
+   "e-open-notes",
+   "e-open-odd",
+   "e-open-told",
+   "e-overlap",
+   "e-rev",
+   "e-times",
+   "e-told-0",
+   "e-told-1",
+   "e-told-2",
+   "e-told-3",
+   "e-told-4"
+  ]
+ },
+ {
+  "recording": "edges-synthetic.ndjson",
+  "call": "visits",
+  "args": {
+   "load": "none",
+   "type": "none",
+   "until": "2026-12-01T13:00:00Z"
+  },
+  "expect": []
+ },
+ {
+  "recording": "edges-synthetic.ndjson",
+  "call": "visits",
+  "args": {
+   "load": "hidden",
+   "kind": "all",
+   "until": "2026-12-01T13:00:00Z"
+  },
+  "expect": []
+ },
+ {
+  "recording": "busy-synthetic.ndjson.gz",
+  "call": "visits",
+  "args": {
+   "load": "none",
+   "kind": "all",
+   "limit": 12
+  },
+  "expect": [
+   "weighbridge-V000034",
+   "north-gate-V000043",
+   "weighbridge-V000045",
+   "weighbridge-V000056",
+   "weighbridge-V000074",
+   "loading-yard-V000114",
+   "weighbridge-V000116",
+   "loading-yard-V000121",
+   "loading-yard-V000125",
+   "weighbridge-V000127",
+   "loading-yard-V000143",
+   "loading-yard-V000145"
+  ]
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "place": "weighbridge",
+  "call": "now",
+  "args": {},
+  "expect": [
+   "weighbridge, 2026-12-03 06:55:00Z, from history: 2 vehicles",
+   "  car weighbridge-V000021, seen by cam-a and cam-c",
+   "  semi-trailer weighbridge-V000027, standing for 2 min 38 s, on Scale, 25-50 % full, about 12 block trays, seen by cam-a and cam-b"
+  ]
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "place": "weighbridge",
+  "call": "counts",
+  "args": {},
+  "expect": [
+   "weighbridge, vehicles, 2026-12-03 06:20:00Z to 06:55:00Z: 4 came, 4 left, stay 4 min 35 s on average, 12 min at most",
+   "  types: 2 semi-trailers, 1 forklift, 1 not known",
+   "  loads: 1 covered, 1 loaded, 1 not known"
+  ]
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "place": "weighbridge",
+  "call": "visits",
+  "args": {},
+  "expect": [
+   "weighbridge-V000021",
+   "weighbridge-V000022",
+   "weighbridge-V000023",
+   "weighbridge-V000025",
+   "weighbridge-V000026",
+   "weighbridge-V000027"
+  ]
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "place": "weighbridge",
+  "call": "events",
+  "args": {},
+  "expect": [
+   "2026-12-03 06:20:29Z stream cam-c stopped (no picture for 10 s)",
+   "2026-12-03 06:22:00Z weighbridge-V000022 lost from view after 12 min",
+   "2026-12-03 06:28:00Z weighbridge: cameras only roughly aligned"
+  ]
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "place": "weighbridge",
+  "call": "alignment",
+  "args": {},
+  "expect": [
+   "weighbridge: 3 cameras, aligned, measured against cam-a",
+   "  cam-b: aligned, typically 0.60 m apart (1.30 m before), 9 in 10 under 1.40 m, clock -0.14 s, 9 shared objects in 5 min 10 s",
+   "  cam-c: still learning, typically 2.35 m apart, clock difference not measurable, 1 shared object in 8 s"
+  ]
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "place": "weighbridge",
+  "call": "at",
+  "args": {
+   "time": "2026-12-03T06:19:59.999Z"
+  },
+  "expect": {
+   "error": "no_data",
+   "text": "HTTP 404 no_data: place 'weighbridge' has data from 2026-12-03T06:20:00.000Z to 2026-12-03T06:55:00.000Z"
+  }
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "place": "weighbridge",
+  "call": "at",
+  "args": {
+   "time": "2026-12-03T06:20:00Z"
+  },
+  "expect": [
+   "weighbridge, 2026-12-03 06:20:00Z, from history: 2 vehicles",
+   "  car weighbridge-V000021, seen by cam-a and cam-c",
+   "  wheel loader weighbridge-V000022, load not visible, seen by cam-c and cam-b"
+  ]
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "place": "weighbridge",
+  "call": "at",
+  "args": {
+   "time": "2026-12-03T06:30:10Z"
+  },
+  "expect": [
+   "weighbridge, 2026-12-03 06:30:10Z, from history: 2 vehicles",
+   "  car weighbridge-V000021, seen by cam-a and cam-c",
+   "  semi-trailer weighbridge-V000025, seen by cam-a and cam-b",
+   "  cameras only roughly aligned"
+  ]
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "place": "weighbridge",
+  "call": "at",
+  "args": {
+   "time": "now"
+  },
+  "expect": [
+   "weighbridge, 2026-12-03 06:55:00Z, from history: 2 vehicles",
+   "  car weighbridge-V000021, seen by cam-a and cam-c",
+   "  semi-trailer weighbridge-V000027, standing for 2 min 38 s, on Scale, 25-50 % full, about 12 block trays, seen by cam-a and cam-b"
+  ]
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "place": "weighbridge",
+  "call": "at",
+  "args": {
+   "time": "-10m"
+  },
+  "expect": [
+   "weighbridge, 2026-12-03 06:45:00Z, from history: 1 vehicle",
+   "  car weighbridge-V000021, seen by cam-a and cam-c"
+  ]
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "place": "weighbridge",
+  "call": "at",
+  "args": {
+   "time": "2026-12-03T06:55:00Z"
+  },
+  "expect": [
+   "weighbridge, 2026-12-03 06:55:00Z, from history: 2 vehicles",
+   "  car weighbridge-V000021, seen by cam-a and cam-c",
+   "  semi-trailer weighbridge-V000027, standing for 2 min 38 s, on Scale, 25-50 % full, about 12 block trays, seen by cam-a and cam-b"
+  ]
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "place": "weighbridge",
+  "call": "at",
+  "args": {
+   "time": "2026-12-03T06:55:00.001Z"
+  },
+  "expect": {
+   "error": "no_data",
+   "text": "HTTP 404 no_data: place 'weighbridge' has data from 2026-12-03T06:20:00.000Z to 2026-12-03T06:55:00.000Z"
+  }
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "place": "weighbridge",
+  "call": "visits",
+  "args": {
+   "last": "10m"
+  },
+  "expect": [
+   "weighbridge-V000021",
+   "weighbridge-V000027"
+  ]
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "place": "weighbridge",
+  "call": "counts",
+  "args": {
+   "last": "10m"
+  },
+  "expect": [
+   "weighbridge, vehicles, 2026-12-03 06:45:00Z to 06:55:00Z: 1 came, 0 left",
+   "  types: 1 semi-trailer",
+   "  loads: 1 loaded"
+  ]
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "place": "weighbridge",
+  "call": "visits",
+  "args": {
+   "since": "now"
+  },
+  "expect": [
+   "weighbridge-V000021",
+   "weighbridge-V000027"
+  ]
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "place": "weighbridge",
+  "call": "counts",
+  "args": {
+   "since": "now"
+  },
+  "expect": [
+   "weighbridge, vehicles, 2026-12-03 06:55:00Z to 06:55:00Z: 0 came, 0 left"
+  ]
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "place": "weighbridge",
+  "call": "visits",
+  "args": {
+   "since": "2026-12-03T06:55:00.001Z"
+  },
+  "expect": [
+   "weighbridge-V000021"
+  ]
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "place": "weighbridge",
+  "call": "counts",
+  "args": {
+   "since": "2026-12-03T06:55:00.001Z"
+  },
+  "expect": [
+   "weighbridge, vehicles, 2026-12-03 06:55:00Z to 06:55:00Z: 0 came, 0 left"
+  ]
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "place": "north-gate",
+  "call": "now",
+  "args": {},
+  "expect": [
+   "north-gate, 2026-12-03 06:55:00Z, from history: nothing there",
+   "  cameras still learning how they fit together"
+  ]
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "place": "north-gate",
+  "call": "counts",
+  "args": {},
+  "expect": [
+   "north-gate, vehicles, 2026-12-03 06:20:00Z to 06:55:00Z: 0 came, 0 left"
+  ]
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "place": "north-gate",
+  "call": "visits",
+  "args": {},
+  "expect": []
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "place": "north-gate",
+  "call": "events",
+  "args": {},
+  "expect": [
+   "2026-12-03 06:29:00Z north-gate: cameras not aligned"
+  ]
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "place": "north-gate",
+  "call": "alignment",
+  "args": {},
+  "expect": [
+   "north-gate: 2 cameras, still learning how they fit together, measured against gate-a",
+   "  gate-b: still learning (all that two cameras see goes along one line), clock difference not measurable, 4 shared objects in 41 s"
+  ]
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "place": "north-gate",
+  "call": "at",
+  "args": {
+   "time": "2026-12-03T06:19:59.999Z"
+  },
+  "expect": {
+   "error": "no_data",
+   "text": "HTTP 404 no_data: place 'north-gate' has data from 2026-12-03T06:20:00.000Z to 2026-12-03T06:55:00.000Z"
+  }
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "place": "north-gate",
+  "call": "at",
+  "args": {
+   "time": "2026-12-03T06:20:00Z"
+  },
+  "expect": [
+   "north-gate, 2026-12-03 06:20:00Z, from history: nothing there",
+   "  cameras still learning how they fit together"
+  ]
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "place": "north-gate",
+  "call": "at",
+  "args": {
+   "time": "2026-12-03T06:30:10Z"
+  },
+  "expect": [
+   "north-gate, 2026-12-03 06:30:10Z, from history: nothing there",
+   "  cameras still learning how they fit together"
+  ]
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "place": "north-gate",
+  "call": "at",
+  "args": {
+   "time": "now"
+  },
+  "expect": [
+   "north-gate, 2026-12-03 06:55:00Z, from history: nothing there",
+   "  cameras still learning how they fit together"
+  ]
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "place": "north-gate",
+  "call": "at",
+  "args": {
+   "time": "-10m"
+  },
+  "expect": [
+   "north-gate, 2026-12-03 06:45:00Z, from history: nothing there",
+   "  cameras still learning how they fit together"
+  ]
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "place": "north-gate",
+  "call": "at",
+  "args": {
+   "time": "2026-12-03T06:55:00Z"
+  },
+  "expect": [
+   "north-gate, 2026-12-03 06:55:00Z, from history: nothing there",
+   "  cameras still learning how they fit together"
+  ]
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "place": "north-gate",
+  "call": "at",
+  "args": {
+   "time": "2026-12-03T06:55:00.001Z"
+  },
+  "expect": {
+   "error": "no_data",
+   "text": "HTTP 404 no_data: place 'north-gate' has data from 2026-12-03T06:20:00.000Z to 2026-12-03T06:55:00.000Z"
+  }
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "place": "north-gate",
+  "call": "visits",
+  "args": {
+   "last": "10m"
+  },
+  "expect": []
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "place": "north-gate",
+  "call": "counts",
+  "args": {
+   "last": "10m"
+  },
+  "expect": [
+   "north-gate, vehicles, 2026-12-03 06:45:00Z to 06:55:00Z: 0 came, 0 left"
+  ]
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "place": "north-gate",
+  "call": "visits",
+  "args": {
+   "since": "now"
+  },
+  "expect": []
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "place": "north-gate",
+  "call": "counts",
+  "args": {
+   "since": "now"
+  },
+  "expect": [
+   "north-gate, vehicles, 2026-12-03 06:55:00Z to 06:55:00Z: 0 came, 0 left"
+  ]
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "place": "north-gate",
+  "call": "visits",
+  "args": {
+   "since": "2026-12-03T06:55:00.001Z"
+  },
+  "expect": []
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "place": "north-gate",
+  "call": "counts",
+  "args": {
+   "since": "2026-12-03T06:55:00.001Z"
+  },
+  "expect": [
+   "north-gate, vehicles, 2026-12-03 06:55:00Z to 06:55:00Z: 0 came, 0 left"
+  ]
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "place": "loading-yard",
+  "call": "now",
+  "args": {},
+  "expect": {
+   "error": "no_data",
+   "text": "HTTP 404 no_data: place 'loading-yard' has no data"
+  }
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "place": "loading-yard",
+  "call": "counts",
+  "args": {},
+  "expect": {
+   "error": "no_data",
+   "text": "HTTP 404 no_data: place 'loading-yard' has no data"
+  }
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "place": "loading-yard",
+  "call": "visits",
+  "args": {},
+  "expect": []
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "place": "loading-yard",
+  "call": "events",
+  "args": {},
+  "expect": [
+   "nothing"
+  ]
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "place": "loading-yard",
+  "call": "alignment",
+  "args": {},
+  "expect": [
+   "loading-yard: one camera, nothing to align"
+  ]
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "place": "loading-yard",
+  "call": "at",
+  "args": {
+   "time": "2026-12-03T06:19:59.999Z"
+  },
+  "expect": {
+   "error": "no_data",
+   "text": "HTTP 404 no_data: place 'loading-yard' has no data"
+  }
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "place": "loading-yard",
+  "call": "at",
+  "args": {
+   "time": "2026-12-03T06:20:00Z"
+  },
+  "expect": {
+   "error": "no_data",
+   "text": "HTTP 404 no_data: place 'loading-yard' has no data"
+  }
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "place": "loading-yard",
+  "call": "at",
+  "args": {
+   "time": "2026-12-03T06:30:10Z"
+  },
+  "expect": {
+   "error": "no_data",
+   "text": "HTTP 404 no_data: place 'loading-yard' has no data"
+  }
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "place": "loading-yard",
+  "call": "at",
+  "args": {
+   "time": "now"
+  },
+  "expect": {
+   "error": "no_data",
+   "text": "no_data: there is no data yet (field at)"
+  }
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "place": "loading-yard",
+  "call": "at",
+  "args": {
+   "time": "-10m"
+  },
+  "expect": {
+   "error": "no_data",
+   "text": "no_data: there is no data yet (field at)"
+  }
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "place": "loading-yard",
+  "call": "at",
+  "args": {
+   "time": "2026-12-03T06:55:00Z"
+  },
+  "expect": {
+   "error": "no_data",
+   "text": "HTTP 404 no_data: place 'loading-yard' has no data"
+  }
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "place": "loading-yard",
+  "call": "at",
+  "args": {
+   "time": "2026-12-03T06:55:00.001Z"
+  },
+  "expect": {
+   "error": "no_data",
+   "text": "HTTP 404 no_data: place 'loading-yard' has no data"
+  }
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "place": "loading-yard",
+  "call": "visits",
+  "args": {
+   "last": "10m"
+  },
+  "expect": {
+   "error": "no_data",
+   "text": "no_data: there is no data yet (field from)"
+  }
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "place": "loading-yard",
+  "call": "counts",
+  "args": {
+   "last": "10m"
+  },
+  "expect": {
+   "error": "no_data",
+   "text": "no_data: there is no data yet (field from)"
+  }
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "place": "loading-yard",
+  "call": "visits",
+  "args": {
+   "since": "now"
+  },
+  "expect": {
+   "error": "no_data",
+   "text": "no_data: there is no data yet (field from)"
+  }
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "place": "loading-yard",
+  "call": "counts",
+  "args": {
+   "since": "now"
+  },
+  "expect": {
+   "error": "no_data",
+   "text": "no_data: there is no data yet (field from)"
+  }
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "place": "loading-yard",
+  "call": "visits",
+  "args": {
+   "since": "2026-12-03T06:55:00.001Z"
+  },
+  "expect": []
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "place": "loading-yard",
+  "call": "counts",
+  "args": {
+   "since": "2026-12-03T06:55:00.001Z"
+  },
+  "expect": {
+   "error": "no_data",
+   "text": "HTTP 404 no_data: place 'loading-yard' has no data"
+  }
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "stream": "cam-b",
+  "call": "now",
+  "args": {},
+  "expect": [
+   "weighbridge, 2026-12-03 06:55:00Z, from history: 1 vehicle",
+   "  semi-trailer weighbridge-V000027, standing for 2 min 38 s, on Scale, 25-50 % full, about 12 block trays, seen by cam-a and cam-b"
+  ]
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "stream": "cam-b",
+  "call": "counts",
+  "args": {},
+  "expect": [
+   "weighbridge, vehicles, 2026-12-03 06:20:00Z to 06:55:00Z: 4 came, 4 left, stay 4 min 35 s on average, 12 min at most",
+   "  types: 2 semi-trailers, 1 forklift, 1 not known",
+   "  loads: 1 covered, 1 loaded, 1 not known"
+  ]
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "stream": "cam-b",
+  "call": "visits",
+  "args": {},
+  "expect": [
+   "weighbridge-V000022",
+   "weighbridge-V000023",
+   "weighbridge-V000025",
+   "weighbridge-V000026",
+   "weighbridge-V000027"
+  ]
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "stream": "cam-b",
+  "call": "events",
+  "args": {},
+  "expect": [
+   "nothing"
+  ]
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "stream": "cam-b",
+  "call": "alignment",
+  "args": {},
+  "expect": [
+   "weighbridge: 3 cameras, aligned, measured against cam-a",
+   "  cam-b: aligned, typically 0.60 m apart (1.30 m before), 9 in 10 under 1.40 m, clock -0.14 s, 9 shared objects in 5 min 10 s",
+   "  cam-c: still learning, typically 2.35 m apart, clock difference not measurable, 1 shared object in 8 s"
+  ]
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "stream": "cam-b",
+  "call": "at",
+  "args": {
+   "time": "2026-12-03T06:19:59.999Z"
+  },
+  "expect": {
+   "error": "no_data",
+   "text": "HTTP 404 no_data: place 'weighbridge' has data from 2026-12-03T06:20:00.000Z to 2026-12-03T06:55:00.000Z"
+  }
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "stream": "cam-b",
+  "call": "at",
+  "args": {
+   "time": "2026-12-03T06:20:00Z"
+  },
+  "expect": [
+   "weighbridge, 2026-12-03 06:20:00Z, from history: 1 vehicle",
+   "  wheel loader weighbridge-V000022, load not visible, seen by cam-c and cam-b"
+  ]
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "stream": "cam-b",
+  "call": "at",
+  "args": {
+   "time": "2026-12-03T06:30:10Z"
+  },
+  "expect": [
+   "weighbridge, 2026-12-03 06:30:10Z, from history: 1 vehicle",
+   "  semi-trailer weighbridge-V000025, seen by cam-a and cam-b",
+   "  cameras only roughly aligned"
+  ]
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "stream": "cam-b",
+  "call": "at",
+  "args": {
+   "time": "now"
+  },
+  "expect": [
+   "weighbridge, 2026-12-03 06:55:00Z, from history: 1 vehicle",
+   "  semi-trailer weighbridge-V000027, standing for 2 min 38 s, on Scale, 25-50 % full, about 12 block trays, seen by cam-a and cam-b"
+  ]
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "stream": "cam-b",
+  "call": "at",
+  "args": {
+   "time": "-10m"
+  },
+  "expect": [
+   "weighbridge, 2026-12-03 06:45:00Z, from history: nothing there"
+  ]
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "stream": "cam-b",
+  "call": "at",
+  "args": {
+   "time": "2026-12-03T06:55:00Z"
+  },
+  "expect": [
+   "weighbridge, 2026-12-03 06:55:00Z, from history: 1 vehicle",
+   "  semi-trailer weighbridge-V000027, standing for 2 min 38 s, on Scale, 25-50 % full, about 12 block trays, seen by cam-a and cam-b"
+  ]
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "stream": "cam-b",
+  "call": "at",
+  "args": {
+   "time": "2026-12-03T06:55:00.001Z"
+  },
+  "expect": {
+   "error": "no_data",
+   "text": "HTTP 404 no_data: place 'weighbridge' has data from 2026-12-03T06:20:00.000Z to 2026-12-03T06:55:00.000Z"
+  }
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "stream": "cam-b",
+  "call": "visits",
+  "args": {
+   "last": "10m"
+  },
+  "expect": [
+   "weighbridge-V000027"
+  ]
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "stream": "cam-b",
+  "call": "counts",
+  "args": {
+   "last": "10m"
+  },
+  "expect": [
+   "weighbridge, vehicles, 2026-12-03 06:45:00Z to 06:55:00Z: 1 came, 0 left",
+   "  types: 1 semi-trailer",
+   "  loads: 1 loaded"
+  ]
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "stream": "cam-b",
+  "call": "visits",
+  "args": {
+   "since": "now"
+  },
+  "expect": [
+   "weighbridge-V000027"
+  ]
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "stream": "cam-b",
+  "call": "counts",
+  "args": {
+   "since": "now"
+  },
+  "expect": [
+   "weighbridge, vehicles, 2026-12-03 06:55:00Z to 06:55:00Z: 0 came, 0 left"
+  ]
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "stream": "cam-b",
+  "call": "visits",
+  "args": {
+   "since": "2026-12-03T06:55:00.001Z"
+  },
+  "expect": []
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "stream": "cam-b",
+  "call": "counts",
+  "args": {
+   "since": "2026-12-03T06:55:00.001Z"
+  },
+  "expect": [
+   "weighbridge, vehicles, 2026-12-03 06:55:00Z to 06:55:00Z: 0 came, 0 left"
+  ]
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "stream": "gate-b",
+  "call": "now",
+  "args": {},
+  "expect": [
+   "north-gate, 2026-12-03 06:55:00Z, from history: nothing there",
+   "  cameras still learning how they fit together"
+  ]
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "stream": "gate-b",
+  "call": "counts",
+  "args": {},
+  "expect": [
+   "north-gate, vehicles, 2026-12-03 06:20:00Z to 06:55:00Z: 0 came, 0 left"
+  ]
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "stream": "gate-b",
+  "call": "visits",
+  "args": {},
+  "expect": []
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "stream": "gate-b",
+  "call": "events",
+  "args": {},
+  "expect": [
+   "nothing"
+  ]
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "stream": "gate-b",
+  "call": "alignment",
+  "args": {},
+  "expect": [
+   "north-gate: 2 cameras, still learning how they fit together, measured against gate-a",
+   "  gate-b: still learning (all that two cameras see goes along one line), clock difference not measurable, 4 shared objects in 41 s"
+  ]
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "stream": "gate-b",
+  "call": "at",
+  "args": {
+   "time": "2026-12-03T06:19:59.999Z"
+  },
+  "expect": {
+   "error": "no_data",
+   "text": "HTTP 404 no_data: place 'north-gate' has data from 2026-12-03T06:20:00.000Z to 2026-12-03T06:55:00.000Z"
+  }
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "stream": "gate-b",
+  "call": "at",
+  "args": {
+   "time": "2026-12-03T06:20:00Z"
+  },
+  "expect": [
+   "north-gate, 2026-12-03 06:20:00Z, from history: nothing there",
+   "  cameras still learning how they fit together"
+  ]
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "stream": "gate-b",
+  "call": "at",
+  "args": {
+   "time": "2026-12-03T06:30:10Z"
+  },
+  "expect": [
+   "north-gate, 2026-12-03 06:30:10Z, from history: nothing there",
+   "  cameras still learning how they fit together"
+  ]
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "stream": "gate-b",
+  "call": "at",
+  "args": {
+   "time": "now"
+  },
+  "expect": [
+   "north-gate, 2026-12-03 06:55:00Z, from history: nothing there",
+   "  cameras still learning how they fit together"
+  ]
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "stream": "gate-b",
+  "call": "at",
+  "args": {
+   "time": "-10m"
+  },
+  "expect": [
+   "north-gate, 2026-12-03 06:45:00Z, from history: nothing there",
+   "  cameras still learning how they fit together"
+  ]
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "stream": "gate-b",
+  "call": "at",
+  "args": {
+   "time": "2026-12-03T06:55:00Z"
+  },
+  "expect": [
+   "north-gate, 2026-12-03 06:55:00Z, from history: nothing there",
+   "  cameras still learning how they fit together"
+  ]
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "stream": "gate-b",
+  "call": "at",
+  "args": {
+   "time": "2026-12-03T06:55:00.001Z"
+  },
+  "expect": {
+   "error": "no_data",
+   "text": "HTTP 404 no_data: place 'north-gate' has data from 2026-12-03T06:20:00.000Z to 2026-12-03T06:55:00.000Z"
+  }
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "stream": "gate-b",
+  "call": "visits",
+  "args": {
+   "last": "10m"
+  },
+  "expect": []
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "stream": "gate-b",
+  "call": "counts",
+  "args": {
+   "last": "10m"
+  },
+  "expect": [
+   "north-gate, vehicles, 2026-12-03 06:45:00Z to 06:55:00Z: 0 came, 0 left"
+  ]
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "stream": "gate-b",
+  "call": "visits",
+  "args": {
+   "since": "now"
+  },
+  "expect": []
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "stream": "gate-b",
+  "call": "counts",
+  "args": {
+   "since": "now"
+  },
+  "expect": [
+   "north-gate, vehicles, 2026-12-03 06:55:00Z to 06:55:00Z: 0 came, 0 left"
+  ]
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "stream": "gate-b",
+  "call": "visits",
+  "args": {
+   "since": "2026-12-03T06:55:00.001Z"
+  },
+  "expect": []
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "stream": "gate-b",
+  "call": "counts",
+  "args": {
+   "since": "2026-12-03T06:55:00.001Z"
+  },
+  "expect": [
+   "north-gate, vehicles, 2026-12-03 06:55:00Z to 06:55:00Z: 0 came, 0 left"
+  ]
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "call": "visits",
+  "args": {},
+  "expect": [
+   "weighbridge-V000021",
+   "weighbridge-V000022",
+   "weighbridge-V000023",
+   "weighbridge-V000025",
+   "weighbridge-V000026",
+   "weighbridge-V000027"
+  ]
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "call": "counts",
+  "args": {},
+  "expect": [
+   "all places, vehicles, 2026-12-03 06:20:00Z to 06:55:00Z: 4 came, 4 left, stay 4 min 35 s on average, 12 min at most",
+   "  types: 2 semi-trailers, 1 forklift, 1 not known",
+   "  loads: 1 covered, 1 loaded, 1 not known"
+  ]
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "call": "places",
+  "args": {},
+  "expect": [
+   "weighbridge",
+   "loading-yard",
+   "north-gate"
+  ]
+ },
+ {
+  "recording": "stretch-synthetic.ndjson",
+  "unit": false,
+  "call": "streams",
+  "args": {},
+  "expect": [
+   "cam-a",
+   "cam-b",
+   "cam-c",
+   "yard-a",
+   "gate-a",
+   "gate-b"
+  ]
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "unit": false,
+  "call": "now",
+  "args": {
+   "kind": "persons"
+  },
+  "expect": {
+   "error": "invalid_param",
+   "text": "invalid_param: kind is vehicle, person or all, not 'persons' (field kind)"
+  }
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "unit": false,
+  "call": "now",
+  "args": {
+   "kind": "persons",
+   "place": "nope"
+  },
+  "expect": {
+   "error": "invalid_param",
+   "text": "invalid_param: kind is vehicle, person or all, not 'persons' (field kind)"
+  }
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "unit": false,
+  "call": "at",
+  "args": {
+   "time": "soon",
+   "kind": "persons"
+  },
+  "expect": {
+   "error": "invalid_param",
+   "text": "invalid_param: kind is vehicle, person or all, not 'persons' (field kind)"
+  }
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "unit": false,
+  "call": "at",
+  "args": {
+   "time": "soon"
+  },
+  "expect": {
+   "error": "which_place",
+   "text": "which_place: there are several places, say which one: loading-yard, north-gate, weighbridge (field place)"
+  }
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "unit": false,
+  "call": "at",
+  "args": {
+   "time": "2026-12-03T05:33:00Z",
+   "place": "nope",
+   "kind": "persons"
+  },
+  "expect": {
+   "error": "invalid_param",
+   "text": "invalid_param: kind is vehicle, person or all, not 'persons' (field kind)"
+  }
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "unit": false,
+  "call": "visits",
+  "args": {
+   "kind": "persons",
+   "last": "x"
+  },
+  "expect": {
+   "error": "invalid_param",
+   "text": "invalid_param: last is a number and s, m, h or d, as in '2h', not 'x' (field last)"
+  }
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "unit": false,
+  "call": "visits",
+  "args": {
+   "kind": "persons",
+   "since": "x"
+  },
+  "expect": {
+   "error": "invalid_param",
+   "text": "invalid_param: kind is vehicle, person or all, not 'persons' (field kind)"
+  }
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "unit": false,
+  "call": "visits",
+  "args": {
+   "limit": 0,
+   "kind": "persons"
+  },
+  "expect": {
+   "error": "invalid_param",
+   "text": "invalid_param: limit is a whole number, 1 or more, not 0 (field limit)"
+  }
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "unit": false,
+  "call": "visits",
+  "args": {
+   "limit": 0,
+   "place": "nope"
+  },
+  "expect": {
+   "error": "invalid_param",
+   "text": "invalid_param: limit is a whole number, 1 or more, not 0 (field limit)"
+  }
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "unit": false,
+  "call": "visits",
+  "args": {
+   "kind": "persons",
+   "place": "nope"
+  },
+  "expect": {
+   "error": "invalid_param",
+   "text": "invalid_param: kind is vehicle, person or all, not 'persons' (field kind)"
+  }
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "unit": false,
+  "call": "visits",
+  "args": {
+   "place": "nope",
+   "stream": "cam-a"
+  },
+  "expect": {
+   "error": "invalid_param",
+   "text": "invalid_param: place is weighbridge, loading-yard, north-gate, not 'nope' (field place)"
+  }
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "unit": false,
+  "call": "visits",
+  "args": {
+   "place": "weighbridge",
+   "stream": "gate-a"
+  },
+  "expect": {
+   "error": "invalid_param",
+   "text": "invalid_param: stream 'gate-a' is not at place 'weighbridge' (field stream)"
+  }
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "unit": false,
+  "call": "visits",
+  "args": {
+   "place": "weighbridge",
+   "stream": "nope"
+  },
+  "expect": {
+   "error": "invalid_param",
+   "text": "invalid_param: stream is cam-a, cam-b, cam-c, yard-a, gate-a, gate-b, not 'nope' (field stream)"
+  }
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "unit": false,
+  "call": "visits",
+  "args": {
+   "place": "weighbridge",
+   "stream": "cam-a",
+   "last": "x"
+  },
+  "expect": {
+   "error": "invalid_param",
+   "text": "invalid_param: last is a number and s, m, h or d, as in '2h', not 'x' (field last)"
+  }
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "unit": false,
+  "call": "events",
+  "args": {
+   "place": "weighbridge",
+   "stream": "gate-a"
+  },
+  "expect": {
+   "error": "invalid_param",
+   "text": "invalid_param: stream 'gate-a' is not at place 'weighbridge' (field stream)"
+  }
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "unit": false,
+  "call": "events",
+  "args": {
+   "limit": 0,
+   "place": "nope"
+  },
+  "expect": {
+   "error": "invalid_param",
+   "text": "invalid_param: limit is a whole number, 1 or more, not 0 (field limit)"
+  }
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "unit": false,
+  "call": "events",
+  "args": {
+   "place": "north-gate",
+   "stream": "gate-b",
+   "last": "1h"
+  },
+  "expect": {
+   "error": "no_data",
+   "text": "no_data: there is no data yet (field from)"
+  }
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "unit": false,
+  "call": "follow",
+  "args": {
+   "place": "weighbridge",
+   "stream": "gate-a"
+  },
+  "expect": {
+   "error": "invalid_param",
+   "text": "invalid_param: stream 'gate-a' is not at place 'weighbridge' (field stream)"
+  }
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "unit": false,
+  "call": "follow",
+  "args": {
+   "kind": "persons",
+   "since": "x"
+  },
+  "expect": {
+   "error": "invalid_param",
+   "text": "invalid_param: kind is vehicle, person or all, not 'persons' (field kind)"
+  }
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "unit": false,
+  "call": "counts",
+  "args": {
+   "kind": "persons",
+   "last": "x"
+  },
+  "expect": {
+   "error": "invalid_param",
+   "text": "invalid_param: last is a number and s, m, h or d, as in '2h', not 'x' (field last)"
+  }
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "unit": false,
+  "call": "counts",
+  "args": {
+   "kind": "persons",
+   "place": "nope"
+  },
+  "expect": {
+   "error": "invalid_param",
+   "text": "invalid_param: kind is vehicle, person or all, not 'persons' (field kind)"
+  }
+ },
+ {
+  "recording": "yard-synthetic.ndjson",
+  "unit": false,
+  "call": "alignment",
+  "args": {
+   "place": "nope"
+  },
+  "expect": {
+   "error": "not_found",
+   "text": "HTTP 404 not_found: no place 'nope' (field place)"
+  }
+ },
+ {
+  "recording": "ended-synthetic.ndjson",
+  "unit": false,
+  "call": "now",
+  "args": {},
+  "expect": [
+   "quarry, 2026-11-12 05:30:00Z, from history: 1 vehicle, 1 person",
+   "  person quarry-P000001, seen by pit-a",
+   "  dump truck quarry-V000002, seen by pit-a"
+  ]
+ },
+ {
+  "recording": "ended-synthetic.ndjson",
+  "unit": false,
+  "call": "now",
+  "args": {
+   "kind": "person"
+  },
+  "expect": [
+   "quarry, 2026-11-12 05:30:00Z, from history: 1 person",
+   "  person quarry-P000001, seen by pit-a"
+  ]
+ },
+ {
+  "recording": "ended-synthetic.ndjson",
+  "unit": false,
+  "call": "at",
+  "args": {
+   "time": "2026-11-12T05:30:00.800Z"
+  },
+  "expect": [
+   "quarry, 2026-11-12 05:30:00Z, from history: 1 vehicle, 1 person",
+   "  person quarry-P000001, seen by pit-a",
+   "  dump truck quarry-V000002, seen by pit-a"
+  ]
+ },
+ {
+  "recording": "ended-synthetic.ndjson",
+  "unit": false,
+  "call": "at",
+  "args": {
+   "time": "2026-11-12T05:30:00.801Z"
+  },
+  "expect": [
+   "quarry, 2026-11-12 05:30:00Z, from history: 1 vehicle, 1 person",
+   "  person quarry-P000001, seen by pit-a",
+   "  dump truck quarry-V000002, seen by pit-a"
+  ]
+ },
+ {
+  "recording": "ended-synthetic.ndjson",
+  "unit": false,
+  "call": "at",
+  "args": {
+   "time": "2026-11-12T05:30:00.947Z"
+  },
+  "expect": [
+   "quarry, 2026-11-12 05:30:00Z, from history: 1 vehicle, 1 person",
+   "  person quarry-P000001, seen by pit-a",
+   "  dump truck quarry-V000002, seen by pit-a"
+  ]
+ },
+ {
+  "recording": "ended-synthetic.ndjson",
+  "unit": false,
+  "call": "at",
+  "args": {
+   "time": "2026-11-12T05:30:00.948Z"
+  },
+  "expect": {
+   "error": "no_data",
+   "text": "HTTP 404 no_data: place 'quarry' has data from 2026-11-12T05:00:00.120Z to 2026-11-12T05:30:00.947Z"
+  }
+ },
+ {
+  "recording": "ended-synthetic.ndjson",
+  "unit": false,
+  "call": "at",
+  "args": {
+   "time": "2026-11-12T05:30:05Z"
+  },
+  "expect": {
+   "error": "no_data",
+   "text": "HTTP 404 no_data: place 'quarry' has data from 2026-11-12T05:00:00.120Z to 2026-11-12T05:30:00.947Z"
+  }
+ },
+ {
+  "recording": "ended-synthetic.ndjson",
+  "unit": false,
+  "call": "at",
+  "args": {
+   "time": "now"
+  },
+  "expect": [
+   "quarry, 2026-11-12 05:30:00Z, from history: 1 vehicle, 1 person",
+   "  person quarry-P000001, seen by pit-a",
+   "  dump truck quarry-V000002, seen by pit-a"
+  ]
+ },
+ {
+  "recording": "ended-synthetic.ndjson",
+  "unit": false,
+  "call": "at",
+  "args": {
+   "time": "-1s"
+  },
+  "expect": [
+   "quarry, 2026-11-12 05:29:59Z, from history: 1 vehicle, 1 person",
+   "  person quarry-P000001, seen by pit-a",
+   "  dump truck quarry-V000002, seen by pit-a"
+  ]
+ },
+ {
+  "recording": "ended-synthetic.ndjson",
+  "unit": false,
+  "call": "at",
+  "args": {
+   "time": "2026-11-12T05:00:00.120Z"
+  },
+  "expect": [
+   "quarry, 2026-11-12 05:00:00Z, from history: nothing there"
+  ]
+ },
+ {
+  "recording": "ended-synthetic.ndjson",
+  "unit": false,
+  "call": "at",
+  "args": {
+   "time": "2026-11-12T05:00:00.119Z"
+  },
+  "expect": {
+   "error": "no_data",
+   "text": "HTTP 404 no_data: place 'quarry' has data from 2026-11-12T05:00:00.120Z to 2026-11-12T05:30:00.947Z"
+  }
+ },
+ {
+  "recording": "ended-synthetic.ndjson",
+  "unit": false,
+  "call": "at",
+  "args": {
+   "time": "2026-11-12T05:29:59.600Z"
+  },
+  "expect": [
+   "quarry, 2026-11-12 05:29:59Z, from history: 2 vehicles, 1 person",
+   "  person quarry-P000001, seen by pit-a",
+   "  dump truck quarry-V000002, seen by pit-a",
+   "  car quarry-V000003, seen by pit-a"
+  ]
+ },
+ {
+  "recording": "ended-synthetic.ndjson",
+  "unit": false,
+  "call": "at",
+  "args": {
+   "time": "2026-11-12T05:29:59.601Z"
+  },
+  "expect": [
+   "quarry, 2026-11-12 05:29:59Z, from history: 1 vehicle, 1 person",
+   "  person quarry-P000001, seen by pit-a",
+   "  dump truck quarry-V000002, seen by pit-a"
+  ]
+ },
+ {
+  "recording": "ended-synthetic.ndjson",
+  "unit": false,
+  "call": "visits",
+  "args": {},
+  "expect": [
+   "quarry-V000001",
+   "quarry-V000002",
+   "quarry-V000003"
+  ]
+ },
+ {
+  "recording": "ended-synthetic.ndjson",
+  "unit": false,
+  "call": "counts",
+  "args": {},
+  "expect": [
+   "all places, vehicles, 2026-11-12 05:00:00Z to 05:30:00Z: 3 came, 3 left, stay 5 min 20 s on average, 10 min at most",
+   "  types: 2 dump trucks, 1 car"
+  ]
+ },
+ {
+  "recording": "ended-synthetic.ndjson",
+  "unit": false,
+  "call": "events",
+  "args": {},
+  "expect": [
+   "2026-11-12 05:10:00Z quarry-V000001 arrived",
+   "2026-11-12 05:20:00Z quarry-V000001 left",
+   "2026-11-12 05:25:00Z quarry-V000002 arrived",
+   "2026-11-12 05:29:00Z quarry-V000003 arrived",
+   "2026-11-12 05:29:58Z quarry-P000001 arrived",
+   "2026-11-12 05:29:59Z quarry-V000003 left"
+  ]
+ },
+ {
+  "recording": "ended-synthetic.ndjson",
+  "unit": false,
+  "call": "streams",
+  "args": {},
+  "expect": [
+   "pit-a"
+  ]
+ },
+ {
+  "recording": "ended-synthetic.ndjson",
+  "unit": false,
+  "call": "places",
+  "args": {},
+  "expect": [
+   "quarry"
+  ]
+ },
+ {
+  "recording": "ended-synthetic.ndjson",
+  "unit": false,
+  "call": "alignment",
+  "args": {},
+  "expect": [
+   "quarry: one camera, nothing to align"
+  ]
+ },
+ {
+  "recording": "ended-synthetic.ndjson",
+  "unit": false,
+  "call": "visits",
+  "args": {
+   "kind": "all",
+   "since": "-1s"
+  },
+  "expect": [
+   "quarry-V000002",
+   "quarry-P000001"
+  ]
+ },
+ {
+  "recording": "ended-synthetic.ndjson",
+  "unit": false,
+  "stream": "pit-a",
+  "call": "now",
+  "args": {},
+  "expect": [
+   "quarry, 2026-11-12 05:30:00Z, from history: 1 vehicle, 1 person",
+   "  person quarry-P000001, seen by pit-a",
+   "  dump truck quarry-V000002, seen by pit-a"
+  ]
+ },
+ {
+  "recording": "../replay/events-only-synthetic.ndjson",
+  "unit": false,
+  "call": "visits",
+  "args": {},
+  "expect": {
+   "error": "no_data",
+   "text": "HTTP 404 no_data: the recording holds no visits: it was saved without them"
+  }
+ },
+ {
+  "recording": "../replay/events-only-synthetic.ndjson",
+  "unit": false,
+  "call": "counts",
+  "args": {},
+  "expect": {
+   "error": "no_data",
+   "text": "HTTP 404 no_data: the recording holds no visits: it was saved without them"
+  }
+ },
+ {
+  "recording": "../replay/events-only-synthetic.ndjson",
+  "unit": false,
+  "call": "events",
+  "args": {},
+  "expect": [
+   "2026-12-03 06:20:29Z stream cam-c stopped (no picture for 10 s)",
+   "2026-12-03 06:22:00Z weighbridge-V000022 lost from view after 12 min",
+   "2026-12-03 06:28:00Z weighbridge: cameras only roughly aligned",
+   "2026-12-03 06:29:00Z north-gate: cameras not aligned"
+  ]
+ },
+ {
+  "recording": "../replay/events-only-synthetic.ndjson",
+  "unit": false,
+  "call": "follow",
+  "args": {},
+  "expect": {
+   "error": "no_data",
+   "text": "HTTP 404 no_data: the recording holds no visits: it was saved without them"
+  }
+ },
+ {
+  "recording": "../replay/events-only-synthetic.ndjson",
+  "unit": false,
+  "call": "summary",
+  "args": {},
+  "expect": {
+   "error": "no_data",
+   "text": "HTTP 404 no_data: the recording holds no visits: it was saved without them"
+  }
+ },
+ {
+  "recording": "../replay/events-only-synthetic.ndjson",
+  "unit": false,
+  "call": "places",
+  "args": {},
+  "expect": [
+   "weighbridge",
+   "loading-yard",
+   "north-gate"
+  ]
+ },
+ {
+  "recording": "../replay/events-only-synthetic.ndjson",
+  "unit": false,
+  "place": "weighbridge",
+  "call": "now",
+  "args": {},
+  "expect": {
+   "error": "no_data",
+   "text": "HTTP 404 no_data: the recording holds no visits: it was saved without them"
+  }
+ },
+ {
+  "recording": "../replay/events-only-synthetic.ndjson",
+  "unit": false,
+  "place": "weighbridge",
+  "call": "at",
+  "args": {
+   "time": "2026-12-03T06:30:00Z"
+  },
+  "expect": {
+   "error": "no_data",
+   "text": "HTTP 404 no_data: the recording holds no visits: it was saved without them"
+  }
+ },
+ {
+  "recording": "../replay/visits-only-synthetic.ndjson",
+  "unit": false,
+  "call": "visits",
+  "args": {},
+  "expect": [
+   "weighbridge-V000021",
+   "weighbridge-V000022",
+   "weighbridge-V000023",
+   "weighbridge-V000025",
+   "weighbridge-V000026",
+   "weighbridge-V000027"
+  ]
+ },
+ {
+  "recording": "../replay/visits-only-synthetic.ndjson",
+  "unit": false,
+  "call": "counts",
+  "args": {},
+  "expect": [
+   "all places, vehicles, 2026-12-03 06:20:00Z to 06:55:00Z: 4 came, 4 left, stay 4 min 35 s on average, 12 min at most",
+   "  types: 2 semi-trailers, 1 forklift, 1 not known",
+   "  loads: 1 covered, 1 loaded, 1 not known"
+  ]
+ },
+ {
+  "recording": "../replay/visits-only-synthetic.ndjson",
+  "unit": false,
+  "call": "events",
+  "args": {},
+  "expect": {
+   "error": "no_data",
+   "text": "HTTP 404 no_data: the recording holds no events: it was saved without them"
+  }
+ },
+ {
+  "recording": "../replay/visits-only-synthetic.ndjson",
+  "unit": false,
+  "call": "follow",
+  "args": {},
+  "expect": [
+   "weighbridge-V000022",
+   "weighbridge-V000023",
+   "weighbridge-V000025",
+   "weighbridge-V000026",
+   "weighbridge-V000021"
+  ]
+ },
+ {
+  "recording": "../replay/visits-only-synthetic.ndjson",
+  "unit": false,
+  "call": "summary",
+  "args": {},
+  "expect": [
+   "6 visits (6 vehicles), 2026-12-03 06:05:00Z to 06:59:05Z",
+   "5 finished (1 complete, 4 not complete), 1 still here",
+   "types: 2 semi-trailers, 1 car, 1 forklift, 1 wheel loader, 1 not known",
+   "loads: 1 covered, 1 not visible, 1 loaded, 1 not known",
+   "load changes: 3 not known",
+   "stay: 14 min 29 s on average, 54 min 5 s at most (weighbridge-V000021)",
+   "stops: 7, 14 min 37 s in all (4 on Scale, 2 on Queue)",
+   "cameras: cam-b 5, cam-a 3, cam-c 2",
+   "places: weighbridge 6",
+   "not complete: 2 because its type is not sure; 1 because a camera that saw it did not fit the others; 1 because it was already inside when it was first seen; 1 because it was out of sight for over 10 s; 1 because its load could not be read; 1 because it was last seen inside, not at an edge of the view; 1 because the stream ended while it was there"
+  ]
+ },
+ {
+  "recording": "../replay/visits-only-synthetic.ndjson",
+  "unit": false,
+  "call": "places",
+  "args": {},
+  "expect": [
+   "weighbridge",
+   "loading-yard",
+   "north-gate"
+  ]
+ },
+ {
+  "recording": "../replay/visits-only-synthetic.ndjson",
+  "unit": false,
+  "place": "weighbridge",
+  "call": "now",
+  "args": {},
+  "expect": [
+   "weighbridge, 2026-12-03 06:55:00Z, from history: 2 vehicles",
+   "  car weighbridge-V000021, seen by cam-a and cam-c",
+   "  semi-trailer weighbridge-V000027, standing for 2 min 38 s, on Scale, 25-50 % full, about 12 block trays, seen by cam-a and cam-b"
+  ]
+ },
+ {
+  "recording": "../replay/visits-only-synthetic.ndjson",
+  "unit": false,
+  "place": "weighbridge",
+  "call": "at",
+  "args": {
+   "time": "2026-12-03T06:30:00Z"
+  },
+  "expect": [
+   "weighbridge, 2026-12-03 06:30:00Z, from history: 2 vehicles",
+   "  car weighbridge-V000021, seen by cam-a and cam-c",
+   "  semi-trailer weighbridge-V000025, seen by cam-a and cam-b"
+  ]
+ },
+ {
+  "recording": "../replay/lost-place-synthetic.ndjson",
+  "unit": false,
+  "stream": "c1",
+  "call": "at",
+  "args": {
+   "time": "2026-12-03T05:10:00Z"
+  },
+  "expect": {
+   "error": "not_found",
+   "text": "HTTP 404 not_found: no place 'wb' (field place)"
+  }
+ },
+ {
+  "recording": "../replay/lost-place-synthetic.ndjson",
+  "unit": false,
+  "stream": "c1",
+  "call": "now",
+  "args": {},
+  "expect": {
+   "error": "not_found",
+   "text": "HTTP 404 not_found: no place 'wb' (field place)"
+  }
+ },
+ {
+  "recording": "../replay/lost-place-synthetic.ndjson",
+  "unit": false,
+  "stream": "c1",
+  "call": "visits",
+  "args": {},
+  "expect": []
+ },
+ {
+  "recording": "../replay/lost-place-synthetic.ndjson",
+  "unit": false,
+  "stream": "c1",
+  "call": "events",
+  "args": {},
+  "expect": [
+   "2026-12-03 05:10:00Z stream c1 started"
+  ]
+ },
+ {
+  "recording": "../replay/lost-place-synthetic.ndjson",
+  "unit": false,
+  "call": "places",
+  "args": {},
+  "expect": []
+ },
+ {
+  "recording": "../replay/empty-events-only-synthetic.ndjson",
+  "unit": false,
+  "call": "visits",
+  "args": {},
+  "expect": {
+   "error": "no_data",
+   "text": "HTTP 404 no_data: the recording holds no visits: it was saved without them"
+  }
+ },
+ {
+  "recording": "../replay/empty-events-only-synthetic.ndjson",
+  "unit": false,
+  "call": "events",
+  "args": {},
+  "expect": [
+   "nothing"
+  ]
+ },
+ {
+  "recording": "../replay/empty-events-only-synthetic.ndjson",
+  "unit": false,
+  "call": "places",
+  "args": {},
+  "expect": [
+   "weighbridge"
+  ]
+ },
+ {
+  "recording": "../replay/empty-events-only-synthetic.ndjson",
+  "unit": false,
+  "call": "summary",
+  "args": {},
+  "expect": {
+   "error": "no_data",
+   "text": "HTTP 404 no_data: the recording holds no visits: it was saved without them"
+  }
+ },
+ {
+  "recording": "../replay/empty-events-only-synthetic.ndjson",
+  "unit": false,
+  "expect": {
+   "error": "no_data",
+   "text": "HTTP 404 no_data: the recording holds no visits: it was saved without them"
+  },
+  "call": "counts",
+  "args": {}
+ },
+ {
+  "recording": "../replay/empty-events-only-synthetic.ndjson",
+  "unit": false,
+  "place": "weighbridge",
+  "expect": {
+   "error": "no_data",
+   "text": "HTTP 404 no_data: the recording holds no visits: it was saved without them"
+  },
+  "call": "counts",
+  "args": {
+   "bucket": "day"
+  }
+ },
+ {
+  "recording": "../replay/empty-events-only-synthetic.ndjson",
+  "unit": false,
+  "expect": {
+   "error": "no_data",
+   "text": "HTTP 404 no_data: the recording holds no visits: it was saved without them"
+  },
+  "call": "counts",
+  "args": {
+   "since": "2026-12-03T05:00:00Z",
+   "until": "2026-12-03T06:00:00Z"
+  }
+ }
+]

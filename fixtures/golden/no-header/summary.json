@@ -1,0 +1,142 @@
+{
+ "vehicle": {
+  "visits": 10,
+  "vehicles": 10,
+  "people": 0,
+  "open": 2,
+  "closed": 8,
+  "complete": 7,
+  "not_complete": 1,
+  "first": "2026-10-27T08:15:00.000Z",
+  "last": "2026-12-03T06:02:30.500Z",
+  "types": {
+   "freight_rail_wagon": 1,
+   "locomotive": 1,
+   "tractor": 1,
+   "skid_steer": 1,
+   "utv": 1,
+   "other_machinery": 1,
+   "semi_trailer": 2,
+   "straight_truck": 1,
+   "pickup": 1
+  },
+  "loads": {
+   "covered": 1,
+   "loaded": 4
+  },
+  "load_changes": {
+   "unknown": 2,
+   "unloaded_here": 1,
+   "none": 1,
+   "loaded_here": 1
+  },
+  "mean_s": 1459.15,
+  "longest_s": 5400.0,
+  "longest_id": "loading-yard-V000001",
+  "stops": 4,
+  "stopped_s": 1017.6,
+  "stop_zones": {
+   "scale": 2
+  },
+  "cameras": {
+   "yard-a": 4,
+   "gate-a": 2,
+   "cam-a": 3,
+   "cam-b": 3,
+   "cam-c": 1
+  },
+  "places": {
+   "loading-yard": 4,
+   "north-gate": 2,
+   "weighbridge": 4
+  },
+  "doubts": {
+   "lost_inside": 1
+  }
+ },
+ "person": {
+  "visits": 1,
+  "vehicles": 0,
+  "people": 1,
+  "open": 0,
+  "closed": 1,
+  "complete": 1,
+  "not_complete": 0,
+  "first": "2026-12-03T05:33:00.000Z",
+  "last": "2026-12-03T05:34:04.400Z",
+  "types": {},
+  "loads": {},
+  "load_changes": {},
+  "mean_s": 64.4,
+  "longest_s": 64.4,
+  "longest_id": "weighbridge-P000003",
+  "stops": 1,
+  "stopped_s": 11.0,
+  "stop_zones": {
+   "scale": 1
+  },
+  "cameras": {
+   "cam-a": 1,
+   "cam-b": 1
+  },
+  "places": {
+   "weighbridge": 1
+  },
+  "doubts": {}
+ },
+ "all": {
+  "visits": 11,
+  "vehicles": 10,
+  "people": 1,
+  "open": 2,
+  "closed": 9,
+  "complete": 8,
+  "not_complete": 1,
+  "first": "2026-10-27T08:15:00.000Z",
+  "last": "2026-12-03T06:02:30.500Z",
+  "types": {
+   "freight_rail_wagon": 1,
+   "locomotive": 1,
+   "tractor": 1,
+   "skid_steer": 1,
+   "utv": 1,
+   "other_machinery": 1,
+   "semi_trailer": 2,
+   "straight_truck": 1,
+   "pickup": 1
+  },
+  "loads": {
+   "covered": 1,
+   "loaded": 4
+  },
+  "load_changes": {
+   "unknown": 2,
+   "unloaded_here": 1,
+   "none": 1,
+   "loaded_here": 1
+  },
+  "mean_s": 1304.178,
+  "longest_s": 5400.0,
+  "longest_id": "loading-yard-V000001",
+  "stops": 5,
+  "stopped_s": 1028.6,
+  "stop_zones": {
+   "scale": 3
+  },
+  "cameras": {
+   "yard-a": 4,
+   "gate-a": 2,
+   "cam-a": 4,
+   "cam-b": 4,
+   "cam-c": 1
+  },
+  "places": {
+   "loading-yard": 4,
+   "north-gate": 2,
+   "weighbridge": 5
+  },
+  "doubts": {
+   "lost_inside": 1
+  }
+ }
+}

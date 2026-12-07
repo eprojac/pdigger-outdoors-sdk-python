@@ -1,0 +1,6 @@
+2026-11-12 05:10:00Z quarry-V000001 arrived
+2026-11-12 05:20:00Z quarry-V000001 left
+2026-11-12 05:25:00Z quarry-V000002 arrived
+2026-11-12 05:29:00Z quarry-V000003 arrived
+2026-11-12 05:29:58Z quarry-P000001 arrived
+2026-11-12 05:29:59Z quarry-V000003 left

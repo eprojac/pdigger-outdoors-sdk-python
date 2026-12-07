@@ -1,0 +1,80 @@
+weighbridge, 2026-12-03 05:00:09Z, from history: nothing there
+weighbridge, 2026-12-03 05:12:08Z, from history: nothing there
+  cameras still learning how they fit together
+weighbridge, 2026-12-03 05:24:07Z, from history: nothing there
+weighbridge, 2026-12-03 05:36:06Z, from history: nothing there
+weighbridge, 2026-12-03 05:48:05Z, from history: nothing there
+weighbridge, 2026-12-03 06:00:04Z, from history: 1 vehicle
+  straight truck weighbridge-V000019, loaded, 14 block trays, seen by cam-b
+weighbridge, 2026-12-03 06:12:03Z, from history: 2 vehicles, 1 person
+  person weighbridge-P000004, seen by cam-c
+  car weighbridge-V000021, seen by cam-a and cam-c
+  wheel loader weighbridge-V000022, standing for 4 s, on Queue, load not visible, seen by cam-c and cam-b
+weighbridge, 2026-12-03 06:24:02Z, from history: 1 vehicle
+  car weighbridge-V000021, seen by cam-a and cam-c
+weighbridge, 2026-12-03 06:36:01Z, from history: 1 vehicle
+  car weighbridge-V000021, seen by cam-a and cam-c
+weighbridge, 2026-12-03 06:48:00Z, from history: 1 vehicle
+  car weighbridge-V000021, seen by cam-a and cam-c
+weighbridge, 2026-12-03 07:00:00Z, from history: 1 vehicle, 1 person
+  semi-trailer weighbridge-V000027, standing for 7 min 38 s, on Scale, 25-50 % full, about 12 block trays, seen by cam-a and cam-b
+  person weighbridge-P000005, standing for 50 s, seen by cam-b
+loading-yard, 2026-10-27 08:15:00Z, from history: 1 vehicle
+  rail wagon loading-yard-V000001, load covered, seen by yard-a
+loading-yard, 2026-10-27 09:05:00Z, from history: 2 vehicles
+  rail wagon loading-yard-V000001, load covered, seen by yard-a
+  locomotive loading-yard-V000002, seen by yard-a
+loading-yard, 2026-10-27 09:55:00Z, from history: nothing there
+loading-yard, 2026-10-27 10:45:00Z, from history: nothing there
+loading-yard, 2026-10-27 11:35:01Z, from history: nothing there
+loading-yard, 2026-10-27 12:25:01Z, from history: nothing there
+loading-yard, 2026-10-27 13:15:01Z, from history: nothing there
+loading-yard, 2026-10-27 14:05:02Z, from history: nothing there
+loading-yard, 2026-10-27 14:55:02Z, from history: nothing there
+loading-yard, 2026-10-27 15:45:02Z, from history: nothing there
+loading-yard, 2026-10-27 16:35:03Z, from history: 1 vehicle
+  skid-steer loading-yard-V000004, 10 % full, seen by yard-a
+north-gate, 2026-12-03 05:05:00Z, from history: 1 vehicle
+  UTV north-gate-V000001, seen by gate-a
+north-gate, 2026-12-03 05:13:24Z, from history: nothing there
+  cameras still learning how they fit together
+north-gate, 2026-12-03 05:21:48Z, from history: 1 vehicle
+  machine north-gate-V000002, on Apron, seen by gate-a
+  cameras still learning how they fit together
+north-gate, 2026-12-03 05:30:12Z, from history: 1 vehicle
+  machine north-gate-V000002, on Apron, seen by gate-a
+  cameras still learning how they fit together
+north-gate, 2026-12-03 05:38:36Z, from history: 1 vehicle
+  machine north-gate-V000002, on Apron, seen by gate-a
+  cameras still learning how they fit together
+north-gate, 2026-12-03 05:47:00Z, from history: 1 vehicle
+  machine north-gate-V000002, on Apron, seen by gate-a
+  cameras still learning how they fit together
+north-gate, 2026-12-03 05:55:24Z, from history: 1 vehicle
+  machine north-gate-V000002, on Apron, seen by gate-a
+  cameras still learning how they fit together
+north-gate, 2026-12-03 06:03:48Z, from history: 1 vehicle
+  machine north-gate-V000002, on Apron, seen by gate-a
+  cameras still learning how they fit together
+north-gate, 2026-12-03 06:12:12Z, from history: 1 vehicle
+  machine north-gate-V000002, on Apron, seen by gate-a
+  cameras still learning how they fit together
+north-gate, 2026-12-03 06:20:36Z, from history: nothing there
+  cameras still learning how they fit together
+north-gate, 2026-12-03 06:29:00Z, from history: nothing there
+  cameras still learning how they fit together
+weighbridge, 2026-12-03 06:57:00Z, live: 2 vehicles, 1 person
+  semi-trailer weighbridge-V000027, standing for 4 min 38 s, on Scale, 25-50 % full, about 12 block trays, seen by cam-a and cam-b
+  person weighbridge-P000005, moving at 1.2 m/s, seen by cam-b
+  vehicle weighbridge-V000028, on Scale and Queue, last seen 06:56:58Z
+weighbridge, 2026-12-03 06:57:01Z, live, 12 s old: 1 vehicle
+  semi-trailer weighbridge-V000027, standing for 4 min 39 s, on Scale, 25-50 % full, about 12 block trays, seen by cam-a and cam-b
+  cameras only roughly aligned
+weighbridge, 2026-12-03 06:57:06Z, live: nothing there
+  cameras not aligned
+weighbridge, 2026-12-03 06:59:00Z, live: 1 vehicle
+  semi-trailer weighbridge-V000027, standing for 6 min 38 s, on Scale, 25-50 % full, about 12 block trays, seen by cam-a and cam-b
+  cameras still learning how they fit together
+weighbridge, 2026-12-03 06:59:59Z, live: 1 vehicle, 1 person
+  semi-trailer weighbridge-V000027, standing for 7 min 37 s, on Scale, 25-50 % full, about 12 block trays, seen by cam-a and cam-b
+  person weighbridge-P000005, standing for 50 s, seen by cam-b

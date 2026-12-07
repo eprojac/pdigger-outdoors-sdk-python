@@ -1,0 +1,497 @@
+{
+ "secrets": [
+  [
+   "https://unit.example:8130/api/v3",
+   "https://unit.example:8130/api/v3"
+  ],
+  [
+   "https://me:hidden@unit.example/a?sig=1#f",
+   "https://unit.example/a"
+  ],
+  [
+   "https://me:hid/den@unit.example/x?sig=1",
+   "https://unit.example/x"
+  ],
+  [
+   "https://us@er:p@ss@unit.example/x",
+   "https://unit.example/x"
+  ],
+  [
+   "https://@unit.example/x",
+   "https://unit.example/x"
+  ],
+  [
+   "https://to?ken@unit.example/a?sig=1",
+   "https://"
+  ],
+  [
+   "https://to#ken@unit.example/x",
+   "https://"
+  ],
+  [
+   "https://files.example/r.ndjson.gz?u=me@corp.example&sig=S",
+   "https://"
+  ],
+  [
+   "https://files.example/@scope/r.ndjson.gz?sig=S",
+   "https://scope/r.ndjson.gz"
+  ],
+  [
+   "HTTPS://me:hidden@Unit.example/x",
+   "HTTPS://Unit.example/x"
+  ],
+  [
+   "https://unit.example/a#frag",
+   "https://unit.example/a"
+  ],
+  [
+   "http://[::1]:8130/x?y",
+   "http://[::1]:8130/x"
+  ],
+  [
+   "https://",
+   "https://"
+  ],
+  [
+   "no address",
+   "no address"
+  ],
+  [
+   "user:pw@host/x?y",
+   "host/x"
+  ]
+ ],
+ "scrub": [
+  [
+   "error for url 'https://me:hidden@files/x?sig=1': refused",
+   "error for url 'https://files/x': refused"
+  ],
+  [
+   "two: http://a/b?c=1 and HTTPS://me:hidden@h/x#y.",
+   "two: http://a/b and HTTPS://h/x"
+  ],
+  [
+   "<http://h/a?b> \"https://h2/c?d\"",
+   "<http://h/a> \"https://h2/c\""
+  ],
+  [
+   "no address here: a@b?c",
+   "no address here: a@b?c"
+  ]
+ ],
+ "recording_addresses": [
+  {
+   "source": "https:///rec.ndjson",
+   "code": "invalid_param",
+   "field": "url",
+   "message": "not an address: 'https:///rec.ndjson'"
+  },
+  {
+   "source": "https://:8080/rec.ndjson",
+   "code": "invalid_param",
+   "field": "url",
+   "message": "not an address: 'https://:8080/rec.ndjson'"
+  },
+  {
+   "source": "https://host:99999/rec.ndjson",
+   "code": "invalid_param",
+   "field": "url",
+   "message": "not an address: 'https://host:99999/rec.ndjson'"
+  },
+  {
+   "source": "https://host:+80/rec.ndjson",
+   "code": "invalid_param",
+   "field": "url",
+   "message": "not an address: 'https://host:+80/rec.ndjson'"
+  },
+  {
+   "source": "https://host:8x/rec.ndjson",
+   "code": "invalid_param",
+   "field": "url",
+   "message": "not an address: 'https://host:8x/rec.ndjson'"
+  },
+  {
+   "source": "https://ho st/rec.ndjson",
+   "code": "invalid_param",
+   "field": "url",
+   "message": "not an address: 'https://ho st/rec.ndjson'"
+  },
+  {
+   "source": "https://host/re\tc.ndjson",
+   "code": "invalid_param",
+   "field": "url",
+   "message": "not an address: 'https://host/re\tc.ndjson'"
+  },
+  {
+   "source": "https://host/rec.ndjson\n",
+   "code": "invalid_param",
+   "field": "url",
+   "message": "not an address: 'https://host/rec.ndjson\n'"
+  },
+  {
+   "source": "https://host\\evil/rec.ndjson",
+   "code": "invalid_param",
+   "field": "url",
+   "message": "not an address: 'https://host\\evil/rec.ndjson'"
+  },
+  {
+   "source": "https://h%20st/rec.ndjson",
+   "code": "invalid_param",
+   "field": "url",
+   "message": "not an address: 'https://h%20st/rec.ndjson'"
+  },
+  {
+   "source": "https://host/rec.ndjson?sig=a b",
+   "code": "invalid_param",
+   "field": "url",
+   "message": "not an address: 'https://host/rec.ndjson'"
+  },
+  {
+   "source": "https://user:p/w@host/rec.ndjson",
+   "code": "invalid_param",
+   "field": "url",
+   "message": "not an address: 'https://host/rec.ndjson'"
+  },
+  {
+   "source": "https://host/a\\b.ndjson",
+   "code": "invalid_param",
+   "field": "url",
+   "message": "not an address: 'https://host/a\\b.ndjson'"
+  },
+  {
+   "source": "https://bücher.example/rec.ndjson",
+   "code": "invalid_param",
+   "field": "url",
+   "message": "not an address: 'https://bücher.example/rec.ndjson'"
+  },
+  {
+   "source": "https://@host/rec.ndjson",
+   "code": "invalid_param",
+   "field": "url",
+   "message": "no user or password in a recording's address"
+  },
+  {
+   "source": "https://user@host/rec.ndjson",
+   "code": "invalid_param",
+   "field": "url",
+   "message": "no user or password in a recording's address"
+  },
+  {
+   "source": "https://me:hidden@host/rec.ndjson?sig=1",
+   "code": "invalid_param",
+   "field": "url",
+   "message": "no user or password in a recording's address"
+  },
+  {
+   "source": "HTTPS://me:hidden@host/rec.ndjson",
+   "code": "invalid_param",
+   "field": "url",
+   "message": "no user or password in a recording's address"
+  },
+  {
+   "source": "https://host\\@evil/rec.ndjson",
+   "code": "invalid_param",
+   "field": "url",
+   "message": "no user or password in a recording's address"
+  },
+  {
+   "source": "HTTPS://host/rec.ndjson",
+   "read": true
+  },
+  {
+   "source": "Http://host:8080/rec.ndjson",
+   "read": true
+  },
+  {
+   "source": "https://host:/rec.ndjson",
+   "read": true
+  },
+  {
+   "source": "https://[::1]:8080/rec.ndjson",
+   "read": true
+  },
+  {
+   "source": "https://host/rec.ndjson?sig=x@y",
+   "read": true
+  },
+  {
+   "source": "https://host/@scope/rec.ndjson",
+   "read": true
+  }
+ ],
+ "headers": [
+  {
+   "token": "secret ",
+   "headers": {
+    "X-Key": " k\t"
+   },
+   "sent": {
+    "authorization": "Bearer secret",
+    "x-key": "k"
+   }
+  },
+  {
+   "token": "\tsecret",
+   "headers": null,
+   "sent": {
+    "authorization": "Bearer secret",
+    "x-key": null
+   }
+  },
+  {
+   "token": " \t ",
+   "headers": null,
+   "sent": {
+    "authorization": null,
+    "x-key": null
+   }
+  },
+  {
+   "token": "",
+   "headers": null,
+   "sent": {
+    "authorization": null,
+    "x-key": null
+   }
+  },
+  {
+   "token": "two\twords and a tab",
+   "headers": null,
+   "sent": {
+    "authorization": "Bearer two\twords and a tab",
+    "x-key": null
+   }
+  },
+  {
+   "token": null,
+   "headers": {
+    "X-Key": "  "
+   },
+   "sent": {
+    "authorization": null,
+    "x-key": ""
+   }
+  },
+  {
+   "token": "  ",
+   "headers": {
+    "Authorization": "Basic x"
+   },
+   "sent": {
+    "authorization": "Basic x",
+    "x-key": null
+   }
+  },
+  {
+   "token": "t",
+   "headers": {
+    "Authorization": "Basic x"
+   },
+   "sent": {
+    "authorization": "Bearer t",
+    "x-key": null
+   }
+  },
+  {
+   "token": null,
+   "headers": {
+    "Bad Name": "1"
+   },
+   "code": "invalid_param",
+   "field": "headers",
+   "message": "headers: 'Bad Name' is no name of a header"
+  },
+  {
+   "token": null,
+   "headers": {
+    "": "1"
+   },
+   "code": "invalid_param",
+   "field": "headers",
+   "message": "headers: '' is no name of a header"
+  },
+  {
+   "token": null,
+   "headers": {
+    "X-Ü": "1"
+   },
+   "code": "invalid_param",
+   "field": "headers",
+   "message": "headers: 'X-Ü' is no name of a header"
+  },
+  {
+   "token": null,
+   "headers": {
+    "X-A\r\nX-B": "1"
+   },
+   "code": "invalid_param",
+   "field": "headers",
+   "message": "headers: 'X-A\r\nX-B' is no name of a header"
+  },
+  {
+   "token": null,
+   "headers": {
+    "X:Key": "1"
+   },
+   "code": "invalid_param",
+   "field": "headers",
+   "message": "headers: 'X:Key' is no name of a header"
+  },
+  {
+   "token": null,
+   "headers": {
+    "Bad Name": "sec\nret"
+   },
+   "code": "invalid_param",
+   "field": "headers",
+   "message": "headers: 'Bad Name' is no name of a header"
+  },
+  {
+   "token": null,
+   "headers": {
+    "X-Key": "sec\nret"
+   },
+   "code": "invalid_param",
+   "field": "headers",
+   "message": "headers: a line end or a character no header takes"
+  },
+  {
+   "token": "sec\nret",
+   "headers": null,
+   "code": "invalid_param",
+   "field": "token",
+   "message": "token: a line end or a character no header takes"
+  },
+  {
+   "token": "сecret",
+   "headers": null,
+   "code": "invalid_param",
+   "field": "token",
+   "message": "token: a line end or a character no header takes"
+  }
+ ],
+ "fake": [
+  {
+   "recording": "yard-synthetic.ndjson",
+   "query": "/visits?min_s=0.0000001",
+   "status": 200
+  },
+  {
+   "recording": "yard-synthetic.ndjson",
+   "query": "/visits?min_s=1.00000000000000000001",
+   "status": 200
+  },
+  {
+   "recording": "yard-synthetic.ndjson",
+   "query": "/visits/weighbridge-V000017/path?step=3600",
+   "status": 200,
+   "points": 2
+  },
+  {
+   "recording": "yard-synthetic.ndjson",
+   "query": "/visits/weighbridge-V000017/path?step=0.00000000000000000001",
+   "status": 200,
+   "points": 2
+  },
+  {
+   "recording": "yard-synthetic.ndjson",
+   "query": "/visits?from=2030-01-01T00:00:00Z",
+   "status": 200,
+   "items": 0,
+   "from": "2030-01-01T00:00:00.000Z",
+   "to": "2030-01-01T00:00:00.000Z"
+  },
+  {
+   "recording": "yard-synthetic.ndjson",
+   "query": "/visits?to=2020-01-01T00:00:00Z",
+   "status": 200,
+   "items": 0,
+   "from": "2020-01-01T00:00:00.000Z",
+   "to": "2020-01-01T00:00:00.000Z"
+  },
+  {
+   "recording": "yard-synthetic.ndjson",
+   "query": "/events?from=2030-01-01T00:00:00Z",
+   "status": 200,
+   "items": 0,
+   "from": "2030-01-01T00:00:00.000Z",
+   "to": "2030-01-01T00:00:00.000Z"
+  },
+  {
+   "recording": "yard-synthetic.ndjson",
+   "query": "/visits?min_s=1.000000000000000000001",
+   "status": 400,
+   "code": "invalid_param",
+   "field": "min_s"
+  },
+  {
+   "recording": "yard-synthetic.ndjson",
+   "query": "/visits?min_s=100000000.5",
+   "status": 400,
+   "code": "invalid_param",
+   "field": "min_s"
+  },
+  {
+   "recording": "yard-synthetic.ndjson",
+   "query": "/visits?kind=boat&from=soon",
+   "status": 400,
+   "code": "invalid_param",
+   "field": "kind"
+  },
+  {
+   "recording": "yard-synthetic.ndjson",
+   "query": "/visits?limit=0&kind=boat",
+   "status": 400,
+   "code": "invalid_param",
+   "field": "kind"
+  },
+  {
+   "recording": "yard-synthetic.ndjson",
+   "query": "/visits?order=sideways&limit=0",
+   "status": 400,
+   "code": "invalid_param",
+   "field": "order"
+  },
+  {
+   "recording": "yard-synthetic.ndjson",
+   "query": "/visits?limit=0&from=soon",
+   "status": 400,
+   "code": "invalid_param",
+   "field": "limit"
+  },
+  {
+   "recording": "yard-synthetic.ndjson",
+   "query": "/events?kind=nope&visit=bad%20id",
+   "status": 400,
+   "code": "invalid_param",
+   "field": "visit"
+  },
+  {
+   "recording": "yard-synthetic.ndjson",
+   "query": "/events?kind=nope&limit=0",
+   "status": 400,
+   "code": "invalid_param",
+   "field": "kind"
+  },
+  {
+   "recording": "yard-synthetic.ndjson",
+   "query": "/events?order=x&limit=0",
+   "status": 400,
+   "code": "invalid_param",
+   "field": "order"
+  },
+  {
+   "recording": "yard-synthetic.ndjson",
+   "query": "/counts?min_s=x&from=2020-01-01T00:00:00Z&to=2026-12-03T00:00:00Z&bucket=hour",
+   "status": 400,
+   "code": "invalid_param",
+   "field": "bucket"
+  },
+  {
+   "recording": null,
+   "query": "/counts?min_s=x",
+   "status": 404,
+   "code": "no_data"
+  }
+ ]
+}

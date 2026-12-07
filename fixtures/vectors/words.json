@@ -1,0 +1,1707 @@
+{
+ "load": [
+  [
+   {
+    "state": "loaded",
+    "band": null
+   },
+   "loaded"
+  ],
+  [
+   {
+    "state": "loaded",
+    "band": [
+     50,
+     75
+    ]
+   },
+   "50-75 % full"
+  ],
+  [
+   {
+    "state": "loaded",
+    "band": [
+     10,
+     10
+    ]
+   },
+   "10 % full"
+  ],
+  [
+   {
+    "state": "loaded",
+    "band": [
+     0,
+     100
+    ]
+   },
+   "0-100 % full"
+  ],
+  [
+   {
+    "state": "loaded",
+    "band": [
+     49.5,
+     50.4
+    ]
+   },
+   "50 % full"
+  ],
+  [
+   {
+    "state": "loaded",
+    "band": [
+     75,
+     50
+    ]
+   },
+   "75-50 % full"
+  ],
+  [
+   {
+    "state": "loaded",
+    "band": [
+     0.5,
+     1.5
+    ]
+   },
+   "1-2 % full"
+  ],
+  [
+   {
+    "state": "empty",
+    "band": null
+   },
+   "empty"
+  ],
+  [
+   {
+    "state": "empty",
+    "band": [
+     50,
+     75
+    ]
+   },
+   "empty"
+  ],
+  [
+   {
+    "state": "empty",
+    "band": [
+     10,
+     10
+    ]
+   },
+   "empty"
+  ],
+  [
+   {
+    "state": "empty",
+    "band": [
+     0,
+     100
+    ]
+   },
+   "empty"
+  ],
+  [
+   {
+    "state": "empty",
+    "band": [
+     49.5,
+     50.4
+    ]
+   },
+   "empty"
+  ],
+  [
+   {
+    "state": "empty",
+    "band": [
+     75,
+     50
+    ]
+   },
+   "empty"
+  ],
+  [
+   {
+    "state": "empty",
+    "band": [
+     0.5,
+     1.5
+    ]
+   },
+   "empty"
+  ],
+  [
+   {
+    "state": "covered",
+    "band": null
+   },
+   "covered"
+  ],
+  [
+   {
+    "state": "covered",
+    "band": [
+     50,
+     75
+    ]
+   },
+   "covered"
+  ],
+  [
+   {
+    "state": "covered",
+    "band": [
+     10,
+     10
+    ]
+   },
+   "covered"
+  ],
+  [
+   {
+    "state": "covered",
+    "band": [
+     0,
+     100
+    ]
+   },
+   "covered"
+  ],
+  [
+   {
+    "state": "covered",
+    "band": [
+     49.5,
+     50.4
+    ]
+   },
+   "covered"
+  ],
+  [
+   {
+    "state": "covered",
+    "band": [
+     75,
+     50
+    ]
+   },
+   "covered"
+  ],
+  [
+   {
+    "state": "covered",
+    "band": [
+     0.5,
+     1.5
+    ]
+   },
+   "covered"
+  ],
+  [
+   {
+    "state": "hidden",
+    "band": null
+   },
+   "not visible"
+  ],
+  [
+   {
+    "state": "hidden",
+    "band": [
+     50,
+     75
+    ]
+   },
+   "not visible"
+  ],
+  [
+   {
+    "state": "hidden",
+    "band": [
+     10,
+     10
+    ]
+   },
+   "not visible"
+  ],
+  [
+   {
+    "state": "hidden",
+    "band": [
+     0,
+     100
+    ]
+   },
+   "not visible"
+  ],
+  [
+   {
+    "state": "hidden",
+    "band": [
+     49.5,
+     50.4
+    ]
+   },
+   "not visible"
+  ],
+  [
+   {
+    "state": "hidden",
+    "band": [
+     75,
+     50
+    ]
+   },
+   "not visible"
+  ],
+  [
+   {
+    "state": "hidden",
+    "band": [
+     0.5,
+     1.5
+    ]
+   },
+   "not visible"
+  ],
+  [
+   {
+    "state": null,
+    "band": null
+   },
+   null
+  ],
+  [
+   {
+    "state": null,
+    "band": [
+     50,
+     75
+    ]
+   },
+   null
+  ],
+  [
+   {
+    "state": null,
+    "band": [
+     10,
+     10
+    ]
+   },
+   null
+  ],
+  [
+   {
+    "state": null,
+    "band": [
+     0,
+     100
+    ]
+   },
+   null
+  ],
+  [
+   {
+    "state": null,
+    "band": [
+     49.5,
+     50.4
+    ]
+   },
+   null
+  ],
+  [
+   {
+    "state": null,
+    "band": [
+     75,
+     50
+    ]
+   },
+   null
+  ],
+  [
+   {
+    "state": null,
+    "band": [
+     0.5,
+     1.5
+    ]
+   },
+   null
+  ],
+  [
+   {
+    "state": "",
+    "band": null
+   },
+   null
+  ],
+  [
+   {
+    "state": "",
+    "band": [
+     50,
+     75
+    ]
+   },
+   null
+  ],
+  [
+   {
+    "state": "",
+    "band": [
+     10,
+     10
+    ]
+   },
+   null
+  ],
+  [
+   {
+    "state": "",
+    "band": [
+     0,
+     100
+    ]
+   },
+   null
+  ],
+  [
+   {
+    "state": "",
+    "band": [
+     49.5,
+     50.4
+    ]
+   },
+   null
+  ],
+  [
+   {
+    "state": "",
+    "band": [
+     75,
+     50
+    ]
+   },
+   null
+  ],
+  [
+   {
+    "state": "",
+    "band": [
+     0.5,
+     1.5
+    ]
+   },
+   null
+  ],
+  [
+   {
+    "state": "half_full",
+    "band": null
+   },
+   "half full"
+  ],
+  [
+   {
+    "state": "half_full",
+    "band": [
+     50,
+     75
+    ]
+   },
+   "half full"
+  ],
+  [
+   {
+    "state": "half_full",
+    "band": [
+     10,
+     10
+    ]
+   },
+   "half full"
+  ],
+  [
+   {
+    "state": "half_full",
+    "band": [
+     0,
+     100
+    ]
+   },
+   "half full"
+  ],
+  [
+   {
+    "state": "half_full",
+    "band": [
+     49.5,
+     50.4
+    ]
+   },
+   "half full"
+  ],
+  [
+   {
+    "state": "half_full",
+    "band": [
+     75,
+     50
+    ]
+   },
+   "half full"
+  ],
+  [
+   {
+    "state": "half_full",
+    "band": [
+     0.5,
+     1.5
+    ]
+   },
+   "half full"
+  ]
+ ],
+ "cargo": [
+  [
+   {
+    "kind": "block_trays",
+    "count": null,
+    "fixed": true
+   },
+   "block trays, number not known"
+  ],
+  [
+   {
+    "kind": "block_trays",
+    "count": null,
+    "fixed": false
+   },
+   "block trays, number not known"
+  ],
+  [
+   {
+    "kind": "block_trays",
+    "count": 0,
+    "fixed": true
+   },
+   "0 block trays"
+  ],
+  [
+   {
+    "kind": "block_trays",
+    "count": 0,
+    "fixed": false
+   },
+   "about 0 block trays"
+  ],
+  [
+   {
+    "kind": "block_trays",
+    "count": 1,
+    "fixed": true
+   },
+   "1 block tray"
+  ],
+  [
+   {
+    "kind": "block_trays",
+    "count": 1,
+    "fixed": false
+   },
+   "about 1 block tray"
+  ],
+  [
+   {
+    "kind": "block_trays",
+    "count": 14,
+    "fixed": true
+   },
+   "14 block trays"
+  ],
+  [
+   {
+    "kind": "block_trays",
+    "count": 14,
+    "fixed": false
+   },
+   "about 14 block trays"
+  ],
+  [
+   {
+    "kind": "bulk",
+    "count": null,
+    "fixed": true
+   },
+   "bulk load"
+  ],
+  [
+   {
+    "kind": "bulk",
+    "count": null,
+    "fixed": false
+   },
+   "bulk load"
+  ],
+  [
+   {
+    "kind": "bulk",
+    "count": 0,
+    "fixed": true
+   },
+   "bulk load, 0"
+  ],
+  [
+   {
+    "kind": "bulk",
+    "count": 0,
+    "fixed": false
+   },
+   "bulk load, 0"
+  ],
+  [
+   {
+    "kind": "bulk",
+    "count": 1,
+    "fixed": true
+   },
+   "bulk load, 1"
+  ],
+  [
+   {
+    "kind": "bulk",
+    "count": 1,
+    "fixed": false
+   },
+   "bulk load, 1"
+  ],
+  [
+   {
+    "kind": "bulk",
+    "count": 14,
+    "fixed": true
+   },
+   "bulk load, 14"
+  ],
+  [
+   {
+    "kind": "bulk",
+    "count": 14,
+    "fixed": false
+   },
+   "bulk load, 14"
+  ],
+  [
+   {
+    "kind": "empty_bed",
+    "count": null,
+    "fixed": true
+   },
+   "empty bed"
+  ],
+  [
+   {
+    "kind": "empty_bed",
+    "count": null,
+    "fixed": false
+   },
+   "empty bed"
+  ],
+  [
+   {
+    "kind": "empty_bed",
+    "count": 0,
+    "fixed": true
+   },
+   "empty bed, 0"
+  ],
+  [
+   {
+    "kind": "empty_bed",
+    "count": 0,
+    "fixed": false
+   },
+   "empty bed, 0"
+  ],
+  [
+   {
+    "kind": "empty_bed",
+    "count": 1,
+    "fixed": true
+   },
+   "empty bed, 1"
+  ],
+  [
+   {
+    "kind": "empty_bed",
+    "count": 1,
+    "fixed": false
+   },
+   "empty bed, 1"
+  ],
+  [
+   {
+    "kind": "empty_bed",
+    "count": 14,
+    "fixed": true
+   },
+   "empty bed, 14"
+  ],
+  [
+   {
+    "kind": "empty_bed",
+    "count": 14,
+    "fixed": false
+   },
+   "empty bed, 14"
+  ],
+  [
+   {
+    "kind": "covered",
+    "count": null,
+    "fixed": true
+   },
+   "covered load"
+  ],
+  [
+   {
+    "kind": "covered",
+    "count": null,
+    "fixed": false
+   },
+   "covered load"
+  ],
+  [
+   {
+    "kind": "covered",
+    "count": 0,
+    "fixed": true
+   },
+   "covered load, 0"
+  ],
+  [
+   {
+    "kind": "covered",
+    "count": 0,
+    "fixed": false
+   },
+   "covered load, 0"
+  ],
+  [
+   {
+    "kind": "covered",
+    "count": 1,
+    "fixed": true
+   },
+   "covered load, 1"
+  ],
+  [
+   {
+    "kind": "covered",
+    "count": 1,
+    "fixed": false
+   },
+   "covered load, 1"
+  ],
+  [
+   {
+    "kind": "covered",
+    "count": 14,
+    "fixed": true
+   },
+   "covered load, 14"
+  ],
+  [
+   {
+    "kind": "covered",
+    "count": 14,
+    "fixed": false
+   },
+   "covered load, 14"
+  ],
+  [
+   {
+    "kind": "closed_body",
+    "count": null,
+    "fixed": true
+   },
+   "closed body"
+  ],
+  [
+   {
+    "kind": "closed_body",
+    "count": null,
+    "fixed": false
+   },
+   "closed body"
+  ],
+  [
+   {
+    "kind": "closed_body",
+    "count": 0,
+    "fixed": true
+   },
+   "closed body, 0"
+  ],
+  [
+   {
+    "kind": "closed_body",
+    "count": 0,
+    "fixed": false
+   },
+   "closed body, 0"
+  ],
+  [
+   {
+    "kind": "closed_body",
+    "count": 1,
+    "fixed": true
+   },
+   "closed body, 1"
+  ],
+  [
+   {
+    "kind": "closed_body",
+    "count": 1,
+    "fixed": false
+   },
+   "closed body, 1"
+  ],
+  [
+   {
+    "kind": "closed_body",
+    "count": 14,
+    "fixed": true
+   },
+   "closed body, 14"
+  ],
+  [
+   {
+    "kind": "closed_body",
+    "count": 14,
+    "fixed": false
+   },
+   "closed body, 14"
+  ],
+  [
+   {
+    "kind": "other_cargo",
+    "count": null,
+    "fixed": true
+   },
+   "other cargo"
+  ],
+  [
+   {
+    "kind": "other_cargo",
+    "count": null,
+    "fixed": false
+   },
+   "other cargo"
+  ],
+  [
+   {
+    "kind": "other_cargo",
+    "count": 0,
+    "fixed": true
+   },
+   "other cargo, 0"
+  ],
+  [
+   {
+    "kind": "other_cargo",
+    "count": 0,
+    "fixed": false
+   },
+   "other cargo, 0"
+  ],
+  [
+   {
+    "kind": "other_cargo",
+    "count": 1,
+    "fixed": true
+   },
+   "other cargo, 1"
+  ],
+  [
+   {
+    "kind": "other_cargo",
+    "count": 1,
+    "fixed": false
+   },
+   "other cargo, 1"
+  ],
+  [
+   {
+    "kind": "other_cargo",
+    "count": 14,
+    "fixed": true
+   },
+   "other cargo, 14"
+  ],
+  [
+   {
+    "kind": "other_cargo",
+    "count": 14,
+    "fixed": false
+   },
+   "other cargo, 14"
+  ],
+  [
+   {
+    "kind": "no_cargo_area",
+    "count": null,
+    "fixed": true
+   },
+   null
+  ],
+  [
+   {
+    "kind": "no_cargo_area",
+    "count": null,
+    "fixed": false
+   },
+   null
+  ],
+  [
+   {
+    "kind": "no_cargo_area",
+    "count": 0,
+    "fixed": true
+   },
+   null
+  ],
+  [
+   {
+    "kind": "no_cargo_area",
+    "count": 0,
+    "fixed": false
+   },
+   null
+  ],
+  [
+   {
+    "kind": "no_cargo_area",
+    "count": 1,
+    "fixed": true
+   },
+   null
+  ],
+  [
+   {
+    "kind": "no_cargo_area",
+    "count": 1,
+    "fixed": false
+   },
+   null
+  ],
+  [
+   {
+    "kind": "no_cargo_area",
+    "count": 14,
+    "fixed": true
+   },
+   null
+  ],
+  [
+   {
+    "kind": "no_cargo_area",
+    "count": 14,
+    "fixed": false
+   },
+   null
+  ],
+  [
+   {
+    "kind": "big_bags",
+    "count": null,
+    "fixed": true
+   },
+   "big bags"
+  ],
+  [
+   {
+    "kind": "big_bags",
+    "count": null,
+    "fixed": false
+   },
+   "big bags"
+  ],
+  [
+   {
+    "kind": "big_bags",
+    "count": 0,
+    "fixed": true
+   },
+   "big bags, 0"
+  ],
+  [
+   {
+    "kind": "big_bags",
+    "count": 0,
+    "fixed": false
+   },
+   "big bags, 0"
+  ],
+  [
+   {
+    "kind": "big_bags",
+    "count": 1,
+    "fixed": true
+   },
+   "big bags, 1"
+  ],
+  [
+   {
+    "kind": "big_bags",
+    "count": 1,
+    "fixed": false
+   },
+   "big bags, 1"
+  ],
+  [
+   {
+    "kind": "big_bags",
+    "count": 14,
+    "fixed": true
+   },
+   "big bags, 14"
+  ],
+  [
+   {
+    "kind": "big_bags",
+    "count": 14,
+    "fixed": false
+   },
+   "big bags, 14"
+  ],
+  [
+   {
+    "kind": "",
+    "count": null,
+    "fixed": true
+   },
+   null
+  ],
+  [
+   {
+    "kind": "",
+    "count": null,
+    "fixed": false
+   },
+   null
+  ],
+  [
+   {
+    "kind": "",
+    "count": 0,
+    "fixed": true
+   },
+   null
+  ],
+  [
+   {
+    "kind": "",
+    "count": 0,
+    "fixed": false
+   },
+   null
+  ],
+  [
+   {
+    "kind": "",
+    "count": 1,
+    "fixed": true
+   },
+   null
+  ],
+  [
+   {
+    "kind": "",
+    "count": 1,
+    "fixed": false
+   },
+   null
+  ],
+  [
+   {
+    "kind": "",
+    "count": 14,
+    "fixed": true
+   },
+   null
+  ],
+  [
+   {
+    "kind": "",
+    "count": 14,
+    "fixed": false
+   },
+   null
+  ],
+  [
+   {
+    "kind": null,
+    "count": null,
+    "fixed": true
+   },
+   null
+  ],
+  [
+   {
+    "kind": null,
+    "count": null,
+    "fixed": false
+   },
+   null
+  ],
+  [
+   {
+    "kind": null,
+    "count": 0,
+    "fixed": true
+   },
+   null
+  ],
+  [
+   {
+    "kind": null,
+    "count": 0,
+    "fixed": false
+   },
+   null
+  ],
+  [
+   {
+    "kind": null,
+    "count": 1,
+    "fixed": true
+   },
+   null
+  ],
+  [
+   {
+    "kind": null,
+    "count": 1,
+    "fixed": false
+   },
+   null
+  ],
+  [
+   {
+    "kind": null,
+    "count": 14,
+    "fixed": true
+   },
+   null
+  ],
+  [
+   {
+    "kind": null,
+    "count": 14,
+    "fixed": false
+   },
+   null
+  ]
+ ],
+ "noun": [
+  [
+   "semi_trailer",
+   "vehicle",
+   "semi-trailer"
+  ],
+  [
+   "semi_trailer",
+   "person",
+   "semi-trailer"
+  ],
+  [
+   "semi_trailer",
+   "odd_kind",
+   "semi-trailer"
+  ],
+  [
+   "semi_trailer",
+   "",
+   "semi-trailer"
+  ],
+  [
+   "semi_trailer",
+   null,
+   "semi-trailer"
+  ],
+  [
+   "straight_truck",
+   "vehicle",
+   "straight truck"
+  ],
+  [
+   "straight_truck",
+   "person",
+   "straight truck"
+  ],
+  [
+   "straight_truck",
+   "odd_kind",
+   "straight truck"
+  ],
+  [
+   "straight_truck",
+   "",
+   "straight truck"
+  ],
+  [
+   "straight_truck",
+   null,
+   "straight truck"
+  ],
+  [
+   "pickup",
+   "vehicle",
+   "pickup truck"
+  ],
+  [
+   "pickup",
+   "person",
+   "pickup truck"
+  ],
+  [
+   "pickup",
+   "odd_kind",
+   "pickup truck"
+  ],
+  [
+   "pickup",
+   "",
+   "pickup truck"
+  ],
+  [
+   "pickup",
+   null,
+   "pickup truck"
+  ],
+  [
+   "car",
+   "vehicle",
+   "car"
+  ],
+  [
+   "car",
+   "person",
+   "car"
+  ],
+  [
+   "car",
+   "odd_kind",
+   "car"
+  ],
+  [
+   "car",
+   "",
+   "car"
+  ],
+  [
+   "car",
+   null,
+   "car"
+  ],
+  [
+   "utv",
+   "vehicle",
+   "UTV"
+  ],
+  [
+   "utv",
+   "person",
+   "UTV"
+  ],
+  [
+   "utv",
+   "odd_kind",
+   "UTV"
+  ],
+  [
+   "utv",
+   "",
+   "UTV"
+  ],
+  [
+   "utv",
+   null,
+   "UTV"
+  ],
+  [
+   "skid_steer",
+   "vehicle",
+   "skid-steer"
+  ],
+  [
+   "skid_steer",
+   "person",
+   "skid-steer"
+  ],
+  [
+   "skid_steer",
+   "odd_kind",
+   "skid-steer"
+  ],
+  [
+   "skid_steer",
+   "",
+   "skid-steer"
+  ],
+  [
+   "skid_steer",
+   null,
+   "skid-steer"
+  ],
+  [
+   "wheel_loader",
+   "vehicle",
+   "wheel loader"
+  ],
+  [
+   "wheel_loader",
+   "person",
+   "wheel loader"
+  ],
+  [
+   "wheel_loader",
+   "odd_kind",
+   "wheel loader"
+  ],
+  [
+   "wheel_loader",
+   "",
+   "wheel loader"
+  ],
+  [
+   "wheel_loader",
+   null,
+   "wheel loader"
+  ],
+  [
+   "tractor",
+   "vehicle",
+   "tractor"
+  ],
+  [
+   "tractor",
+   "person",
+   "tractor"
+  ],
+  [
+   "tractor",
+   "odd_kind",
+   "tractor"
+  ],
+  [
+   "tractor",
+   "",
+   "tractor"
+  ],
+  [
+   "tractor",
+   null,
+   "tractor"
+  ],
+  [
+   "forklift",
+   "vehicle",
+   "forklift"
+  ],
+  [
+   "forklift",
+   "person",
+   "forklift"
+  ],
+  [
+   "forklift",
+   "odd_kind",
+   "forklift"
+  ],
+  [
+   "forklift",
+   "",
+   "forklift"
+  ],
+  [
+   "forklift",
+   null,
+   "forklift"
+  ],
+  [
+   "other_machinery",
+   "vehicle",
+   "machine"
+  ],
+  [
+   "other_machinery",
+   "person",
+   "machine"
+  ],
+  [
+   "other_machinery",
+   "odd_kind",
+   "machine"
+  ],
+  [
+   "other_machinery",
+   "",
+   "machine"
+  ],
+  [
+   "other_machinery",
+   null,
+   "machine"
+  ],
+  [
+   "freight_rail_wagon",
+   "vehicle",
+   "rail wagon"
+  ],
+  [
+   "freight_rail_wagon",
+   "person",
+   "rail wagon"
+  ],
+  [
+   "freight_rail_wagon",
+   "odd_kind",
+   "rail wagon"
+  ],
+  [
+   "freight_rail_wagon",
+   "",
+   "rail wagon"
+  ],
+  [
+   "freight_rail_wagon",
+   null,
+   "rail wagon"
+  ],
+  [
+   "locomotive",
+   "vehicle",
+   "locomotive"
+  ],
+  [
+   "locomotive",
+   "person",
+   "locomotive"
+  ],
+  [
+   "locomotive",
+   "odd_kind",
+   "locomotive"
+  ],
+  [
+   "locomotive",
+   "",
+   "locomotive"
+  ],
+  [
+   "locomotive",
+   null,
+   "locomotive"
+  ],
+  [
+   "human",
+   "vehicle",
+   "person"
+  ],
+  [
+   "human",
+   "person",
+   "person"
+  ],
+  [
+   "human",
+   "odd_kind",
+   "person"
+  ],
+  [
+   "human",
+   "",
+   "person"
+  ],
+  [
+   "human",
+   null,
+   "person"
+  ],
+  [
+   "concrete_mixer",
+   "vehicle",
+   "concrete mixer"
+  ],
+  [
+   "concrete_mixer",
+   "person",
+   "concrete mixer"
+  ],
+  [
+   "concrete_mixer",
+   "odd_kind",
+   "concrete mixer"
+  ],
+  [
+   "concrete_mixer",
+   "",
+   "concrete mixer"
+  ],
+  [
+   "concrete_mixer",
+   null,
+   "concrete mixer"
+  ],
+  [
+   "excavator",
+   "vehicle",
+   "excavator"
+  ],
+  [
+   "excavator",
+   "person",
+   "excavator"
+  ],
+  [
+   "excavator",
+   "odd_kind",
+   "excavator"
+  ],
+  [
+   "excavator",
+   "",
+   "excavator"
+  ],
+  [
+   "excavator",
+   null,
+   "excavator"
+  ],
+  [
+   "",
+   "vehicle",
+   "vehicle"
+  ],
+  [
+   "",
+   "person",
+   "person"
+  ],
+  [
+   "",
+   "odd_kind",
+   "odd kind"
+  ],
+  [
+   "",
+   "",
+   "object"
+  ],
+  [
+   "",
+   null,
+   "object"
+  ],
+  [
+   null,
+   "vehicle",
+   "vehicle"
+  ],
+  [
+   null,
+   "person",
+   "person"
+  ],
+  [
+   null,
+   "odd_kind",
+   "odd kind"
+  ],
+  [
+   null,
+   "",
+   "object"
+  ],
+  [
+   null,
+   null,
+   "object"
+  ]
+ ],
+ "plural": [
+  [
+   "semi_trailer",
+   "semi-trailers"
+  ],
+  [
+   "straight_truck",
+   "straight trucks"
+  ],
+  [
+   "pickup",
+   "pickup trucks"
+  ],
+  [
+   "car",
+   "cars"
+  ],
+  [
+   "utv",
+   "UTVs"
+  ],
+  [
+   "skid_steer",
+   "skid-steers"
+  ],
+  [
+   "wheel_loader",
+   "wheel loaders"
+  ],
+  [
+   "tractor",
+   "tractors"
+  ],
+  [
+   "forklift",
+   "forklifts"
+  ],
+  [
+   "other_machinery",
+   "machines"
+  ],
+  [
+   "freight_rail_wagon",
+   "rail wagons"
+  ],
+  [
+   "locomotive",
+   "locomotives"
+  ],
+  [
+   "human",
+   "people"
+  ],
+  [
+   "concrete_mixer",
+   "concrete mixers"
+  ],
+  [
+   "excavator",
+   "excavators"
+  ]
+ ],
+ "kind": [
+  [
+   "vehicle",
+   "vehicles"
+  ],
+  [
+   "person",
+   "people"
+  ],
+  [
+   null,
+   "vehicles and people"
+  ],
+  [
+   "odd_kind",
+   "odd kinds"
+  ]
+ ],
+ "join": [
+  [
+   [
+    "a"
+   ],
+   "a"
+  ],
+  [
+   [
+    "a",
+    "b"
+   ],
+   "a and b"
+  ],
+  [
+   [
+    "a",
+    "b",
+    "c"
+   ],
+   "a, b and c"
+  ],
+  [
+   [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "a, b, c and d"
+  ]
+ ],
+ "ranked": [
+  [
+   {
+    "a": 1,
+    "b": 2,
+    "c": 1
+   },
+   [
+    [
+     "b",
+     2
+    ],
+    [
+     "a",
+     1
+    ],
+    [
+     "c",
+     1
+    ]
+   ]
+  ],
+  [
+   {
+    "z": 5,
+    "Z": 5,
+    "ä": 5,
+    "_": 5
+   },
+   [
+    [
+     "Z",
+     5
+    ],
+    [
+     "_",
+     5
+    ],
+    [
+     "z",
+     5
+    ],
+    [
+     "ä",
+     5
+    ]
+   ]
+  ],
+  [
+   {},
+   []
+  ]
+ ]
+}

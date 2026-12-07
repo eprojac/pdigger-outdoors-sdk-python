@@ -1,0 +1,12 @@
+# HELP x y
+a 1
+b{l="1"} 2.5
+c{l="a\"b\\c\nd",m=""} 3 
+bad
+e{l=1} 4
+f{l="x} 5
+g{l="x"}} 6
+h NaN
+i +Inf
+j 1 2 x
+{l="x"} 7

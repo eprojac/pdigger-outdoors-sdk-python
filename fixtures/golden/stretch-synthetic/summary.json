@@ -1,0 +1,131 @@
+{
+ "vehicle": {
+  "visits": 6,
+  "vehicles": 6,
+  "people": 0,
+  "open": 1,
+  "closed": 5,
+  "complete": 1,
+  "not_complete": 4,
+  "first": "2026-12-03T06:05:00.000Z",
+  "last": "2026-12-03T06:59:05.000Z",
+  "types": {
+   "car": 1,
+   "wheel_loader": 1,
+   "unknown": 1,
+   "semi_trailer": 2,
+   "forklift": 1
+  },
+  "loads": {
+   "hidden": 1,
+   "unknown": 1,
+   "covered": 1,
+   "loaded": 1
+  },
+  "load_changes": {
+   "unknown": 3
+  },
+  "mean_s": 868.72,
+  "longest_s": 3245.0,
+  "longest_id": "weighbridge-V000021",
+  "stops": 7,
+  "stopped_s": 877.3,
+  "stop_zones": {
+   "Scale": 4,
+   "Queue": 2
+  },
+  "cameras": {
+   "cam-a": 3,
+   "cam-c": 2,
+   "cam-b": 5
+  },
+  "places": {
+   "weighbridge": 6
+  },
+  "doubts": {
+   "first_seen_inside": 1,
+   "type_not_sure": 2,
+   "gap": 1,
+   "alignment": 1,
+   "lost_inside": 1,
+   "stream_ended": 1,
+   "load_not_sure": 1
+  }
+ },
+ "person": {
+  "visits": 0,
+  "vehicles": 0,
+  "people": 0,
+  "open": 0,
+  "closed": 0,
+  "complete": 0,
+  "not_complete": 0,
+  "first": null,
+  "last": null,
+  "types": {},
+  "loads": {},
+  "load_changes": {},
+  "mean_s": null,
+  "longest_s": null,
+  "longest_id": null,
+  "stops": 0,
+  "stopped_s": 0.0,
+  "stop_zones": {},
+  "cameras": {},
+  "places": {},
+  "doubts": {}
+ },
+ "all": {
+  "visits": 6,
+  "vehicles": 6,
+  "people": 0,
+  "open": 1,
+  "closed": 5,
+  "complete": 1,
+  "not_complete": 4,
+  "first": "2026-12-03T06:05:00.000Z",
+  "last": "2026-12-03T06:59:05.000Z",
+  "types": {
+   "car": 1,
+   "wheel_loader": 1,
+   "unknown": 1,
+   "semi_trailer": 2,
+   "forklift": 1
+  },
+  "loads": {
+   "hidden": 1,
+   "unknown": 1,
+   "covered": 1,
+   "loaded": 1
+  },
+  "load_changes": {
+   "unknown": 3
+  },
+  "mean_s": 868.72,
+  "longest_s": 3245.0,
+  "longest_id": "weighbridge-V000021",
+  "stops": 7,
+  "stopped_s": 877.3,
+  "stop_zones": {
+   "Scale": 4,
+   "Queue": 2
+  },
+  "cameras": {
+   "cam-a": 3,
+   "cam-c": 2,
+   "cam-b": 5
+  },
+  "places": {
+   "weighbridge": 6
+  },
+  "doubts": {
+   "first_seen_inside": 1,
+   "type_not_sure": 2,
+   "gap": 1,
+   "alignment": 1,
+   "lost_inside": 1,
+   "stream_ended": 1,
+   "load_not_sure": 1
+  }
+ }
+}

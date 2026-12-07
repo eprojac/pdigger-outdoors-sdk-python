@@ -1,0 +1,24 @@
+all places, vehicles, 2026-11-12 05:00:00Z to 05:30:00Z: 3 came, 3 left, stay 5 min 20 s on average, 10 min at most
+  types: 2 dump trucks, 1 car
+all places, vehicles, 2026-11-12 05:00:00Z to 05:30:00Z: 3 came, 3 left, stay 5 min 20 s on average, 10 min at most
+  types: 2 dump trucks, 1 car
+all places, people, 2026-11-12 05:00:00Z to 05:30:00Z: 1 came, 1 left, stay 3 s on average, 3 s at most
+  types: 1 person
+all places, people, 2026-11-12 05:00:00Z to 05:30:00Z: 1 came, 1 left, stay 3 s on average, 3 s at most
+  types: 1 person
+all places, vehicles and people, 2026-11-12 05:00:00Z to 05:30:00Z: 4 came, 4 left, stay 4 min 1 s on average, 10 min at most
+  types: 2 dump trucks, 1 car, 1 person
+all places, vehicles and people, 2026-11-12 05:00:00Z to 05:30:00Z: 4 came, 4 left, stay 4 min 1 s on average, 10 min at most
+  types: 2 dump trucks, 1 car, 1 person
+quarry, vehicles, 2026-11-12 05:00:00Z to 05:30:00Z: 3 came, 3 left, stay 5 min 20 s on average, 10 min at most
+  types: 2 dump trucks, 1 car
+quarry, vehicles, 2026-11-12 05:00:00Z to 05:30:00Z: 3 came, 3 left, stay 5 min 20 s on average, 10 min at most
+  types: 2 dump trucks, 1 car
+quarry, people, 2026-11-12 05:00:00Z to 05:30:00Z: 1 came, 1 left, stay 3 s on average, 3 s at most
+  types: 1 person
+quarry, people, 2026-11-12 05:00:00Z to 05:30:00Z: 1 came, 1 left, stay 3 s on average, 3 s at most
+  types: 1 person
+quarry, vehicles and people, 2026-11-12 05:00:00Z to 05:30:00Z: 4 came, 4 left, stay 4 min 1 s on average, 10 min at most
+  types: 2 dump trucks, 1 car, 1 person
+quarry, vehicles and people, 2026-11-12 05:00:00Z to 05:30:00Z: 4 came, 4 left, stay 4 min 1 s on average, 10 min at most
+  types: 2 dump trucks, 1 car, 1 person

@@ -1,0 +1,50 @@
+weighbridge, 2026-12-03 06:20:00Z, from history: 2 vehicles
+  car weighbridge-V000021, seen by cam-a and cam-c
+  wheel loader weighbridge-V000022, load not visible, seen by cam-c and cam-b
+weighbridge, 2026-12-03 06:23:30Z, from history: 1 vehicle
+  car weighbridge-V000021, seen by cam-a and cam-c
+weighbridge, 2026-12-03 06:27:00Z, from history: 1 vehicle
+  car weighbridge-V000021, seen by cam-a and cam-c
+weighbridge, 2026-12-03 06:30:30Z, from history: 2 vehicles
+  car weighbridge-V000021, seen by cam-a and cam-c
+  semi-trailer weighbridge-V000025, seen by cam-a and cam-b
+  cameras only roughly aligned
+weighbridge, 2026-12-03 06:34:00Z, from history: 2 vehicles
+  car weighbridge-V000021, seen by cam-a and cam-c
+  semi-trailer weighbridge-V000025, standing for 3 min 20 s, seen by cam-a and cam-b
+weighbridge, 2026-12-03 06:37:30Z, from history: 1 vehicle
+  car weighbridge-V000021, seen by cam-a and cam-c
+weighbridge, 2026-12-03 06:41:00Z, from history: 1 vehicle
+  car weighbridge-V000021, seen by cam-a and cam-c
+weighbridge, 2026-12-03 06:44:30Z, from history: 1 vehicle
+  car weighbridge-V000021, seen by cam-a and cam-c
+weighbridge, 2026-12-03 06:48:00Z, from history: 1 vehicle
+  car weighbridge-V000021, seen by cam-a and cam-c
+weighbridge, 2026-12-03 06:51:30Z, from history: 1 vehicle
+  car weighbridge-V000021, seen by cam-a and cam-c
+weighbridge, 2026-12-03 06:55:00Z, from history: 2 vehicles
+  car weighbridge-V000021, seen by cam-a and cam-c
+  semi-trailer weighbridge-V000027, standing for 2 min 38 s, on Scale, 25-50 % full, about 12 block trays, seen by cam-a and cam-b
+loading-yard: no_data
+north-gate, 2026-12-03 06:20:00Z, from history: nothing there
+  cameras still learning how they fit together
+north-gate, 2026-12-03 06:23:30Z, from history: nothing there
+  cameras still learning how they fit together
+north-gate, 2026-12-03 06:27:00Z, from history: nothing there
+  cameras still learning how they fit together
+north-gate, 2026-12-03 06:30:30Z, from history: nothing there
+  cameras still learning how they fit together
+north-gate, 2026-12-03 06:34:00Z, from history: nothing there
+  cameras still learning how they fit together
+north-gate, 2026-12-03 06:37:30Z, from history: nothing there
+  cameras still learning how they fit together
+north-gate, 2026-12-03 06:41:00Z, from history: nothing there
+  cameras still learning how they fit together
+north-gate, 2026-12-03 06:44:30Z, from history: nothing there
+  cameras still learning how they fit together
+north-gate, 2026-12-03 06:48:00Z, from history: nothing there
+  cameras still learning how they fit together
+north-gate, 2026-12-03 06:51:30Z, from history: nothing there
+  cameras still learning how they fit together
+north-gate, 2026-12-03 06:55:00Z, from history: nothing there
+  cameras still learning how they fit together

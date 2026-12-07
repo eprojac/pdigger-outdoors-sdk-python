@@ -1,0 +1,23 @@
+# The tests, as `make test` runs them, with no network:
+#   docker build -t pdigger-outdoors-sdk-python-test -f Dockerfile.test .
+#   docker run --rm --network none pdigger-outdoors-sdk-python-test
+# The base is Python 3.12 (python:3.12-slim), pinned by its digest.
+FROM python:3.12-slim@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b
+
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1 \
+    PIP_DISABLE_PIP_VERSION_CHECK=1 \
+    PIP_NO_CACHE_DIR=1 \
+    PIP_ROOT_USER_ACTION=ignore
+
+# the tests run as a user without rights who owns the source tree (caches and coverage data are written there)
+RUN useradd --create-home --uid 10001 tester && install -d -o tester /sdk
+WORKDIR /sdk
+
+COPY requirements-test.txt ./
+RUN pip install -r requirements-test.txt && pip check
+
+COPY --chown=tester . .
+
+USER tester
+CMD ["sh", "tools/test.sh"]

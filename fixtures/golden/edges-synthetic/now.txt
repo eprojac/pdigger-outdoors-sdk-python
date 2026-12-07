@@ -1,0 +1,102 @@
+ünï-yard, 2026-11-30 23:59:58Z, from history: 14 vehicles
+  semi-trailer e-V000, seen by cam "x" and cam/y
+  car e-V001, seen by cam "x" and cam/y
+  concrete mixer e-V002, seen by cam "x" and cam/y
+  excavator e-V003, seen by cam "x" and cam/y
+  UTV e-V004, seen by cam "x" and cam/y
+  vehicle e-V005, seen by cam "x" and cam/y
+  vehicle e-V006, seen by cam "x" and cam/y
+  semi-trailer e-V007, seen by cam "x" and cam/y
+  car e-V008, seen by cam "x" and cam/y
+  concrete mixer e-V009, seen by cam "x" and cam/y
+  excavator e-V010, seen by cam "x" and cam/y
+  UTV e-V011, seen by cam "x" and cam/y
+  vehicle e-V012, seen by cam "x" and cam/y
+  vehicle e-V013, seen by cam "x" and cam/y
+ünï-yard, 2026-12-01 05:33:18Z, from history: 3 vehicles
+  UTV e-V011, seen by cam "x" and cam/y
+  vehicle e-V012, seen by cam "x" and cam/y
+  vehicle e-V013, seen by cam "x" and cam/y
+  cameras only roughly aligned
+ünï-yard, 2026-12-01 11:06:38Z, from history: 3 vehicles
+  UTV e-V011, seen by cam "x" and cam/y
+  vehicle e-V012, seen by cam "x" and cam/y
+  vehicle e-V013, seen by cam "x" and cam/y
+  cameras only roughly aligned
+ünï-yard, 2026-12-01 16:39:58Z, from history: 6 vehicles
+  UTV e-V011, seen by cam "x" and cam/y
+  vehicle e-V012, seen by cam "x" and cam/y
+  vehicle e-V013, seen by cam "x" and cam/y
+  semi-trailer e-open, standing for 4 h 39 min, on Größe <1> & more and nameless, last seen 12:00:03Z
+  semi-trailer e-open-notes, last seen 12:00:02Z
+  semi-trailer e-open-told, last seen 12:00:02Z
+ünï-yard, 2026-12-01 22:13:18Z, from history: 6 vehicles
+  UTV e-V011, seen by cam "x" and cam/y
+  vehicle e-V012, seen by cam "x" and cam/y
+  vehicle e-V013, seen by cam "x" and cam/y
+  semi-trailer e-open, standing for 10 h 13 min, on Größe <1> & more and nameless, last seen 12:00:03Z
+  semi-trailer e-open-notes, last seen 12:00:02Z
+  semi-trailer e-open-told, last seen 12:00:02Z
+ünï-yard, 2026-12-02 03:46:38Z, from history: 4 vehicles
+  vehicle e-V013, seen by cam "x" and cam/y
+  semi-trailer e-open, standing for 15 h 46 min, on Größe <1> & more and nameless, last seen 2026-12-01 12:00:03Z
+  semi-trailer e-open-notes, last seen 2026-12-01 12:00:02Z
+  semi-trailer e-open-told, last seen 2026-12-01 12:00:02Z
+ünï-yard, 2026-12-02 09:19:58Z, from history: 4 vehicles
+  vehicle e-V013, seen by cam "x" and cam/y
+  semi-trailer e-open, standing for 21 h 19 min, on Größe <1> & more and nameless, last seen 2026-12-01 12:00:03Z
+  semi-trailer e-open-notes, last seen 2026-12-01 12:00:02Z
+  semi-trailer e-open-told, last seen 2026-12-01 12:00:02Z
+ünï-yard, 2026-12-02 14:53:18Z, from history: 4 vehicles
+  vehicle e-V013, seen by cam "x" and cam/y
+  semi-trailer e-open, standing for 1 d 2 h, on Größe <1> & more and nameless, last seen 2026-12-01 12:00:03Z
+  semi-trailer e-open-notes, last seen 2026-12-01 12:00:02Z
+  semi-trailer e-open-told, last seen 2026-12-01 12:00:02Z
+ünï-yard, 2026-12-02 20:26:38Z, from history: 4 vehicles
+  vehicle e-V013, seen by cam "x" and cam/y
+  semi-trailer e-open, standing for 1 d 8 h, on Größe <1> & more and nameless, last seen 2026-12-01 12:00:03Z
+  semi-trailer e-open-notes, last seen 2026-12-01 12:00:02Z
+  semi-trailer e-open-told, last seen 2026-12-01 12:00:02Z
+ünï-yard, 2026-12-03 01:59:58Z, from history: 4 vehicles
+  vehicle e-V013, seen by cam "x" and cam/y
+  semi-trailer e-open, standing for 1 d 13 h, on Größe <1> & more and nameless, last seen 2026-12-01 12:00:03Z
+  semi-trailer e-open-notes, last seen 2026-12-01 12:00:02Z
+  semi-trailer e-open-told, last seen 2026-12-01 12:00:02Z
+ünï-yard, 2026-12-03 07:33:18Z, from history: 4 vehicles
+  vehicle e-V013, seen by cam "x" and cam/y
+  semi-trailer e-open, standing for 1 d 19 h, on Größe <1> & more and nameless, last seen 2026-12-01 12:00:03Z
+  semi-trailer e-open-notes, last seen 2026-12-01 12:00:02Z
+  semi-trailer e-open-told, last seen 2026-12-01 12:00:02Z
+bare, 2026-12-01 12:00:00Z, from history: 2 vehicles
+  machine e-junk, on nameless, last seen 12:00:00Z
+  semi-trailer e-rev, last seen 12:00:00Z
+  cameras not being aligned
+bare, 2026-12-01 12:12:01Z, from history: nothing there
+  cameras not being aligned
+bare, 2026-12-01 12:24:02Z, from history: nothing there
+  cameras not being aligned
+bare, 2026-12-01 12:36:03Z, from history: nothing there
+  cameras not being aligned
+bare, 2026-12-01 12:48:04Z, from history: nothing there
+  cameras not being aligned
+bare, 2026-12-01 13:00:05Z, from history: nothing there
+  cameras not being aligned
+bare, 2026-12-01 13:12:06Z, from history: nothing there
+  cameras not being aligned
+bare, 2026-12-01 13:24:07Z, from history: nothing there
+  cameras not being aligned
+bare, 2026-12-01 13:36:08Z, from history: nothing there
+  cameras not being aligned
+bare, 2026-12-01 13:48:09Z, from history: nothing there
+  cameras not being aligned
+bare, 2026-12-01 14:00:10Z, from history: 2 people
+bare: no data yet
+bare, 2026-12-01 14:00:08Z, live: 3 vehicles, 1 person
+  object o1
+  person o2, odd state, last seen 2026-11-30 23:59:59Z
+  vehicle o3, moving, loaded, 2 block trays, seen by c1, c2 and c3
+  vehicle o4, standing
+  vehicle o5, moving at 0.3 m/s
+bare, 2026-12-01 14:00:09Z, from history: 1 vehicle, 1 person
+  cameras not being aligned
+bare, 2026-12-01 14:00:10Z, live, 10 s old: 2 people

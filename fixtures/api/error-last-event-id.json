@@ -1,0 +1,1 @@
+{"error":{"code":"invalid_param","message":"Last-Event-ID is the id of a message of this stream","field":"Last-Event-ID","retry_ms":null}}

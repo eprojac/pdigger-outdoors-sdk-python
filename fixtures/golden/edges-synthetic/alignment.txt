@@ -1,0 +1,7 @@
+ünï-yard: one camera, nothing to align
+bare: 2 cameras, not being aligned, measured against cam/y
+ünï-yard: 3 cameras, odd state
+  cam/y: roughly aligned, typically 0.02 units apart (0.01 units before), 9 in 10 under 1.00 units, clock +0.00 s, 1 shared object in 1 min 1 s
+  cam-z: failed (odd reason), clock -0.01 s
+ünï-yard: one camera, nothing to align
+bare: 2 cameras, not being aligned, measured against cam/y

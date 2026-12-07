@@ -1,0 +1,95 @@
+{
+ "vehicle": {
+  "visits": 3,
+  "vehicles": 3,
+  "people": 0,
+  "open": 0,
+  "closed": 3,
+  "complete": 2,
+  "not_complete": 1,
+  "first": "2026-11-12T05:10:00.000Z",
+  "last": "2026-11-12T05:30:00.800Z",
+  "types": {
+   "dump_truck": 2,
+   "car": 1
+  },
+  "loads": {},
+  "load_changes": {},
+  "mean_s": 320.067,
+  "longest_s": 600.0,
+  "longest_id": "quarry-V000001",
+  "stops": 0,
+  "stopped_s": 0.0,
+  "stop_zones": {},
+  "cameras": {
+   "pit-a": 3
+  },
+  "places": {
+   "quarry": 3
+  },
+  "doubts": {
+   "stream_ended": 1
+  }
+ },
+ "person": {
+  "visits": 1,
+  "vehicles": 0,
+  "people": 1,
+  "open": 0,
+  "closed": 1,
+  "complete": 0,
+  "not_complete": 1,
+  "first": "2026-11-12T05:29:58.000Z",
+  "last": "2026-11-12T05:30:00.800Z",
+  "types": {},
+  "loads": {},
+  "load_changes": {},
+  "mean_s": 2.8,
+  "longest_s": 2.8,
+  "longest_id": "quarry-P000001",
+  "stops": 0,
+  "stopped_s": 0.0,
+  "stop_zones": {},
+  "cameras": {
+   "pit-a": 1
+  },
+  "places": {
+   "quarry": 1
+  },
+  "doubts": {
+   "stream_ended": 1
+  }
+ },
+ "all": {
+  "visits": 4,
+  "vehicles": 3,
+  "people": 1,
+  "open": 0,
+  "closed": 4,
+  "complete": 2,
+  "not_complete": 2,
+  "first": "2026-11-12T05:10:00.000Z",
+  "last": "2026-11-12T05:30:00.800Z",
+  "types": {
+   "dump_truck": 2,
+   "car": 1
+  },
+  "loads": {},
+  "load_changes": {},
+  "mean_s": 240.75,
+  "longest_s": 600.0,
+  "longest_id": "quarry-V000001",
+  "stops": 0,
+  "stopped_s": 0.0,
+  "stop_zones": {},
+  "cameras": {
+   "pit-a": 4
+  },
+  "places": {
+   "quarry": 4
+  },
+  "doubts": {
+   "stream_ended": 2
+  }
+ }
+}

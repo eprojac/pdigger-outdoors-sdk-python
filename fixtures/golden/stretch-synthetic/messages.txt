@@ -1,0 +1,18 @@
+2026-12-03 06:20:29Z stream cam-c stopped (no picture for 10 s)
+stream: cam-c (Office roof): camera at weighbridge, no signal, data 2026-12-03 05:00:00Z to 07:00:00Z, 1 visit
+2026-12-03 06:22:00Z weighbridge-V000022 lost from view after 12 min
+visit closed: wheel loader weighbridge-V000022, 2026-12-03 06:10:00Z to 06:22:00Z (12 min), not complete
+visit opened: vehicle weighbridge-V000023, since 2026-12-03 06:25:00Z (1 s so far), still here
+visit closed: vehicle weighbridge-V000023, 2026-12-03 06:25:00Z to 06:25:15Z (15 s), not complete
+alignment: weighbridge: 3 cameras, only roughly aligned, measured against cam-a
+2026-12-03 06:28:00Z weighbridge: cameras only roughly aligned
+2026-12-03 06:29:00Z north-gate: cameras not aligned
+visit opened: semi-trailer weighbridge-V000025, since 2026-12-03 06:29:56Z (1 s so far), still here
+visit merged: semi-trailer weighbridge-V000024, 2026-12-03 06:30:00Z to 06:30:20Z (20 s), part of weighbridge-V000025
+alignment: weighbridge: 3 cameras, aligned, measured against cam-a
+visit closed: semi-trailer weighbridge-V000025, 2026-12-03 06:29:56Z to 06:35:00Z (5 min 4 s), not complete
+visit opened: forklift weighbridge-V000026, since 2026-12-03 06:40:00Z (1 s so far), still here
+visit closed: forklift weighbridge-V000026, 2026-12-03 06:40:00Z to 06:40:59Z (1 min), complete
+visit opened: semi-trailer weighbridge-V000027, since 2026-12-03 06:52:00Z (1 s so far), still here
+visit closed: car weighbridge-V000021, 2026-12-03 06:05:00Z to 06:59:05Z (54 min 5 s), not complete
+visit updated: semi-trailer weighbridge-V000027, since 2026-12-03 06:52:00Z (8 min so far), still here

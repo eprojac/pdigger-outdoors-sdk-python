@@ -1,0 +1,24 @@
+vehicle
+6 visits (6 vehicles), 2026-12-03 06:05:00Z to 06:59:05Z
+5 finished (1 complete, 4 not complete), 1 still here
+types: 2 semi-trailers, 1 car, 1 forklift, 1 wheel loader, 1 not known
+loads: 1 covered, 1 not visible, 1 loaded, 1 not known
+load changes: 3 not known
+stay: 14 min 29 s on average, 54 min 5 s at most (weighbridge-V000021)
+stops: 7, 14 min 37 s in all (4 on Scale, 2 on Queue)
+cameras: cam-b 5, cam-a 3, cam-c 2
+places: weighbridge 6
+not complete: 2 because its type is not sure; 1 because a camera that saw it did not fit the others; 1 because it was already inside when it was first seen; 1 because it was out of sight for over 10 s; 1 because its load could not be read; 1 because it was last seen inside, not at an edge of the view; 1 because the stream ended while it was there
+person
+no visits
+all
+6 visits (6 vehicles), 2026-12-03 06:05:00Z to 06:59:05Z
+5 finished (1 complete, 4 not complete), 1 still here
+types: 2 semi-trailers, 1 car, 1 forklift, 1 wheel loader, 1 not known
+loads: 1 covered, 1 not visible, 1 loaded, 1 not known
+load changes: 3 not known
+stay: 14 min 29 s on average, 54 min 5 s at most (weighbridge-V000021)
+stops: 7, 14 min 37 s in all (4 on Scale, 2 on Queue)
+cameras: cam-b 5, cam-a 3, cam-c 2
+places: weighbridge 6
+not complete: 2 because its type is not sure; 1 because a camera that saw it did not fit the others; 1 because it was already inside when it was first seen; 1 because it was out of sight for over 10 s; 1 because its load could not be read; 1 because it was last seen inside, not at an edge of the view; 1 because the stream ended while it was there

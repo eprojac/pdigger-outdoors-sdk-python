@@ -1,0 +1,15 @@
+2026-12-03 05:00:09Z stream cam-c started
+2026-12-03 05:20:00Z weighbridge: cameras aligned
+2026-12-03 05:31:20Z weighbridge-V000017 arrived
+2026-12-03 05:31:22Z weighbridge-V000017 is a semi-trailer
+2026-12-03 05:31:24Z weighbridge-V000017: load 50-75 % full (86 % sure)
+2026-12-03 05:31:35Z weighbridge-V000017 entered scale
+2026-12-03 05:31:40Z weighbridge-V000017 stopped on scale
+2026-12-03 05:33:38Z weighbridge-V000017 moved off from scale after 1 min 58 s
+2026-12-03 05:33:45Z weighbridge-V000017 left scale after 2 min 10 s
+2026-12-03 05:33:50Z weighbridge-V000017 crossed barrier (left to right)
+2026-12-03 05:33:51Z weighbridge-V000017 crossed the line of cam-b (right to left)
+2026-12-03 05:34:02Z weighbridge-V000017 was unloaded here
+2026-12-03 05:34:02Z weighbridge-V000017 left after 2 min 42 s
+2026-12-03 05:58:20Z weighbridge-V000019 carries 14 block trays
+2026-12-03 06:00:40Z weighbridge-V000019 was loaded here

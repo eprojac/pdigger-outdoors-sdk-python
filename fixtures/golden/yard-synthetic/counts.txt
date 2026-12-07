@@ -1,0 +1,93 @@
+all places, vehicles, 2026-10-27 08:15:00Z to 2026-12-03 07:00:00Z: 16 came, 15 left, stay 21 min 51 s on average, 1 h 30 min at most
+  types: 4 semi-trailers, 1 car, 1 forklift, 1 rail wagon, 1 locomotive, 1 machine, 1 pickup truck, 1 skid-steer, 1 straight truck, 1 tractor, 1 UTV, 1 wheel loader, 1 not known
+  loads: 5 loaded, 2 covered, 1 not visible, 1 not known
+  2026-10-27 08:15:00Z to 09:00:00Z: 2 came, 0 left
+  2026-10-27 09:00:00Z to 10:00:00Z: 0 came, 2 left
+  2026-10-27 10:00:00Z to 11:00:00Z: 1 came, 1 left
+  2026-10-27 16:00:00Z to 17:00:00Z: 1 came, 1 left
+  2026-12-03 05:00:00Z to 06:00:00Z: 5 came, 3 left
+  2026-12-03 06:00:00Z to 07:00:00Z: 7 came, 8 left
+all places, vehicles, 2026-10-27 08:15:00Z to 2026-12-03 07:00:00Z: 16 came, 15 left, stay 21 min 51 s on average, 1 h 30 min at most
+  types: 4 semi-trailers, 1 car, 1 forklift, 1 rail wagon, 1 locomotive, 1 machine, 1 pickup truck, 1 skid-steer, 1 straight truck, 1 tractor, 1 UTV, 1 wheel loader, 1 not known
+  loads: 5 loaded, 2 covered, 1 not visible, 1 not known
+  2026-10-27 08:15:00Z to 2026-10-28 00:00:00Z: 4 came, 4 left
+  2026-12-03 00:00:00Z to 07:00:00Z: 12 came, 11 left
+all places, people, 2026-10-27 08:15:00Z to 2026-12-03 07:00:00Z: 3 came, 2 left, stay 37 s on average, 1 min 4 s at most
+  types: 3 people
+  2026-12-03 05:00:00Z to 06:00:00Z: 1 came, 1 left
+  2026-12-03 06:00:00Z to 07:00:00Z: 2 came, 1 left
+all places, people, 2026-10-27 08:15:00Z to 2026-12-03 07:00:00Z: 3 came, 2 left, stay 37 s on average, 1 min 4 s at most
+  types: 3 people
+  2026-12-03 00:00:00Z to 07:00:00Z: 3 came, 2 left
+all places, vehicles and people, 2026-10-27 08:15:00Z to 2026-12-03 07:00:00Z: 19 came, 17 left, stay 19 min 21 s on average, 1 h 30 min at most
+  types: 4 semi-trailers, 3 people, 1 car, 1 forklift, 1 rail wagon, 1 locomotive, 1 machine, 1 pickup truck, 1 skid-steer, 1 straight truck, 1 tractor, 1 UTV, 1 wheel loader, 1 not known
+  loads: 5 loaded, 2 covered, 1 not visible, 1 not known
+  2026-10-27 08:15:00Z to 09:00:00Z: 2 came, 0 left
+  2026-10-27 09:00:00Z to 10:00:00Z: 0 came, 2 left
+  2026-10-27 10:00:00Z to 11:00:00Z: 1 came, 1 left
+  2026-10-27 16:00:00Z to 17:00:00Z: 1 came, 1 left
+  2026-12-03 05:00:00Z to 06:00:00Z: 6 came, 4 left
+  2026-12-03 06:00:00Z to 07:00:00Z: 9 came, 9 left
+all places, vehicles and people, 2026-10-27 08:15:00Z to 2026-12-03 07:00:00Z: 19 came, 17 left, stay 19 min 21 s on average, 1 h 30 min at most
+  types: 4 semi-trailers, 3 people, 1 car, 1 forklift, 1 rail wagon, 1 locomotive, 1 machine, 1 pickup truck, 1 skid-steer, 1 straight truck, 1 tractor, 1 UTV, 1 wheel loader, 1 not known
+  loads: 5 loaded, 2 covered, 1 not visible, 1 not known
+  2026-10-27 08:15:00Z to 2026-10-28 00:00:00Z: 4 came, 4 left
+  2026-12-03 00:00:00Z to 07:00:00Z: 15 came, 13 left
+weighbridge, vehicles, 2026-12-03 05:00:09Z to 07:00:00Z: 10 came, 9 left, stay 10 min 21 s on average, 54 min 5 s at most
+  types: 4 semi-trailers, 1 car, 1 forklift, 1 pickup truck, 1 straight truck, 1 wheel loader, 1 not known
+  loads: 4 loaded, 1 covered, 1 not visible, 1 not known
+  2026-12-03 05:00:09Z to 06:00:00Z: 3 came, 2 left
+  2026-12-03 06:00:00Z to 07:00:00Z: 7 came, 7 left
+weighbridge, vehicles, 2026-12-03 05:00:09Z to 07:00:00Z: 10 came, 9 left, stay 10 min 21 s on average, 54 min 5 s at most
+  types: 4 semi-trailers, 1 car, 1 forklift, 1 pickup truck, 1 straight truck, 1 wheel loader, 1 not known
+  loads: 4 loaded, 1 covered, 1 not visible, 1 not known
+weighbridge, people, 2026-12-03 05:00:09Z to 07:00:00Z: 3 came, 2 left, stay 37 s on average, 1 min 4 s at most
+  types: 3 people
+  2026-12-03 05:00:09Z to 06:00:00Z: 1 came, 1 left
+  2026-12-03 06:00:00Z to 07:00:00Z: 2 came, 1 left
+weighbridge, people, 2026-12-03 05:00:09Z to 07:00:00Z: 3 came, 2 left, stay 37 s on average, 1 min 4 s at most
+  types: 3 people
+weighbridge, vehicles and people, 2026-12-03 05:00:09Z to 07:00:00Z: 13 came, 11 left, stay 8 min 35 s on average, 54 min 5 s at most
+  types: 4 semi-trailers, 3 people, 1 car, 1 forklift, 1 pickup truck, 1 straight truck, 1 wheel loader, 1 not known
+  loads: 4 loaded, 1 covered, 1 not visible, 1 not known
+  2026-12-03 05:00:09Z to 06:00:00Z: 4 came, 3 left
+  2026-12-03 06:00:00Z to 07:00:00Z: 9 came, 8 left
+weighbridge, vehicles and people, 2026-12-03 05:00:09Z to 07:00:00Z: 13 came, 11 left, stay 8 min 35 s on average, 54 min 5 s at most
+  types: 4 semi-trailers, 3 people, 1 car, 1 forklift, 1 pickup truck, 1 straight truck, 1 wheel loader, 1 not known
+  loads: 4 loaded, 1 covered, 1 not visible, 1 not known
+loading-yard, vehicles, 2026-10-27 08:15:00Z to 16:35:03Z: 4 came, 4 left, stay 43 min 28 s on average, 1 h 30 min at most
+  types: 1 rail wagon, 1 locomotive, 1 skid-steer, 1 tractor
+  loads: 1 covered, 1 loaded
+  2026-10-27 08:15:00Z to 09:00:00Z: 2 came, 0 left
+  2026-10-27 09:00:00Z to 10:00:00Z: 0 came, 2 left
+  2026-10-27 10:00:00Z to 11:00:00Z: 1 came, 1 left
+  2026-10-27 16:00:00Z to 16:35:03Z: 1 came, 1 left
+loading-yard, vehicles, 2026-10-27 08:15:00Z to 16:35:03Z: 4 came, 4 left, stay 43 min 28 s on average, 1 h 30 min at most
+  types: 1 rail wagon, 1 locomotive, 1 skid-steer, 1 tractor
+  loads: 1 covered, 1 loaded
+loading-yard, people, 2026-10-27 08:15:00Z to 16:35:03Z: 0 came, 0 left
+loading-yard, people, 2026-10-27 08:15:00Z to 16:35:03Z: 0 came, 0 left
+loading-yard, vehicles and people, 2026-10-27 08:15:00Z to 16:35:03Z: 4 came, 4 left, stay 43 min 28 s on average, 1 h 30 min at most
+  types: 1 rail wagon, 1 locomotive, 1 skid-steer, 1 tractor
+  loads: 1 covered, 1 loaded
+  2026-10-27 08:15:00Z to 09:00:00Z: 2 came, 0 left
+  2026-10-27 09:00:00Z to 10:00:00Z: 0 came, 2 left
+  2026-10-27 10:00:00Z to 11:00:00Z: 1 came, 1 left
+  2026-10-27 16:00:00Z to 16:35:03Z: 1 came, 1 left
+loading-yard, vehicles and people, 2026-10-27 08:15:00Z to 16:35:03Z: 4 came, 4 left, stay 43 min 28 s on average, 1 h 30 min at most
+  types: 1 rail wagon, 1 locomotive, 1 skid-steer, 1 tractor
+  loads: 1 covered, 1 loaded
+north-gate, vehicles, 2026-12-03 05:05:00Z to 06:29:00Z: 2 came, 2 left, stay 30 min 17 s on average, 1 h at most
+  types: 1 machine, 1 UTV
+  2026-12-03 05:05:00Z to 06:00:00Z: 2 came, 1 left
+  2026-12-03 06:00:00Z to 06:29:00Z: 0 came, 1 left
+north-gate, vehicles, 2026-12-03 05:05:00Z to 06:29:00Z: 2 came, 2 left, stay 30 min 17 s on average, 1 h at most
+  types: 1 machine, 1 UTV
+north-gate, people, 2026-12-03 05:05:00Z to 06:29:00Z: 0 came, 0 left
+north-gate, people, 2026-12-03 05:05:00Z to 06:29:00Z: 0 came, 0 left
+north-gate, vehicles and people, 2026-12-03 05:05:00Z to 06:29:00Z: 2 came, 2 left, stay 30 min 17 s on average, 1 h at most
+  types: 1 machine, 1 UTV
+  2026-12-03 05:05:00Z to 06:00:00Z: 2 came, 1 left
+  2026-12-03 06:00:00Z to 06:29:00Z: 0 came, 1 left
+north-gate, vehicles and people, 2026-12-03 05:05:00Z to 06:29:00Z: 2 came, 2 left, stay 30 min 17 s on average, 1 h at most
+  types: 1 machine, 1 UTV

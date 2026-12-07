@@ -1,0 +1,25 @@
+retry: 3000
+
+event: stream
+data: {"id":"cam-a","name":"Gatehouse","place":"weighbridge","kind":"camera","state":"live","state_since":"2026-12-03T05:00:00.000Z","fps":4.96,"width":1280,"height":720,"from":"2026-12-03T05:00:00.120Z","to":"2026-12-03T07:00:00.000Z","duration_s":7199.88,"clock":{"source":"received","verified":true},"calibrated":true,"picture":true,"visits":12,"model":"outdoor-model-1"}
+
+event: frame
+data: {"stream":"cam-a","g":26361,"run":3,"time":"2026-12-03T06:57:04.040Z","t":7024.0,"objects":[{"id":"v12","object":"weighbridge-V000027","kind":"vehicle","type":"semi_trailer","label":"Semi + trailer(s)","box":[0.3,0.42,0.65,0.71],"mode":"observed","score":0.93,"position":{"x":12.0,"y":0.14},"heading_deg":2.5,"size_m":[16.2,2.6,3.4],"action":"driving","load":{"state":"loaded","observed":"loaded","band":[25,50],"confidence":"medium","trailers":1}},{"id":"p3","object":null,"kind":"person","type":"human","label":"Person","box":[0.71,0.39,0.73,0.47],"mode":"observed","score":0.81,"position":null,"heading_deg":null,"size_m":null,"action":"walking","load":null}]}
+
+event: frame
+data: {"stream":"cam-a","g":26362,"run":3,"time":"2026-12-03T06:57:04.240Z","t":7024.2,"objects":[{"id":"v12","object":"weighbridge-V000027","kind":"vehicle","type":"semi_trailer","label":"Semi + trailer(s)","box":[0.31,0.42,0.66,0.71],"mode":"held","score":0.93,"position":{"x":12.4,"y":0.14},"heading_deg":2.5,"size_m":[16.2,2.6,3.4],"action":"driving","load":{"state":"loaded","observed":"loaded","band":[25,50],"confidence":"medium","trailers":1}},{"id":"p3","object":null,"kind":"person","type":"human","label":"Person","box":[0.71,0.39,0.73,0.47],"mode":"observed","score":0.81,"position":null,"heading_deg":null,"size_m":null,"action":"walking","load":null}]}
+
+event: frame
+data: {"stream":"cam-a","g":26363,"run":3,"time":"2026-12-03T06:57:04.440Z","t":7024.4,"objects":[{"id":"v12","object":"weighbridge-V000027","kind":"vehicle","type":"semi_trailer","label":"Semi + trailer(s)","box":[0.32,0.42,0.67,0.71],"mode":"observed","score":0.93,"position":{"x":12.8,"y":0.14},"heading_deg":2.5,"size_m":[16.2,2.6,3.4],"action":"driving","load":{"state":"loaded","observed":"loaded","band":[25,50],"confidence":"medium","trailers":1}},{"id":"p3","object":null,"kind":"person","type":"human","label":"Person","box":[0.71,0.39,0.73,0.47],"mode":"observed","score":0.81,"position":null,"heading_deg":null,"size_m":null,"action":"walking","load":null}]}
+
+event: frame
+data: {"stream":"cam-a","g":26364,"run":3,"time":"2026-12-03T06:57:04.640Z","t":7024.6,"objects":[{"id":"v12","object":"weighbridge-V000027","kind":"vehicle","type":"semi_trailer","label":"Semi + trailer(s)","box":[0.33,0.42,0.68,0.71],"mode":"observed","score":0.93,"position":{"x":13.2,"y":0.14},"heading_deg":2.5,"size_m":[16.2,2.6,3.4],"action":"driving","load":{"state":"loaded","observed":"loaded","band":[25,50],"confidence":"medium","trailers":1}},{"id":"p3","object":null,"kind":"person","type":"human","label":"Person","box":[0.71,0.39,0.73,0.47],"mode":"observed","score":0.81,"position":null,"heading_deg":null,"size_m":null,"action":"walking","load":null}]}
+
+event: frame
+data: {"stream":"cam-a","g":26365,"run":3,"time":"2026-12-03T06:57:04.840Z","t":7024.8,"objects":[{"id":"v12","object":"weighbridge-V000027","kind":"vehicle","type":"semi_trailer","label":"Semi + trailer(s)","box":[0.34,0.42,0.69,0.71],"mode":"observed","score":0.93,"position":{"x":13.6,"y":0.14},"heading_deg":2.5,"size_m":[16.2,2.6,3.4],"action":"driving","load":{"state":"loaded","observed":"loaded","band":[25,50],"confidence":"medium","trailers":1}},{"id":"p3","object":null,"kind":"person","type":"human","label":"Person","box":[0.71,0.39,0.73,0.47],"mode":"observed","score":0.81,"position":null,"heading_deg":null,"size_m":null,"action":"walking","load":null}]}
+
+: hb
+
+event: bye
+data: {"reason":"max_s"}
+

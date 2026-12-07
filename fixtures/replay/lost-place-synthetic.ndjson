@@ -1,0 +1,2 @@
+{"schema":"om3-record-1","from":"2026-12-03T05:00:00.000Z","to":"2026-12-03T06:00:00.000Z","place":"wb","streams":[{"id":"c1","place":"wb"}]}
+{"id":1,"time":"2026-12-03T05:10:00.000Z","kind":"event","data":{"id":"c1-stream-up","time":"2026-12-03T05:10:00.000Z","place":"wb","visit":null,"object":null,"kind":"stream_up","zone":null,"gate":null,"stream":"c1","text":"stream up","data":{}}}

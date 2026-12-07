@@ -1,0 +1,33 @@
+2026-12-01 13:00:00Z e-V001: the unit's own words
+2026-12-01 13:00:01Z e-V001: odd kind
+2026-12-01 13:00:02Z something stopped
+2026-12-01 13:00:05Z ünï-O1 left
+2026-12-01 13:00:06Z e-V001: entered
+2026-12-01 13:00:07Z e-V001 left Größe <1> & more
+2026-12-01 13:00:08Z e-V001 left nameless after 1 s
+2026-12-01 13:00:09Z e-V001: crossed
+2026-12-01 13:00:10Z e-V001 crossed g (odd way)
+2026-12-01 13:00:11Z e-V001 crossed the line of cam/y
+2026-12-01 13:00:12Z e-V001: load words of the unit
+2026-12-01 13:00:13Z e-V001: load 0-10 % full (0 % sure)
+2026-12-01 13:00:14Z e-V001: load words of the unit
+2026-12-01 13:00:15Z e-V001: load words of the unit
+2026-12-01 13:00:16Z e-V001: load words of the unit
+2026-12-01 13:00:17Z e-V001: load not visible
+2026-12-01 13:00:20Z e-V001 is a semi-trailer
+2026-12-01 13:00:21Z e-V001 is a UTV
+2026-12-01 13:00:22Z e-V001 is an excavator
+2026-12-01 13:00:23Z e-V001 is a machine
+2026-12-01 13:00:24Z e-V001: type words of the unit
+2026-12-01 13:00:25Z e-V001: type words of the unit
+2026-12-01 13:00:30Z e-V001 carries 3 block trays
+2026-12-01 13:00:31Z e-V001 carries block trays, number not known
+2026-12-01 13:00:32Z e-V001: cargo
+2026-12-01 13:00:33Z e-V001: cargo
+2026-12-01 13:00:40Z e-V001 moved off from Größe <1> & more
+2026-12-01 13:00:41Z e-V001 moved off after 1 h 1 min
+2026-12-01 13:00:42Z stream ünï-yard stopped
+2026-12-01 13:00:43Z ünï-yard: cameras odd state
+2026-12-01 13:00:44Z something: cameras aligned
+2026-12-01 13:00:45Z cam-z is reversing
+2026-12-02 00:00:00Z e-midnight is reversing

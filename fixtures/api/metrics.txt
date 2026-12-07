@@ -1,0 +1,8 @@
+# TYPE outdoors_visits gauge
+outdoors_visits 19
+outdoors_stream_live{stream="cam-a"} 1
+outdoors_stream_live{stream="cam-b"} 1
+outdoors_stream_live{stream="cam-c"} 0
+outdoors_stream_live{stream="yard-a"} 0
+outdoors_stream_live{stream="gate-a"} 1
+outdoors_stream_live{stream="gate-b"} 0

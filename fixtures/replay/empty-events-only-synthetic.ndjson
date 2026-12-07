@@ -1,0 +1,1 @@
+{"schema":"om3-record-1","unit":{"id":"yard-unit","name":"Yard unit"},"place":"weighbridge","kinds":["event"],"places":[{"id":"weighbridge","name":"Weighbridge","units":"m","streams":["cam-a"]}],"streams":[{"id":"cam-a","name":"Gatehouse","place":"weighbridge","kind":"camera","state":"live"}]}

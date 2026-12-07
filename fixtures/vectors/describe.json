@@ -1,0 +1,959 @@
+[
+ [
+  "root",
+  {},
+  "unit, API"
+ ],
+ [
+  "root",
+  {
+   "api": "a",
+   "unit": {
+    "id": "u",
+    "name": "u"
+   }
+  },
+  "u, a"
+ ],
+ [
+  "root",
+  {
+   "version": "3"
+  },
+  "unit, API 3"
+ ],
+ [
+  "root",
+  {
+   "api": "a",
+   "version": "3",
+   "unit": {
+    "id": "u",
+    "name": "U"
+   },
+   "model": {
+    "name": "m",
+    "version": "v"
+   }
+  },
+  "u (U), a 3, model m v"
+ ],
+ [
+  "root",
+  {
+   "api": "a",
+   "version": "3",
+   "unit": {
+    "id": "u",
+    "name": "U"
+   },
+   "model": {
+    "name": "m",
+    "version": "m"
+   }
+  },
+  "u (U), a 3, model m"
+ ],
+ [
+  "root",
+  {
+   "api": "a",
+   "version": "3",
+   "unit": {
+    "id": "u",
+    "name": "U"
+   },
+   "model": {
+    "name": "m"
+   }
+  },
+  "u (U), a 3, model m"
+ ],
+ [
+  "root",
+  {
+   "api": "a",
+   "version": "3",
+   "unit": {
+    "id": "u",
+    "name": "U"
+   },
+   "model": {
+    "version": "m"
+   }
+  },
+  "u (U), a 3"
+ ],
+ [
+  "stream",
+  {
+   "id": "s"
+  },
+  "s: stream"
+ ],
+ [
+  "stream",
+  {
+   "id": "s",
+   "clock": {
+    "verified": true
+   },
+   "fps": 0
+  },
+  "s: stream, 0.0 pictures a second"
+ ],
+ [
+  "place",
+  {
+   "id": "p"
+  },
+  "p: 0 streams"
+ ],
+ [
+  "now",
+  {
+   "place": "p"
+  },
+  "p: no data yet"
+ ],
+ [
+  "now",
+  {
+   "place": "p",
+   "time": "2026-12-03T05:00:00.000Z"
+  },
+  "p, 2026-12-03 05:00:00Z, from history: nothing there"
+ ],
+ [
+  "now",
+  {
+   "place": "p",
+   "time": "2026-12-03T05:00:00.000Z",
+   "live": true,
+   "age_s": 10.01
+  },
+  "p, 2026-12-03 05:00:00Z, live, 10 s old: nothing there"
+ ],
+ [
+  "now",
+  {
+   "place": "p",
+   "time": "2026-12-03T05:00:00.000Z",
+   "objects": [
+    {
+     "id": "o",
+     "state": "standing",
+     "since": "2026-12-03T05:00:00.000Z",
+     "load": {
+      "state": "hidden"
+     },
+     "cargo": {
+      "kind": "bulk"
+     }
+    }
+   ]
+  },
+  "p, 2026-12-03 05:00:00Z, from history: nothing there\n  object o, standing for 0 s, load not visible, bulk load"
+ ],
+ [
+  "alignment",
+  {
+   "place": "p",
+   "state": "odd_state"
+  },
+  "p: odd state"
+ ],
+ [
+  "alignment",
+  {
+   "place": "p",
+   "state": "off",
+   "streams": [
+    {
+     "stream": "a"
+    },
+    {
+     "stream": "b",
+     "role": "member"
+    }
+   ]
+  },
+  "p: 2 cameras, not being aligned"
+ ],
+ [
+  "alignment",
+  {
+   "place": "p",
+   "state": "learning",
+   "streams": [
+    {
+     "stream": "a",
+     "disagreement_m": {
+      "before": 1.0
+     },
+     "clock_state": "measured",
+     "shared_objects": 0
+    }
+   ]
+  },
+  "p: 1 camera, still learning how they fit together\n  a: unknown, 0 shared objects"
+ ],
+ [
+  "alignment",
+  {
+   "place": "p",
+   "state": "learning",
+   "streams": [
+    {
+     "stream": "a",
+     "role": "member",
+     "state": "learning",
+     "reason": "no_fit",
+     "clock_state": "not_identifiable",
+     "shared_objects": 0,
+     "shared_s": 0.0
+    }
+   ]
+  },
+  "p: 1 camera, still learning how they fit together\n  a: still learning (no position fits enough of the objects it and another camera saw so far), clock difference not measurable"
+ ],
+ [
+  "alignment",
+  {
+   "place": "p",
+   "state": "learning",
+   "streams": [
+    {
+     "stream": "a",
+     "role": "member",
+     "state": "learning",
+     "reason": "few_objects",
+     "clock_state": "not_identifiable",
+     "shared_objects": 3,
+     "shared_s": 12.0
+    }
+   ]
+  },
+  "p: 1 camera, still learning how they fit together\n  a: still learning (too few objects seen by it and another camera so far), clock difference not measurable, 3 shared objects in 12 s"
+ ],
+ [
+  "alignment",
+  {
+   "place": "p",
+   "state": "weak",
+   "streams": [
+    {
+     "stream": "a",
+     "role": "member",
+     "state": "weak",
+     "reason": "no_evidence",
+     "shared_objects": 2,
+     "shared_s": 1.0
+    }
+   ]
+  },
+  "p: 1 camera, only roughly aligned\n  a: roughly aligned (nothing seen by it and another camera yet), 2 shared objects in 1 s"
+ ],
+ [
+  "alignment",
+  {
+   "place": "p",
+   "state": "weak",
+   "streams": [
+    {
+     "stream": "a",
+     "role": "member",
+     "state": "weak",
+     "reason": "few_objects",
+     "shared_objects": 2,
+     "shared_s": 1.0
+    }
+   ]
+  },
+  "p: 1 camera, only roughly aligned\n  a: roughly aligned (too few objects seen by it and another camera so far), 2 shared objects in 1 s"
+ ],
+ [
+  "alignment",
+  {
+   "place": "p",
+   "state": "weak",
+   "streams": [
+    {
+     "stream": "a",
+     "role": "member",
+     "state": "weak",
+     "reason": "no_fit",
+     "shared_objects": 2,
+     "shared_s": 1.0
+    }
+   ]
+  },
+  "p: 1 camera, only roughly aligned\n  a: roughly aligned (no position fits enough of the objects it and another camera saw so far), 2 shared objects in 1 s"
+ ],
+ [
+  "alignment",
+  {
+   "place": "p",
+   "state": "weak",
+   "streams": [
+    {
+     "stream": "a",
+     "role": "member",
+     "state": "weak",
+     "reason": "one_line",
+     "shared_objects": 2,
+     "shared_s": 1.0
+    }
+   ]
+  },
+  "p: 1 camera, only roughly aligned\n  a: roughly aligned (all that two cameras see goes along one line), 2 shared objects in 1 s"
+ ],
+ [
+  "alignment",
+  {
+   "place": "p",
+   "state": "weak",
+   "streams": [
+    {
+     "stream": "a",
+     "role": "member",
+     "state": "weak",
+     "reason": "ambiguous",
+     "shared_objects": 2,
+     "shared_s": 1.0
+    }
+   ]
+  },
+  "p: 1 camera, only roughly aligned\n  a: roughly aligned (more than one position fits so far), 2 shared objects in 1 s"
+ ],
+ [
+  "alignment",
+  {
+   "place": "p",
+   "state": "weak",
+   "streams": [
+    {
+     "stream": "a",
+     "role": "member",
+     "state": "weak",
+     "reason": "to_confirm",
+     "shared_objects": 2,
+     "shared_s": 1.0
+    }
+   ]
+  },
+  "p: 1 camera, only roughly aligned\n  a: roughly aligned (one position fits, more objects must confirm it), 2 shared objects in 1 s"
+ ],
+ [
+  "alignment",
+  {
+   "place": "p",
+   "state": "weak",
+   "streams": [
+    {
+     "stream": "a",
+     "role": "member",
+     "state": "weak",
+     "reason": "not_met",
+     "shared_objects": 2,
+     "shared_s": 1.0
+    }
+   ]
+  },
+  "p: 1 camera, only roughly aligned\n  a: roughly aligned (one position fits, but the others do not see what it sees), 2 shared objects in 1 s"
+ ],
+ [
+  "alignment",
+  {
+   "place": "p",
+   "state": "weak",
+   "streams": [
+    {
+     "stream": "a",
+     "role": "member",
+     "state": "weak",
+     "reason": "disagree",
+     "shared_objects": 2,
+     "shared_s": 1.0
+    }
+   ]
+  },
+  "p: 1 camera, only roughly aligned\n  a: roughly aligned (it does not agree with the others), 2 shared objects in 1 s"
+ ],
+ [
+  "alignment",
+  {
+   "place": "p",
+   "state": "weak",
+   "streams": [
+    {
+     "stream": "a",
+     "role": "member",
+     "state": "weak",
+     "reason": "not_held",
+     "shared_objects": 2,
+     "shared_s": 1.0
+    }
+   ]
+  },
+  "p: 1 camera, only roughly aligned\n  a: roughly aligned (the position learned for it does not hold), 2 shared objects in 1 s"
+ ],
+ [
+  "alignment",
+  {
+   "place": "p",
+   "state": "weak",
+   "streams": [
+    {
+     "stream": "a",
+     "role": "member",
+     "state": "weak",
+     "reason": "odd_reason",
+     "shared_objects": 2,
+     "shared_s": 0.0
+    }
+   ]
+  },
+  "p: 1 camera, only roughly aligned\n  a: roughly aligned (odd reason), 2 shared objects"
+ ],
+ [
+  "alignment",
+  {
+   "place": "p",
+   "state": "weak",
+   "streams": [
+    {
+     "stream": "a",
+     "role": "member",
+     "state": "weak",
+     "reason": "odd_reason",
+     "shared_objects": 2,
+     "shared_s": 0.4
+    }
+   ]
+  },
+  "p: 1 camera, only roughly aligned\n  a: roughly aligned (odd reason), 2 shared objects"
+ ],
+ [
+  "alignment",
+  {
+   "place": "p",
+   "state": "weak",
+   "streams": [
+    {
+     "stream": "a",
+     "role": "member",
+     "state": "weak",
+     "reason": "odd_reason",
+     "shared_objects": 2,
+     "shared_s": 0.5
+    }
+   ]
+  },
+  "p: 1 camera, only roughly aligned\n  a: roughly aligned (odd reason), 2 shared objects in 1 s"
+ ],
+ [
+  "now",
+  {
+   "place": "p",
+   "time": "2026-12-03T05:00:00.000Z",
+   "objects": [
+    {
+     "id": "o",
+     "state": "moving",
+     "speed_mps": 0.0
+    }
+   ]
+  },
+  "p, 2026-12-03 05:00:00Z, from history: nothing there\n  object o, moving"
+ ],
+ [
+  "now",
+  {
+   "place": "p",
+   "time": "2026-12-03T05:00:00.000Z",
+   "objects": [
+    {
+     "id": "o",
+     "state": "moving",
+     "speed_mps": 0.049
+    }
+   ]
+  },
+  "p, 2026-12-03 05:00:00Z, from history: nothing there\n  object o, moving"
+ ],
+ [
+  "now",
+  {
+   "place": "p",
+   "time": "2026-12-03T05:00:00.000Z",
+   "objects": [
+    {
+     "id": "o",
+     "state": "moving",
+     "speed_mps": 0.05
+    }
+   ]
+  },
+  "p, 2026-12-03 05:00:00Z, from history: nothing there\n  object o, moving at 0.1 m/s"
+ ],
+ [
+  "now",
+  {
+   "place": "p",
+   "time": "2026-12-03T05:00:00.000Z",
+   "objects": [
+    {
+     "id": "o",
+     "state": "moving",
+     "speed_mps": -0.04
+    }
+   ]
+  },
+  "p, 2026-12-03 05:00:00Z, from history: nothing there\n  object o, moving"
+ ],
+ [
+  "now",
+  {
+   "place": "p",
+   "time": "2026-12-03T05:00:00.000Z",
+   "objects": [
+    {
+     "id": "o",
+     "state": "moving",
+     "speed_mps": -0.05
+    }
+   ]
+  },
+  "p, 2026-12-03 05:00:00Z, from history: nothing there\n  object o, moving at -0.1 m/s"
+ ],
+ [
+  "event",
+  {
+   "time": "2026-12-03T05:00:00.000Z",
+   "kind": "odd"
+  },
+  "2026-12-03 05:00:00Z something: odd"
+ ],
+ [
+  "event",
+  {
+   "time": "2026-12-03T05:00:00.000Z",
+   "kind": "arrived",
+   "visit": "v"
+  },
+  "2026-12-03 05:00:00Z v arrived"
+ ],
+ [
+  "event",
+  {
+   "time": "2026-12-03T05:00:00.000Z",
+   "kind": "left",
+   "visit": "v",
+   "data": {
+    "seen": false
+   }
+  },
+  "2026-12-03 05:00:00Z v lost from view"
+ ],
+ [
+  "event",
+  {
+   "time": "2026-12-03T05:00:00.000Z",
+   "kind": "stream_up",
+   "place": "p"
+  },
+  "2026-12-03 05:00:00Z stream p started"
+ ],
+ [
+  "event",
+  {
+   "time": "2026-12-03T05:00:00.000Z",
+   "kind": "alignment_weak"
+  },
+  "2026-12-03 05:00:00Z something: cameras only roughly aligned"
+ ],
+ [
+  "event",
+  {
+   "time": "2026-12-03T05:00:00.000Z",
+   "kind": "crossed",
+   "gate": "g"
+  },
+  "2026-12-03 05:00:00Z something crossed g"
+ ],
+ [
+  "counts",
+  {},
+  "all places, vehicles and people: 0 came, 0 left"
+ ],
+ [
+  "counts",
+  {
+   "kind": "person",
+   "buckets": [
+    {
+     "arrived": 1,
+     "left": 0,
+     "start": "2026-12-03T05:00:00.000Z"
+    },
+    {
+     "arrived": 1,
+     "left": 0,
+     "start": "2026-12-03T05:00:00.000Z"
+    }
+   ],
+   "total": {
+    "arrived": 1,
+    "left": 0,
+    "start": "2026-12-03T05:00:00.000Z"
+   }
+  },
+  "all places, people: 1 came, 0 left"
+ ],
+ [
+  "counts",
+  {
+   "kind": "odd_kind",
+   "from": "2026-12-03T05:00:00.000Z",
+   "to": "2026-12-04T05:00:00Z",
+   "total": {
+    "arrived": 2,
+    "left": 1,
+    "mean_s": 61,
+    "by_type": {
+     "car": 0,
+     "none": -1,
+     "utv": 2
+    },
+    "by_load": {
+     "hidden": 1,
+     "half_full": 2
+    }
+   }
+  },
+  "all places, odd kinds, 2026-12-03 05:00:00Z to 2026-12-04 05:00:00Z: 2 came, 1 left, stay 1 min 1 s on average\n  types: 2 UTVs\n  loads: 2 half full, 1 not visible"
+ ],
+ [
+  "visit",
+  {
+   "id": "v",
+   "state": "closed",
+   "start": "2026-12-03T05:00:00.000Z"
+  },
+  "object v, since 2026-12-03 05:00:00Z, complete"
+ ],
+ [
+  "visit",
+  {
+   "id": "v",
+   "state": "open",
+   "start": "2026-12-03T05:00:00.000Z",
+   "end": "2026-12-03T05:00:00.000Z",
+   "duration_s": 5
+  },
+  "object v, since 2026-12-03 05:00:00Z (5 s so far), still here"
+ ],
+ [
+  "visit",
+  {
+   "id": "v",
+   "state": "closed",
+   "start": "2026-12-03T05:00:00.000Z",
+   "end": "2026-12-03T05:00:00.000Z",
+   "doubts": [
+    {
+     "code": "odd_code"
+    },
+    {
+     "code": "gap",
+     "text": ""
+    }
+   ]
+  },
+  "object v, 2026-12-03 05:00:00Z to 05:00:00Z (0 s), not complete\n  not complete because: odd code; it was out of sight for over 10 s"
+ ],
+ [
+  "visit",
+  {
+   "id": "v",
+   "state": "closed",
+   "start": "2026-12-03T05:00:00.000Z",
+   "end": "2026-12-03T05:00:00.000Z",
+   "complete": false
+  },
+  "object v, 2026-12-03 05:00:00Z to 05:00:00Z (0 s), not complete"
+ ],
+ [
+  "visit",
+  {
+   "id": "v",
+   "state": "closed",
+   "start": "2026-12-03T05:00:00.000Z",
+   "left": {
+    "load": {
+     "state": "empty",
+     "sure": 0.555
+    }
+   }
+  },
+  "object v, since 2026-12-03 05:00:00Z, complete\n  load: not known when it came, empty when it left (56 % sure)"
+ ],
+ [
+  "visit",
+  {
+   "id": "v",
+   "state": "open",
+   "start": "2026-12-03T05:00:00.000Z",
+   "left": {
+    "load": {
+     "state": "empty",
+     "sure": 0.555
+    }
+   }
+  },
+  "object v, since 2026-12-03 05:00:00Z, still here\n  load: not known when it came, empty when it left (56 % sure)"
+ ],
+ [
+  "visit",
+  {
+   "id": "v",
+   "state": "closed",
+   "start": "2026-12-03T05:00:00.000Z",
+   "arrived": {
+    "load": {
+     "state": "loaded",
+     "band": [
+      50,
+      75
+     ],
+     "sure": 0.8
+    }
+   },
+   "left": {
+    "load": {
+     "state": "loaded",
+     "band": [
+      50,
+      75
+     ],
+     "sure": 0.8
+    }
+   },
+   "load_change": "none"
+  },
+  "object v, since 2026-12-03 05:00:00Z, complete\n  load: 50-75 % full (no change, 80 % sure)"
+ ],
+ [
+  "visit",
+  {
+   "id": "v",
+   "state": "closed",
+   "start": "2026-12-03T05:00:00.000Z",
+   "arrived": {
+    "load": {
+     "state": "loaded",
+     "band": [
+      50,
+      75
+     ],
+     "sure": 0.8
+    }
+   },
+   "left": {
+    "load": {
+     "state": "loaded",
+     "band": [
+      50,
+      75
+     ],
+     "sure": 0.8
+    }
+   }
+  },
+  "object v, since 2026-12-03 05:00:00Z, complete\n  load: 50-75 % full when it came, 50-75 % full when it left (change not known, 80 % sure)"
+ ],
+ [
+  "visit",
+  {
+   "id": "v",
+   "state": "closed",
+   "start": "2026-12-03T05:00:00.000Z",
+   "arrived": {
+    "load": {
+     "state": "loaded",
+     "band": [
+      50,
+      75
+     ],
+     "sure": 0.8
+    }
+   },
+   "left": {
+    "load": {
+     "state": null,
+     "sure": 0.1
+    }
+   },
+   "load_change": "loaded_here"
+  },
+  "object v, since 2026-12-03 05:00:00Z, complete\n  load: 50-75 % full when it came, not known when it left (loaded here, 80 % sure)"
+ ],
+ [
+  "visit",
+  {
+   "id": "v",
+   "state": "closed",
+   "start": "2026-12-03T05:00:00.000Z",
+   "load": {
+    "state": "empty",
+    "sure": 0.555
+   },
+   "load_change": "odd_change"
+  },
+  "object v, since 2026-12-03 05:00:00Z, complete\n  load: empty (odd change, 56 % sure)"
+ ],
+ [
+  "visit",
+  {
+   "id": "v",
+   "state": "closed",
+   "start": "2026-12-03T05:00:00.000Z",
+   "load": {
+    "state": null,
+    "sure": 0.4
+   }
+  },
+  "object v, since 2026-12-03 05:00:00Z, complete\n  load: not known"
+ ],
+ [
+  "visit",
+  {
+   "id": "v",
+   "state": "closed",
+   "start": "2026-12-03T05:00:00.000Z",
+   "load": {},
+   "load_change": "unloaded_here"
+  },
+  "object v, since 2026-12-03 05:00:00Z, complete\n  load: not known (unloaded here)"
+ ],
+ [
+  "visit",
+  {
+   "id": "v",
+   "state": "closed",
+   "start": "2026-12-03T05:00:00.000Z",
+   "zones": [
+    {
+     "zone": "z",
+     "start": "2026-12-03T05:00:00.000Z",
+     "end": "2026-12-03T05:00:10Z"
+    }
+   ],
+   "gates": [
+    {
+     "gate": "g",
+     "time": "2026-12-03T05:00:00.000Z"
+    }
+   ]
+  },
+  "object v, since 2026-12-03 05:00:00Z, complete\n  on z for 10 s, no stop there\n  crossed g at 05:00:00Z"
+ ],
+ [
+  "visit",
+  {
+   "id": "v",
+   "state": "closed",
+   "start": "2026-12-03T05:00:00.000Z",
+   "trailers": 9007199254740991
+  },
+  "object v, since 2026-12-03 05:00:00Z, complete\n  looks: 9007199254740991 trailers"
+ ],
+ [
+  "visit",
+  {
+   "id": "v",
+   "state": "closed",
+   "start": "2026-12-03T05:00:00.000Z",
+   "trailers": 9007199254740992
+  },
+  "object v, since 2026-12-03 05:00:00Z, complete"
+ ],
+ [
+  "visit",
+  {
+   "id": "v",
+   "state": "closed",
+   "start": "2026-12-03T05:00:00.000Z",
+   "trailers": 9007199254740993
+  },
+  "object v, since 2026-12-03 05:00:00Z, complete"
+ ],
+ [
+  "visit",
+  {
+   "id": "v",
+   "state": "closed",
+   "start": "2026-12-03T05:00:00.000Z",
+   "trailers": -9007199254740991
+  },
+  "object v, since 2026-12-03 05:00:00Z, complete\n  looks: -9007199254740991 trailers"
+ ],
+ [
+  "visit",
+  {
+   "id": "v",
+   "state": "closed",
+   "start": "2026-12-03T05:00:00.000Z",
+   "trailers": -9007199254740992
+  },
+  "object v, since 2026-12-03 05:00:00Z, complete"
+ ],
+ [
+  "visit",
+  {
+   "id": "v",
+   "state": "closed",
+   "start": "2026-12-03T05:00:00.000Z",
+   "trailers": 9007199254740992.0
+  },
+  "object v, since 2026-12-03 05:00:00Z, complete"
+ ],
+ [
+  "visit",
+  {
+   "id": "v",
+   "state": "closed",
+   "start": "2026-12-03T05:00:00.000Z",
+   "colors": {},
+   "person": {},
+   "trailers": 0
+  },
+  "object v, since 2026-12-03 05:00:00Z, complete\n  looks: no trailer"
+ ],
+ [
+  "visit",
+  {
+   "id": "v",
+   "state": "closed",
+   "start": "2026-12-03T05:00:00.000Z",
+   "kind": "person",
+   "stops": [
+    {
+     "start": "2026-12-03T05:00:00.000Z",
+     "zone": "z",
+     "end": "2026-12-03T05:00:00.000Z"
+    }
+   ],
+   "zones": [
+    {
+     "zone": "z",
+     "start": "2026-12-03T05:00:00.000Z",
+     "end": "2026-12-03T05:00:00.000Z",
+     "whole": true
+    }
+   ]
+  },
+  "person v, since 2026-12-03 05:00:00Z, complete\n  stopped 0 s on z"
+ ]
+]

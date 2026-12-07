@@ -1,0 +1,1 @@
+{"api":"pdigger-outdoors","version":"3.0.0","unit":{"id":"yard-unit","name":"Yard unit"},"boot":"fixture-1","time":"2026-12-03T07:00:00.000Z","model":{"name":"outdoor-model-1","version":"outdoor-model-1"},"links":{"self":"/api/v3","visits":"/api/v3/visits","live":"/api/v3/live"},"limits":{"page":200,"page_default":50,"live_s":3600}}

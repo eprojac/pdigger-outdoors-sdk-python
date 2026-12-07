@@ -1,0 +1,26 @@
+version: 2
+updates:
+  # requirements-test.txt pins the test tools as the Docker image resolves them; the SDK itself needs httpx only
+  - package-ecosystem: pip
+    directory: "/"
+    schedule:
+      interval: weekly
+    groups:
+      test-tools:
+        patterns: ["*"]
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule:
+      interval: weekly
+    groups:
+      actions:
+        patterns: ["*"]
+  - package-ecosystem: docker
+    directory: "/"
+    schedule:
+      interval: monthly
+    # Dockerfile.test's base is Python 3.12: a new minor Python is chosen by hand, so Dependabot only keeps the pinned
+    # tag's digest current.
+    ignore:
+      - dependency-name: python
+        update-types: ["version-update:semver-major", "version-update:semver-minor"]

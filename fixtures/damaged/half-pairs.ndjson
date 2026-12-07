@@ -1,0 +1,5 @@
+{"schema":"om3-record-1","unit":{"id":"u\ud800","name":"\uDC00 \ud83d\ude00"},"places":[{"id":"p\ud83d"}],"\udfff":1}
+{"id":1,"kind":"visit","data":{"visit":{"id":"v\ud800","state":"closed","start":"2026-12-03T05:00:00Z","place":"p\ud83d","\ud800":"\ud800"}}}
+{"id":2,"kind":"visit","data":{"visit":{"id":"v\uffff","state":"closed","start":"2026-12-03T05:00:00Z"}}}
+{"id":3,"kind":"event","data":{"time":"2026-12-03T05:00:01Z","kind":"odd","visit":"a\uDC00 \ud83d\uDE00 b\ud83dc\ud800\u0041","text":"\ud800\ud800 \\ud800"}}
+{"id":4,"kind":"odd\udbff","data":{}}

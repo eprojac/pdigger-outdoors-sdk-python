@@ -1,0 +1,170 @@
+visit opened: semi-trailer e-V000, since 2026-11-30 23:59:58Z (1 s so far), still here
+visit opened: car e-V001, since 2026-11-30 23:59:58Z (1 s so far), still here
+visit opened: concrete mixer e-V002, since 2026-11-30 23:59:58Z (1 s so far), still here
+visit opened: excavator e-V003, since 2026-11-30 23:59:58Z (1 s so far), still here
+visit opened: UTV e-V004, since 2026-11-30 23:59:58Z (1 s so far), still here
+visit opened: vehicle e-V005, since 2026-11-30 23:59:58Z (1 s so far), still here
+visit opened: vehicle e-V006, since 2026-11-30 23:59:58Z (1 s so far), still here
+visit opened: semi-trailer e-V007, since 2026-11-30 23:59:58Z (1 s so far), still here
+visit opened: car e-V008, since 2026-11-30 23:59:58Z (1 s so far), still here
+visit opened: concrete mixer e-V009, since 2026-11-30 23:59:58Z (1 s so far), still here
+visit opened: excavator e-V010, since 2026-11-30 23:59:58Z (1 s so far), still here
+visit opened: UTV e-V011, since 2026-11-30 23:59:58Z (1 s so far), still here
+visit opened: vehicle e-V012, since 2026-11-30 23:59:58Z (1 s so far), still here
+visit opened: vehicle e-V013, since 2026-11-30 23:59:58Z (1 s so far), still here
+visit closed: semi-trailer e-V000, 2026-11-30 23:59:58Z to 23:59:58Z (0 s), complete
+visit closed: car e-V001, 2026-11-30 23:59:58Z to 23:59:58Z (0 s), complete
+visit closed: concrete mixer e-V002, 2026-11-30 23:59:58Z to 23:59:59Z (1 s), complete
+visit closed: excavator e-V003, 2026-11-30 23:59:58Z to 2026-12-01 00:00:57Z (59 s), complete
+visit closed: UTV e-V004, 2026-11-30 23:59:58Z to 2026-12-01 00:00:58Z (1 min), complete
+visit closed: vehicle e-V005, 2026-11-30 23:59:58Z to 2026-12-01 00:00:58Z (1 min), complete
+visit closed: vehicle e-V006, 2026-11-30 23:59:58Z to 2026-12-01 00:01:00Z (1 min 2 s), complete
+visit closed: semi-trailer e-V007, 2026-11-30 23:59:58Z to 2026-12-01 00:59:58Z (1 h), complete
+visit closed: car e-V008, 2026-11-30 23:59:58Z to 2026-12-01 00:59:58Z (1 h), complete
+visit closed: concrete mixer e-V009, 2026-11-30 23:59:58Z to 2026-12-01 01:00:58Z (1 h 1 min), complete
+visit closed: excavator e-V010, 2026-11-30 23:59:58Z to 2026-12-01 01:59:57Z (1 h 59 min), complete
+visit opened: semi-trailer e-L000, since 2026-12-01 10:00:00Z (1 s so far), still here
+visit opened: semi-trailer e-L001, since 2026-12-01 10:00:01Z (1 s so far), still here
+visit opened: semi-trailer e-L002, since 2026-12-01 10:00:02Z (1 s so far), still here
+visit opened: semi-trailer e-L003, since 2026-12-01 10:00:03Z (1 s so far), still here
+visit opened: semi-trailer e-L004, since 2026-12-01 10:00:04Z (1 s so far), still here
+visit opened: semi-trailer e-L005, since 2026-12-01 10:00:05Z (1 s so far), still here
+visit opened: semi-trailer e-L006, since 2026-12-01 10:00:06Z (1 s so far), still here
+visit opened: semi-trailer e-L007, since 2026-12-01 10:00:07Z (1 s so far), still here
+visit opened: semi-trailer e-L008, since 2026-12-01 10:00:08Z (1 s so far), still here
+visit opened: semi-trailer e-L009, since 2026-12-01 10:00:09Z (1 s so far), still here
+visit closed: semi-trailer e-L000, 2026-12-01 10:00:00Z to 10:00:30Z (30 s), complete
+visit closed: semi-trailer e-L001, 2026-12-01 10:00:01Z to 10:00:31Z (30 s), complete
+visit closed: semi-trailer e-L002, 2026-12-01 10:00:02Z to 10:00:32Z (30 s), complete
+visit closed: semi-trailer e-L003, 2026-12-01 10:00:03Z to 10:00:33Z (30 s), complete
+visit closed: semi-trailer e-L004, 2026-12-01 10:00:04Z to 10:00:34Z (30 s), complete
+visit closed: semi-trailer e-L005, 2026-12-01 10:00:05Z to 10:00:35Z (30 s), complete
+visit closed: semi-trailer e-L006, 2026-12-01 10:00:06Z to 10:00:36Z (30 s), complete
+visit closed: semi-trailer e-L007, 2026-12-01 10:00:07Z to 10:00:37Z (30 s), complete
+visit closed: semi-trailer e-L008, 2026-12-01 10:00:08Z to 10:00:38Z (30 s), complete
+visit closed: semi-trailer e-L009, 2026-12-01 10:00:09Z to 10:00:39Z (30 s), complete
+visit opened: straight truck e-C000, since 2026-12-01 11:00:00Z (1 s so far), still here
+visit opened: straight truck e-C001, since 2026-12-01 11:00:01Z (1 s so far), still here
+visit opened: straight truck e-C002, since 2026-12-01 11:00:02Z (1 s so far), still here
+visit opened: straight truck e-C003, since 2026-12-01 11:00:03Z (1 s so far), still here
+visit opened: straight truck e-C004, since 2026-12-01 11:00:04Z (1 s so far), still here
+visit opened: straight truck e-C005, since 2026-12-01 11:00:05Z (1 s so far), still here
+visit opened: straight truck e-C006, since 2026-12-01 11:00:06Z (1 s so far), still here
+visit opened: straight truck e-C007, since 2026-12-01 11:00:07Z (1 s so far), still here
+visit opened: straight truck e-C008, since 2026-12-01 11:00:08Z (1 s so far), still here
+visit opened: straight truck e-C009, since 2026-12-01 11:00:09Z (1 s so far), still here
+visit opened: straight truck e-C010, since 2026-12-01 11:00:10Z (1 s so far), still here
+visit opened: straight truck e-C011, since 2026-12-01 11:00:11Z (1 s so far), still here
+visit opened: straight truck e-C012, since 2026-12-01 11:00:12Z (1 s so far), still here
+visit opened: straight truck e-C013, since 2026-12-01 11:00:13Z (1 s so far), still here
+visit opened: straight truck e-C014, since 2026-12-01 11:00:14Z (1 s so far), still here
+visit opened: straight truck e-C015, since 2026-12-01 11:00:15Z (1 s so far), still here
+visit opened: straight truck e-C016, since 2026-12-01 11:00:16Z (1 s so far), still here
+visit opened: straight truck e-C017, since 2026-12-01 11:00:17Z (1 s so far), still here
+visit closed: straight truck e-C000, 2026-12-01 11:00:00Z to 11:00:12Z (12 s), complete
+visit closed: straight truck e-C001, 2026-12-01 11:00:01Z to 11:00:13Z (12 s), complete
+visit closed: straight truck e-C002, 2026-12-01 11:00:02Z to 11:00:14Z (12 s), complete
+visit closed: straight truck e-C003, 2026-12-01 11:00:03Z to 11:00:15Z (12 s), complete
+visit closed: straight truck e-C004, 2026-12-01 11:00:04Z to 11:00:16Z (12 s), complete
+visit closed: straight truck e-C005, 2026-12-01 11:00:05Z to 11:00:17Z (12 s), complete
+visit closed: straight truck e-C006, 2026-12-01 11:00:06Z to 11:00:18Z (12 s), complete
+visit closed: straight truck e-C007, 2026-12-01 11:00:07Z to 11:00:19Z (12 s), complete
+visit closed: straight truck e-C008, 2026-12-01 11:00:08Z to 11:00:20Z (12 s), complete
+visit closed: straight truck e-C009, 2026-12-01 11:00:09Z to 11:00:21Z (12 s), complete
+visit closed: straight truck e-C010, 2026-12-01 11:00:10Z to 11:00:22Z (12 s), complete
+visit closed: straight truck e-C011, 2026-12-01 11:00:11Z to 11:00:23Z (12 s), complete
+visit closed: straight truck e-C012, 2026-12-01 11:00:12Z to 11:00:24Z (12 s), complete
+visit closed: straight truck e-C013, 2026-12-01 11:00:13Z to 11:00:25Z (12 s), complete
+visit closed: straight truck e-C014, 2026-12-01 11:00:14Z to 11:00:26Z (12 s), complete
+visit closed: straight truck e-C015, 2026-12-01 11:00:15Z to 11:00:27Z (12 s), complete
+visit closed: straight truck e-C016, 2026-12-01 11:00:16Z to 11:00:28Z (12 s), complete
+visit closed: straight truck e-C017, 2026-12-01 11:00:17Z to 11:00:29Z (12 s), complete
+visit opened: object e-bare, since 2026-12-01 12:00:00Z, still here
+visit odd change: odd kind e-odd, since 2026-12-01 12:00:00Z, odd state
+visit closed: object e-end-only, 2026-12-01 12:00:00Z to 12:01:30Z (1 min 30 s), complete
+visit closed: object e-backwards, 2026-12-01 12:01:00Z to 12:00:00Z (0 s), complete
+visit merged: person e-merged, 2026-12-01 12:00:00Z to 12:00:05Z (5 s), part of another visit
+visit closed: semi-trailer e-times, 2026-12-01 12:00:00Z to 12:30:00Z (30 min), complete
+visit updated: semi-trailer e-rev, 2026-12-01 12:00:00Z to 12:01:40Z (1 min 40 s), complete
+visit updated: semi-trailer e-rev, 2026-12-01 12:00:00Z to 12:01:41Z (1 min 41 s), complete
+visit updated: semi-trailer e-rev, 2026-12-01 12:00:00Z to 12:01:42Z (1 min 42 s), complete
+visit updated: semi-trailer e-rev, 2026-12-01 12:00:00Z to 12:01:43Z (1 min 43 s), complete
+visit updated: semi-trailer e-rev, 2026-12-01 12:00:00Z to 12:01:44Z (1 min 44 s), complete
+visit closed: machine e-junk, 2026-12-01 12:00:00Z to 12:00:33Z (33 s), not complete
+visit closed: semi-trailer e-doubts, 2026-12-01 12:00:00Z to 12:01:10Z (1 min 10 s), not complete
+visit closed: semi-trailer e-notes-0, 2026-12-01 12:00:00Z to 12:01:11Z (1 min 11 s), not complete
+visit closed: semi-trailer e-notes-1, 2026-12-01 12:00:00Z to 12:01:12Z (1 min 12 s), complete
+visit closed: semi-trailer e-notes-2, 2026-12-01 12:00:00Z to 12:01:13Z (1 min 13 s), not complete
+visit closed: semi-trailer e-notes-3, 2026-12-01 12:00:00Z to 12:01:14Z (1 min 14 s), complete
+visit closed: semi-trailer e-notes-4, 2026-12-01 12:00:00Z to 12:01:15Z (1 min 15 s), complete
+visit closed: semi-trailer e-notes-5, 2026-12-01 12:00:00Z to 12:01:16Z (1 min 16 s), complete
+visit closed: semi-trailer e-notes-6, 2026-12-01 12:00:00Z to 12:01:17Z (1 min 17 s), not complete
+visit closed: semi-trailer e-told-0, 2026-12-01 12:00:00Z to 12:01:21Z (1 min 21 s), complete
+visit closed: semi-trailer e-told-1, 2026-12-01 12:00:00Z to 12:01:22Z (1 min 22 s), not complete
+visit closed: semi-trailer e-told-2, 2026-12-01 12:00:00Z to 12:01:23Z (1 min 23 s), complete
+visit closed: semi-trailer e-told-3, 2026-12-01 12:00:00Z to 12:01:24Z (1 min 24 s), complete
+visit closed: semi-trailer e-told-4, 2026-12-01 12:00:00Z to 12:01:25Z (1 min 25 s), not complete
+visit updated: semi-trailer e-open-notes, since 2026-12-01 12:00:00Z (2 s so far), still here
+visit updated: semi-trailer e-open-told, since 2026-12-01 12:00:00Z (2 s so far), still here
+visit updated: semi-trailer e-open, since 2026-12-01 12:00:00Z (3 s so far), still here
+visit updated: semi-trailer e-open-odd, since 2026-12-01 12:00:00Z (5 s so far), still here
+visit closed: person e-P0, 2026-12-01 12:00:00Z to 12:00:10Z (10 s), complete
+visit closed: person e-P1, 2026-12-01 12:00:01Z to 12:00:11Z (10 s), complete
+visit closed: person e-P2, 2026-12-01 12:00:02Z to 12:00:12Z (10 s), complete
+visit closed: person e-P3, 2026-12-01 12:00:03Z to 12:00:13Z (10 s), complete
+visit closed: person e-P4, 2026-12-01 12:00:04Z to 12:00:14Z (10 s), complete
+visit closed: semi-trailer e-overlap, 2026-12-01 12:00:00Z to 12:01:00Z (1 min), complete
+2026-12-01 13:00:00Z e-V001: the unit's own words
+2026-12-01 13:00:01Z e-V001: odd kind
+2026-12-01 13:00:02Z something stopped
+2026-12-01 13:00:05Z ünï-O1 left
+2026-12-01 13:00:06Z e-V001: entered
+2026-12-01 13:00:07Z e-V001 left Größe <1> & more
+2026-12-01 13:00:08Z e-V001 left nameless after 1 s
+2026-12-01 13:00:09Z e-V001: crossed
+2026-12-01 13:00:10Z e-V001 crossed g (odd way)
+2026-12-01 13:00:11Z e-V001 crossed the line of cam/y
+2026-12-01 13:00:12Z e-V001: load words of the unit
+2026-12-01 13:00:13Z e-V001: load 0-10 % full (0 % sure)
+2026-12-01 13:00:14Z e-V001: load words of the unit
+2026-12-01 13:00:15Z e-V001: load words of the unit
+2026-12-01 13:00:16Z e-V001: load words of the unit
+2026-12-01 13:00:17Z e-V001: load not visible
+2026-12-01 13:00:20Z e-V001 is a semi-trailer
+2026-12-01 13:00:21Z e-V001 is a UTV
+2026-12-01 13:00:22Z e-V001 is an excavator
+2026-12-01 13:00:23Z e-V001 is a machine
+2026-12-01 13:00:24Z e-V001: type words of the unit
+2026-12-01 13:00:25Z e-V001: type words of the unit
+2026-12-01 13:00:30Z e-V001 carries 3 block trays
+2026-12-01 13:00:31Z e-V001 carries block trays, number not known
+2026-12-01 13:00:32Z e-V001: cargo
+2026-12-01 13:00:33Z e-V001: cargo
+2026-12-01 13:00:40Z e-V001 moved off from Größe <1> & more
+2026-12-01 13:00:41Z e-V001 moved off after 1 h 1 min
+2026-12-01 13:00:42Z stream ünï-yard stopped
+2026-12-01 13:00:43Z ünï-yard: cameras odd state
+2026-12-01 13:00:44Z something: cameras aligned
+2026-12-01 13:00:45Z cam-z is reversing
+alignment: ünï-yard: 3 cameras, odd state
+alignment: ünï-yard: one camera, nothing to align
+alignment: bare: 2 cameras, not being aligned, measured against cam/y
+stream: cam/y: stream at ünï-yard, being replayed, 12.3 pictures a second
+odd kind
+now: bare: no data yet
+now: bare, 2026-12-01 14:00:08Z, live: 3 vehicles, 1 person
+now: bare, 2026-12-01 14:00:09Z, from history: 1 vehicle, 1 person
+now: bare, 2026-12-01 14:00:10Z, live, 10 s old: 2 people
+connected at 2026-12-01 14:00:00Z
+1 message missed
+messages missed
+12 messages missed
+connection ended by the unit (max s)
+connection ended by the unit
+connected
+2026-12-02 00:00:00Z e-midnight is reversing
+visit opened: wheel loader e-midnight, since 2026-12-02 00:00:00Z (1 s so far), still here
+visit closed: UTV e-V011, 2026-11-30 23:59:58Z to 2026-12-01 23:59:58Z (1 d), complete
+visit closed: wheel loader e-midnight, 2026-12-02 00:00:00Z to 00:00:30Z (30 s), complete
+visit closed: vehicle e-V012, 2026-11-30 23:59:58Z to 2026-12-02 00:59:58Z (1 d 1 h), complete
+visit closed: vehicle e-V013, 2026-11-30 23:59:58Z to 2026-12-03 07:33:18Z (2 d 7 h), complete
